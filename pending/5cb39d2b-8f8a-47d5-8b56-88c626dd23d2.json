@@ -1,0 +1,18 @@
+{
+  "id": "5cb39d2b-8f8a-47d5-8b56-88c626dd23d2",
+  "date": "2016-02-27",
+  "summary": "Christine James, 38, of Denver (recently from Texas), hiking alone, found unconscious, pulseless and not breathing just below the Deer Mountain summit about 3.5 miles from the trailhead; bystander CPR for more than an hour, rangers arrived at 3:15 p.m. and pronounced her dead at the scene; 12+ RMNP SAR members carried her body out to the trailhead, transferred to the Larimer County Coroner's Office.",
+  "location": "Deer Mountain Trail, just below summit, Rocky Mountain National Park",
+  "county": "Larimer",
+  "incident_type": "medical",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain National Park Search and Rescue",
+  "source_urls": "https://www.nps.gov/romo/learn/news/pr_fatality_yesterday_on_deer_mountain_trail.htm",
+  "notes": "NPS release dated Feb 28, 2016; incident occurred Saturday, Feb 27; cause of death under investigation, foul play not suspected.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

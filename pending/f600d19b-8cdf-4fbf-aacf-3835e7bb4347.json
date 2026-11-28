@@ -1,0 +1,18 @@
+{
+  "id": "f600d19b-8cdf-4fbf-aacf-3835e7bb4347",
+  "date": "2017-08-15",
+  "summary": "Two subjects stuck on a ledge in the Kit Carson area; Saguache County SAR requested technical rescuers, Custer County SAR hasty team reached them and lowered them two rope lengths, then all hiked out together.",
+  "location": "Kit Carson area",
+  "county": "Saguache",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 2,
+  "responding_agency": "Saguache County SAR",
+  "source_urls": "https://www.avsar.us/missions-from-2017/",
+  "notes": "AVSAR missions-from-2017 entry, Aug 15, 2017; Custer County SAR hasty team assisted; Western State SAR also called.",
+  "peak": "Kit Carson Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "00116b42-ff14-4244-9bf2-624324285a15",
+  "date": "2026-11-17",
+  "summary": "Individual stranded after their vehicle got stuck in the snow near Cumberland Pass; Western Mountain Rescue Team paged 4:42 p.m.; four rescuers deployed with tracked ATV and Orion, located the individual safe inside the vehicle about 7 p.m., freed the vehicle and helped the individual drive out",
+  "location": "Near Cumberland Pass",
+  "county": "Gunnison",
+  "incident_type": "vehicle",
+  "outcome": "located uninjured, escorted out",
+  "victims": 1,
+  "responding_agency": "Western Mountain Rescue Team; Gunnison County Sheriff's Office",
+  "source_urls": "https://www.govserv.org/US/Gunnison/260007570681432/Western-Mountain-Rescue-Team",
+  "notes": "Freshness sweep 2026-11-28: Western Mountain Rescue Team Facebook post Nov 18 (govserv mirror, parent-opened live). DATE FLAG: the post says 'Monday, November 17' but Nov 17, 2026 was a Tuesday (weekday-verified via date -d); Nov 16 was the Monday. Row dated Nov 17 per the post's explicit date and next-day (Nov 18) publication; possible the mission was Mon Nov 16. All team members back by 9:51 p.m. Inserted per the stuck-vehicle precedents (id 3788 Hagerman Pass, id 3533 CR 80C, id 3920 Chalk Creek) - documented WMRT mission with a stranded person in winter night conditions on a remote pass.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

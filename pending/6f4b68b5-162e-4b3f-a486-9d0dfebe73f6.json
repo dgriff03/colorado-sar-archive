@@ -1,0 +1,18 @@
+{
+  "id": "6f4b68b5-162e-4b3f-a486-9d0dfebe73f6",
+  "date": "2026-10-25",
+  "summary": "Injured individual near the summit of Cottonwood Pass; Western Mountain Rescue Team paged 3:25 p.m.; ten team members responded alongside EMS, located the patient about 200 yards from the parking lot and transported by rescue sled through about six inches of snow to an ambulance at 5:30 p.m.",
+  "location": "Near the summit of Cottonwood Pass",
+  "county": "Gunnison",
+  "incident_type": "injury",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Western Mountain Rescue Team; Gunnison Valley Paramedics",
+  "source_urls": "https://www.govserv.org/US/Gunnison/260007570681432/Western-Mountain-Rescue-Team",
+  "notes": "Freshness sweep 2026-11-28: Western Mountain Rescue Team Facebook post Nov 3 (govserv mirror, parent-opened live). County Gunnison per responding team; the pass summit is on the Chaffee/Gunnison county line. All resources off scene by 6 p.m.",
+  "peak": "Cottonwood Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
