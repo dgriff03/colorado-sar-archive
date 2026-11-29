@@ -1,0 +1,18 @@
+{
+  "id": "c9afffdf-e0de-44e1-ac7e-43ad62eb30ec",
+  "date": "2015-08-15",
+  "summary": "Climber struck by a dislodged 200-300 lb boulder while descending the Maroon Bells traverse (South Maroon to North Maroon), knocked down and fell 30-40 ft down cliff bands; broken wrist, multiple lacerations, possible broken jaw; party stabilized him and self-evacuated to the trailhead under his own power after radioing for SAR; park rangers, sheriff and an ambulance waited at the trailhead; required multiple surgeries.",
+  "location": "Maroon Bells traverse, between South Maroon Peak and North Maroon Peak",
+  "county": "Pitkin",
+  "incident_type": "rockfall",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Mountain Rescue Aspen",
+  "source_urls": "https://www.dvidshub.net/news/printable/216884",
+  "notes": "DVIDS first-hand account by Capt. Chad Brenner ('Climbing with a risk', Aug 15, 2015); SAR radioed, party self-evacuated to the trailhead where rangers/sheriff/ambulance waited; victim unnamed, fully recovered.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

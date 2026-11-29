@@ -1,0 +1,18 @@
+{
+  "id": "3ad3a02e-a1e4-4f2b-a29f-419a0fc12994",
+  "date": "2026-10-28",
+  "summary": "Two occupants of a van that slid off Highway 65 near mile marker 33 on the Grand Mesa and came to rest about 100 yards down a steep rocky and snowy slope; Mesa County Search and Rescue paged 11:00 a.m., established a sloping highline system with anchors, a main line and a belay line, packaged the subjects in a litter and raised them to the roadway, where they were transferred to awaiting ambulance crews for further medical care",
+  "location": "Highway 65 near mile marker 33, Grand Mesa",
+  "county": "Mesa",
+  "incident_type": "vehicle",
+  "outcome": "injury",
+  "victims": 2,
+  "responding_agency": "Mesa County Search and Rescue; De Beque Fire Protection District; Plateau Valley Fire Protection District; CareFlight of the Rockies; Mesa County Sheriff's Office; Colorado State Patrol; Colorado Department of Transportation",
+  "source_urls": "https://www.facebook.com/permalink.php?story_fbid=pfbid02rHTSxAkzM5TgsVsURt5C8vqeovesyFnBxGV58vczuQ6M1tmBZaMenAyNiqmD3iLAl&id=100064661560769|https://www.apexnews-sea.com/en-US/news/highway-65-to-close-temporarily-for-vehicle-recovery-350fdeee261118en_us",
+  "notes": "Freshness sweep 2026-11-29: Mesa County Search & Rescue Facebook post, parent-read live via facebook-cli (posted Oct 28, 2026, 9:24 p.m. MDT; 'Today on National First Responders Day' - Oct 28 is National First Responders Day); KREX story via apexnews syndicated copy, parent-opened live (published Nov 18, 2026), confirming a van went off the road Oct 28 with a Nov 19 recovery closure over mile points 32.5-34. Weekday verified: Oct 28, 2026 was a Wednesday. Victim count 2 per KREX ('two people were inside a van when it slid off'). Injury severity not stated in either source; paramedics began medical care on scene and subjects were transferred to ambulances for further medical care. Outcome injury per the vehicle-over-edge precedents ids 3442 and 3444.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

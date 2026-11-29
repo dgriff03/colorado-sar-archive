@@ -1,0 +1,18 @@
+{
+  "id": "bc6e3a30-4211-40b3-bca3-aac3d2a64115",
+  "date": "2017-07-01",
+  "summary": "Male climber near Snowmass Lake fell down a slope and into a rock buttress, believed broken leg and head injury; airlifted Saturday night by Flight for Life to Aspen Valley Hospital.",
+  "location": "near Snowmass Lake, Maroon Bells-Snowmass Wilderness",
+  "county": "Pitkin",
+  "incident_type": "fall",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Mountain Rescue Aspen",
+  "source_urls": "https://www.alpineinstitute.com/climbing-and-outdoor-news-from-here-and-abroad-7-6-17/",
+  "notes": "Date pinned from the July 6, 2017 American Alpine Institute roundup quoting the Aspen Times ('airlifted out Saturday night' per a Sunday Pitkin County news release; July 1, 2017 was the Saturday of that weekend); victim unnamed; Aspen Times original not openable (domain blocked by policy).",
+  "peak": "Snowmass Mountain",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
