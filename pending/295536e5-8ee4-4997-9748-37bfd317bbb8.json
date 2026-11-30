@@ -1,0 +1,18 @@
+{
+  "id": "295536e5-8ee4-4997-9748-37bfd317bbb8",
+  "date": "2017-07-13",
+  "summary": "17-year-old Youth Conservation Corps crewmember suffered a knee injury (suspected dislocated kneecap) on the Blue Creek Trail, Grand Mesa, after dodging a charging bull; unable to walk out; USFS Wildland Fire Module and YCC crew carried him about 1.1 mi in a litter, then an 8-person Mesa County SAR crew with a wheeled stretcher completed the roughly 12-hour evacuation to UTVs and an ambulance; taken to the ER in Grand Junction and released with an orthopedic referral.",
+  "location": "Blue Creek Trail near junction with Mailbox ATV Trail, Grand Mesa (near Gateway)",
+  "county": "Mesa",
+  "incident_type": "injury",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Mesa County Search and Rescue",
+  "source_urls": "https://lessonslearned-staging-web-media-bucket.s3.us-gov-west-1.amazonaws.com/s3fs-public/irdoc/Medical_Packout_RLS.pdf",
+  "notes": "USFS Rapid Lesson Sharing, '12-Hour Medical Evacuation Pack-Out'; injury ~3 p.m., patient loaded into ambulance ~12:01 a.m.; CareFlight requested by sheriff's deputy but declined due to weather.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
