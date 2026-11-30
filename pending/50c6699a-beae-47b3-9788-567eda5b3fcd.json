@@ -1,0 +1,18 @@
+{
+  "id": "50c6699a-beae-47b3-9788-567eda5b3fcd",
+  "date": "2021-06-06",
+  "summary": "Unidentified man in his mid-50s found unresponsive in the Eagle River near Eagle, wearing a life vest; two paddleboarders pulled him out and began CPR; first responders continued CPR and transported him to a local hospital, where he was pronounced dead on arrival.",
+  "location": "Eagle River near Eagle",
+  "county": "Eagle",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Greater Eagle Fire Protection District; Eagle Police Department; Eagle County Sheriff's Office; Eagle County Paramedic Services",
+  "source_urls": "https://mailchi.mp/eaglecounty.us/media-release-060621-man-dies-in-boating-accident-on-eagle-river",
+  "notes": "Victim identity not released at publication; cause and manner pending coroner.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
