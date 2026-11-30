@@ -1,0 +1,18 @@
+{
+  "id": "6f77b27d-c846-42b9-9c1b-77b172aa3294",
+  "date": "2026-10-30",
+  "summary": "Climber fell about 150 feet from the Third Flatiron; Rocky Mountain Rescue Group packaged the climber in a technical litter and completed the evacuation in about three hours; climber alive but injured",
+  "location": "Third Flatiron, Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group",
+  "source_urls": "https://brightgram.com/boulder-co/10867262/climber-falls-150-feet-from-iconic-rock-formation-in-colorado/|https://facebook.com/100064501517836/posts/pfbid0K74WVGL5yeWfJkHAjTwShpQHLQcJ9EMx9BbnBFYVzW39zwhGi9zhXigUAMnRdV4jl/",
+  "notes": "Freshness sweep 2026-11-30: Brightgram article, parent-opened live, citing a mid-November Rocky Mountain Rescue Group report (called Oct 30 for a climber who had fallen about 150 feet from the Third Flatiron, alive but injured, ~3 hours to package in a technical litter and complete the evacuation); corroborated by an OutThere Colorado Facebook post (posted 2026-11-18), parent-read live via facebook-cli, headlined 'Climber falls 150 feet from iconic rock formation in Colorado' with a Rocky Mountain Rescue Group rescue photo. Injury severity not stated beyond 'injured'. Distinct from the Nov 21 Bear Peak slip (same team, different date/location).",
+  "peak": "The Flatirons",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
