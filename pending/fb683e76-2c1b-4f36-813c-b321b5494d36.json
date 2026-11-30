@@ -1,0 +1,18 @@
+{
+  "id": "fb683e76-2c1b-4f36-813c-b321b5494d36",
+  "date": "2026-10-27",
+  "summary": "75-year-old Don Yoshihara of Montrose reported missing after his vehicle was found parked for several days near the Dillon Pinnacles area of Blue Mesa Reservoir; search Oct 26 suspended at dark, resumed Oct 27 morning; body recovered from within Blue Mesa Reservoir Tue Oct 27",
+  "location": "Blue Mesa Reservoir near Dillon Pinnacles",
+  "county": "Gunnison",
+  "incident_type": "lost/stranded",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Gunnison County Sheriff's Office; Western State Search and Rescue; National Park Service",
+  "source_urls": "https://www.govserv.org/US/Gunnison/260007570681432/Western-Mountain-Rescue-Team",
+  "notes": "Freshness sweep 2026-11-28: Gunnison County Sheriff's Office press release Oct 27, 2026, via Western Mountain Rescue Team Facebook post Oct 28 (govserv mirror, parent-opened live). Date is the recovery date (APPROXIMATE - date he went missing / was last seen is not stated; vehicle had been parked several days). Cause of death not stated in the release; no drowning determination asserted. Weekday verified: Oct 27 Tuesday. Type lost/stranded per id 3870 precedent.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
