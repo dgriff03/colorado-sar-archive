@@ -1,0 +1,18 @@
+{
+  "id": "942278c4-03b0-4a09-afbe-3746fc30eaaf",
+  "date": "2023-05-21",
+  "summary": "Nicholas Courtens, 34, of Vail fell from a raft into the Colorado River between Shoshone and Grizzly Creek in Glenwood Canyon while navigating a rapid and eddy; pulled to the riverbank by his party and bystanders, CPR failed, pronounced dead at the scene; second person who fell in survived.",
+  "location": "Colorado River between Shoshone and Grizzly Creek, Glenwood Canyon",
+  "county": "Garfield",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Garfield County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/content/Accident/detail/accidentid/117154",
+  "notes": "Glenwood Springs Fire also responded; Courtens was wearing a PFD and helmet.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

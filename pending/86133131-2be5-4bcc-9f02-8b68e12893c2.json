@@ -1,0 +1,18 @@
+{
+  "id": "86133131-2be5-4bcc-9f02-8b68e12893c2",
+  "date": "2019-07-31",
+  "summary": "16-year-old girl from Kansas crossing the Roaring Fork River just below Devil's Punchbowl was swept downstream by strong current; multi-agency search suspended at nightfall; Swift Water Rescue team recovered her body ~100 yards downriver the next morning after Twin Lakes Canal Co. diverted water to drop the river ~150 cfs.",
+  "location": "Devil's Punchbowl, Roaring Fork River, Independence Pass",
+  "county": "Pitkin",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Pitkin County Sheriff's Office",
+  "source_urls": "https://snowbrains.com/devils-punchbowl-girls-body-retrieved/",
+  "notes": "Mountain Rescue Aspen and Garfield County SAR participated.",
+  "peak": "Independence Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

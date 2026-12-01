@@ -1,0 +1,18 @@
+{
+  "id": "bbfef1c8-70b5-456f-9989-210d4e29c01a",
+  "date": "2015-05-11",
+  "summary": "Sterling Jordan, 57, of Loveland took a ~50-ft tumbling fall while mountaineering at the base of Ptarmigan Glacier near Notchtop Couloir; undiscovered ~24 hours in 75-mph winds at 11,000 ft until two backcountry skiers found him; RMNP rangers carried him out by wheeled litter to Bear Lake Trailhead; hospitalized.",
+  "location": "Base of Ptarmigan Glacier near Notchtop Couloir, Rocky Mountain National Park",
+  "county": "Larimer",
+  "incident_type": "fall",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain National Park Search and Rescue",
+  "source_urls": "https://www.estesparknews.com/estes_park_news/article_bd0b6cd6-7370-58bd-bf9c-1f76cbdbd86f.html",
+  "notes": "",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
