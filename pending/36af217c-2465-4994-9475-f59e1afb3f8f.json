@@ -1,0 +1,18 @@
+{
+  "id": "36af217c-2465-4994-9475-f59e1afb3f8f",
+  "date": "2023-08-11",
+  "summary": "Svetlana Ustimenko, Florida woman in her mid-50s diagnosed with a terminal illness, went missing near Deadhorse Trailhead; multi-agency search Aug 11-13, 2023 (ground, K9, mounted, aerial) found nothing; remains found July 13, 2026 in the Fraser Experimental Forest and forensically identified.",
+  "location": "Deadhorse Trailhead off County Road 73, Arapaho National Forest",
+  "county": "Grand",
+  "incident_type": "lost/stranded",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Grand County Sheriff's Office, Grand County SAR",
+  "source_urls": "https://www.co.grand.co.us/m/newsflash?cat=9|https://people.com/woman-vanished-after-terminal-diagnosis-authorities-found-her-remains-3-years-later-12061457",
+  "notes": "Exact disappearance date unknown; rental vehicle spotted parked at Deadhorse Trailhead week of July 31, 2023; search began Aug 11, 2023; remains found July 13, 2026 in Fraser Experimental Forest off County Road 72, identified Aug 14, 2026; cause/manner of death not disclosed.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
