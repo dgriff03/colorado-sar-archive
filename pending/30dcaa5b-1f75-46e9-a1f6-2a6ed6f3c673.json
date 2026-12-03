@@ -1,0 +1,18 @@
+{
+  "id": "30dcaa5b-1f75-46e9-a1f6-2a6ed6f3c673",
+  "date": "2011-07-30",
+  "summary": "Lashaye Westbrook, 22, of Farmington, NM, became separated from her hiking group ~11 miles north of Pagosa Springs and was reported missing Saturday evening; a ~50-person ground search and a 58th Special Operations Wing HH-60 Pave Hawk crew searched the rugged terrain; pararescuemen hoisted her out Monday morning after two days without shelter, food or water; she was in good condition.",
+  "location": "Rugged terrain ~11 miles north of Pagosa Springs",
+  "county": "Archuleta",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "58th Special Operations Wing (Kirtland AFB); local civil authorities (~50-person ground search)",
+  "source_urls": "https://www.marines.mil/News/Messages/Messages-Display/Article/112633/58th-sow-pararescuemen-save-lost-hiker/",
+  "notes": "Hoisted 180 ft by HH-60 Pave Hawk pararescuemen; reported missing Sat 5 p.m., recovered Mon Aug 1 ~10:20 a.m.; ambulance radioed ahead on landing at Stevens Airport; endured rain and overnight lows in the 40s. Year pinned by search-index \"Last Updated: 5599 days ago\" (= 2011-08-05) plus Sat Jul 30 / Mon Aug 1 weekday match; no Pagosa SUN story found (SUN article pages not search-indexed).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
