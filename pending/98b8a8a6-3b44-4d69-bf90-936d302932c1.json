@@ -1,0 +1,18 @@
+{
+  "id": "98b8a8a6-3b44-4d69-bf90-936d302932c1",
+  "date": "2019-05-05",
+  "summary": "Connor Imus, 17, of Montrose, drowned in the South Canal after jumping in to save his dog Bella; both were swept away by the fast-moving water and drowned.",
+  "location": "South Canal, Montrose",
+  "county": "Montrose",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": null,
+  "source_urls": "https://www.kvnf.org/show/kvnf-regional-newscast/2025-08-20/kvnf-regional-newscast-august-20-2025|https://coyotegulch.blog/category/colorado-water/gunnison-river-basin/uncompahgre-river-watershed/page/2/",
+  "notes": "Date pinned by Montrose Daily Press lawsuit coverage reproduced on Coyote Gulch: \"on May 5, 2019, there was not a chain, a fence or other means of closing off the canal\" at the spot where Connor fell in. Wrongful-death suit filed by parents Matt and Emily Imus against the Uncompahgre Valley Water Users Association. Dog Bella also drowned (victims counts the person only). No recovering agency named in the sources. A similar South Canal drowning in 2010 is mentioned in the filings with no name or date — parked, not insertable.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

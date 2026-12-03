@@ -1,0 +1,18 @@
+{
+  "id": "3ce82dd4-d983-48f3-8f7d-65403d8c1da4",
+  "date": "2022-01-01",
+  "summary": "A motorist driving to Carbondale on New Year's Eve was stranded by heavy snow on McClure Pass and rescued the next morning on New Year's Day.",
+  "location": "McClure Pass (Highway 133)",
+  "county": "Gunnison",
+  "incident_type": "vehicle",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": null,
+  "source_urls": "https://www.kvnf.org/show/kvnf-regional-newscast/2022-01-04/kvnf-regional-newscast-january-4-2022",
+  "notes": "Stranded New Year's Eve Dec 31, 2021; rescued the next morning Jan 1, 2022. KVNF audio segment; no victim name and no responding agency named in the source (CDOT's Elise Thatcher interviewed). McClure Pass summit straddles the Gunnison/Pitkin line; county recorded as Gunnison (summit side; cf. id 2469).",
+  "peak": "McClure Pass",
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": null,
+  "place_type": null
+}
