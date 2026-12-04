@@ -1,0 +1,18 @@
+{
+  "id": "b48d0dce-f22d-43a1-93ad-b0f3fc9215af",
+  "date": "2023-01-01",
+  "summary": "Multiple vehicles stuck in snow on Old Stage Road overnight on New Year's night; El Paso County SAR requested mutual aid; Colorado 4x4 Rescue & Recovery freed the stuck civilian vehicles and all drove out under their own power by 2 a.m.",
+  "location": "Old Stage Road, southwest of Colorado Springs",
+  "county": "El Paso",
+  "incident_type": "vehicle",
+  "outcome": "rescued-uninjured",
+  "victims": null,
+  "responding_agency": "Colorado 4x4 Rescue & Recovery (mutual aid requested by El Paso County SAR)",
+  "source_urls": "https://www.co4x4rnr.org/mission-reports-old-stage-road-mutual-aid/",
+  "notes": "Mission ran overnight Jan 1-2, 2023; team back on the highway 3:30 a.m. Jan 2. Fire brush truck also stuck; first responders freed the apparatus while 4x4 rescued the two civilian vehicles (a third if needed). Occupant count unstated in the source. SAR-involvement precedent: ids 3388/3389 (4x4 requested by sheriff/OEM, stranded motorists); cf. id 2490 Yankee Hill.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

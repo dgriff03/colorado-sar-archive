@@ -1,0 +1,18 @@
+{
+  "id": "65b94869-3738-4008-9487-58064957375b",
+  "date": "2022-04-19",
+  "summary": "Party in a Jeep Wrangler stuck in snow on Chinn's Lake for hours, digging out without luck; Clear Creek County Sheriff's Office relayed the 911 call; Colorado 4x4 Rescue & Recovery winched the Jeep free in ~35 minutes and escorted the party out over a 3-hour egress through deep snow.",
+  "location": "Chinn's Lake",
+  "county": "Clear Creek",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": null,
+  "responding_agency": "Colorado 4x4 Rescue & Recovery (911 relay via Clear Creek County Sheriff's Office)",
+  "source_urls": "https://www.co4x4rnr.org/mission-reports-chinns-lake-wrangler/",
+  "notes": "Total mission time over 7 hours; party size unstated in the source. Sheriff 911 relay + hours-long stranding + escorted extraction distinguish this from vehicle-only recoveries (cf. id 2490 Yankee Hill precedent).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
