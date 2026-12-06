@@ -1,0 +1,18 @@
+{
+  "id": "e1ee3f98-2837-4983-8bfe-63c8a5ba35b8",
+  "date": "2026-11-26",
+  "summary": "Man fell while ice climbing on 12,668-foot Thatchtop Mountain in Rocky Mountain National Park and sustained multiple injuries; Rocky Mountain National Park Search and Rescue responded, with Colorado Search and Rescue and Rocky Mountain Rescue Group assisting a litter carry-out to the Glacier Gorge Trailhead, where the climber was taken by ambulance for further medical care",
+  "location": "Thatchtop Mountain, Rocky Mountain National Park",
+  "county": "Larimer",
+  "incident_type": "fall",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain National Park Search and Rescue",
+  "source_urls": "https://rockymountainjournal.com/2026/11/28/ice-climber-injured-in-fall-on-12668-foot-peak-in-rocky-mountain-national-park/",
+  "notes": "Freshness sweep 2026-12-01: Rocky Mountain Journal article (published 2026-11-28, parent-opened live), reporting a statement released by the National Park Service Office of Public Affairs on Fri 2026-11-27; incident Thanksgiving Day, Thu Nov 26 (weekday-verified). Single source, underlying source is the official NPS statement. Route/peak face not stated in the article, not asserted. Injury severity beyond 'multiple injuries' not stated. County Larimer per Glacier Gorge Trailhead / Loch Vale side (matches id 2852 Deep Freeze precedent).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
