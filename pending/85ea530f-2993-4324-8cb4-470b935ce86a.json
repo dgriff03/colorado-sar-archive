@@ -1,0 +1,18 @@
+{
+  "id": "85ea530f-2993-4324-8cb4-470b935ce86a",
+  "date": "2016-07-15",
+  "summary": "Unidentified man fell into the Cache la Poudre River on Friday night while trying to retrieve a raft near mile marker 104 (between Stove Prairie Road and Kelly Flats, Highway 14); body found 12:30 p.m. Saturday near Upper Landing Campground, <1 mile downstream of where last seen; Larimer County Sheriff's Office search.",
+  "location": "Cache la Poudre River, Narrows section near Upper Landing Campground (mile marker ~104, Highway 14)",
+  "county": "Larimer",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Larimer County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/accident/2016-07-15-cache-la-poudre-05-narrows-picninc-ground-to-stevens-gulch-access-does-not-apply/",
+  "notes": "Victim unidentified; underlying KDVR article blocked by policy — facts from the Larimer County Sheriff's Office statement as reproduced by American Whitewater; body recovered ~12:30 p.m. Sat July 16 near Upper Landing Campground.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

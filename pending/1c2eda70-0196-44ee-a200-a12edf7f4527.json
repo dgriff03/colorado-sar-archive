@@ -1,0 +1,18 @@
+{
+  "id": "1c2eda70-0196-44ee-a200-a12edf7f4527",
+  "date": "2026-12-04",
+  "summary": "45-year-old hiker died after a fall on Eagle Peak, southwest of Rainbow Lake, Custer County; his hiking partner watched it happen, called for help and was unhurt; Custer County Search and Rescue called out just after 10 a.m. Friday Dec 4, a Flight for Life helicopter flew technical rescuers in, the body was recovered at 1:44 p.m. and the last team members were out of the field by 6:48 p.m.; Alpine Rescue Team assisted Custer County with a State BSAR Coordinator (mission 2026-177). Name not released.",
+  "location": "Eagle Peak area",
+  "county": "Custer",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Custer County Search and Rescue; Alpine Rescue Team",
+  "source_urls": "https://alpinerescueteam.org/2026-177-assist-to-custer-county-with-a-state-bsar-coordinator-for-an-injured-hiker-in-the-eagle-peak-area/|https://snowbrains.com/eagle-peak-hiker-fall-custer-county/",
+  "notes": "Freshness sweep 2026-12-05: Alpine Rescue Team mission-log post (published 2026-12-04 12:06 p.m., parent-opened live); thin mission-log post, outcome unreported. Date Fri Dec 4, 2026 (weekday-verified). Freshness sweep 2026-12-06: resolved to fatality via SnowBrains article (published 2026-12-05 17:43 UTC, parent-opened live) reporting Custer County SAR's Saturday statement: 45-year-old died in a fall, partner unhurt, body recovered 1:44 p.m. Dec 4; second CCSAR body recovery in the Sangre de Cristo Range in less than two weeks (other: Humboldt Peak, id 3924).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
