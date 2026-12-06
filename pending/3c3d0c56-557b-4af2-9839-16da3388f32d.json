@@ -1,0 +1,18 @@
+{
+  "id": "3c3d0c56-557b-4af2-9839-16da3388f32d",
+  "date": "2026-11-21",
+  "summary": "Hiker slipped near the summit of Bear Peak; Rocky Mountain Rescue Group carried the hiker out on a litter down the snowy slope, the patient wrapped in a hypothermia wrap",
+  "location": "Bear Peak, near summit",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group",
+  "source_urls": "https://facebook.com/100064567936737/posts/pfbid037aNAdtHihqBf53krW1Fpt1ciUzfDsWp43xc9vAZBPDnvnwU3y7rq56nDAnMhNyiYl|https://www.instagram.com/reel/DgUGw7IhL8B/",
+  "notes": "Freshness sweep 2026-11-30: Rocky Mountain Rescue Group Facebook post, parent-read live via facebook-cli (posted Tue 2026-11-25, 7:00 a.m. MST; caption: rescue of a hiker who slipped near the summit of Bear Peak on Saturday morning - Saturday before Nov 25 is Nov 21, weekday-verified); corroborated by a 9NEWS Instagram reel (posted 2026-11-29) with broadcast footage of the stretcher carry-out. Injury severity not stated in either source; litter evacuation implies injury. Distinct from the Oct 30 Third Flatiron fall (same team, different date/location).",
+  "peak": "Bear Peak",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

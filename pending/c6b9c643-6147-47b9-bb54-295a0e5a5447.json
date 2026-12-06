@@ -1,0 +1,18 @@
+{
+  "id": "c6b9c643-6147-47b9-bb54-295a0e5a5447",
+  "date": "2024-08-24",
+  "summary": "Adult male paddleboarder fell into Rampart Reservoir during a Saturday-afternoon wind event and disappeared; Colorado Springs Fire searched by helicopter, then CPW's Marine Evidence Recovery Team located the body by sonar around 1 a.m. Sunday in about 67 ft of water and recovered it with an ROV; remains to the El Paso County Coroner.",
+  "location": "Rampart Reservoir, about 5 mi east of Woodland Park",
+  "county": "El Paso",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife Marine Evidence Recovery Team; Colorado Springs Fire Department",
+  "source_urls": "https://cpw.state.co.us/news/08252024/cpw-team-recovers-body-after-paddleboarder-goes-missing-rampart-reservoir",
+  "notes": "Dog on the paddleboard swam to shore. Victim unidentified at publication; incident date is the Saturday wind event, release published Aug 25, 2024.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
