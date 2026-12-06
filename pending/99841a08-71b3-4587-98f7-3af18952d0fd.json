@@ -1,0 +1,18 @@
+{
+  "id": "99841a08-71b3-4587-98f7-3af18952d0fd",
+  "date": "2018-01-22",
+  "summary": "John A. Sprackling, 83, of Fort Collins, reported missing Jan 21 after last being seen driving from home ~noon Jan 20; Larimer County Sheriff's Office searched, checking his Red Feather Lakes cabin; body found ~3 p.m. Jan 22 near Cobb Lake; cause/manner pending with coroner.",
+  "location": "Cobb Lake, 5999 E County Road 56, northeast of Fort Collins",
+  "county": "Larimer",
+  "incident_type": "lost/stranded",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Larimer County Sheriff's Office",
+  "source_urls": "https://collegian.com/articles/news/2018/01/larimer-county-authorities-looking-for-missing-83-year-old-fort-collins-man/?return&print=true",
+  "notes": "Reported missing Jan 21, 2018; last seen driving from home ~noon Jan 20; body found ~3 p.m. Jan 22 near Cobb Lake; date is the remains-found date per the id-3865/3866 precedent.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

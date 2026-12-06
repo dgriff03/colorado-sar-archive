@@ -1,0 +1,18 @@
+{
+  "id": "c1fee2a3-6752-4dd1-bace-f3db0debc17b",
+  "date": "2014-06-16",
+  "summary": "James Paul Sizemore, 44, of Manhattan Beach, California, drowned after falling from a commercial Blazing Adventures raft on the Slaughterhouse section of the Roaring Fork River; in the water ~5 minutes, pulled back in, said he couldn't breathe and collapsed unconscious; first responders performed CPR and used a rope-pulley system to extricate him up the embankment to the Rio Grande Trail; coroner: drowning with contributing heart disease.",
+  "location": "Roaring Fork River, Slaughterhouse section, Stein Bridge area below Aspen Business Center",
+  "county": "Pitkin",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Pitkin County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/accident/2014-06-16-roaring-fork-02-slaughterhouse-hypothermia/",
+  "notes": "Found via American Whitewater cross-check during the Sopris Sun chunk (not itself a Sun item); second AWW record (AP, June 17, 2014) confirms name and coroner's drowning/heart-disease finding; commercial Blazing Adventures raft; second man who fell in recovered OK.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
