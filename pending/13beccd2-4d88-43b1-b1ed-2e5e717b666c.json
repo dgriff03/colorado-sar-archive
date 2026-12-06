@@ -1,0 +1,18 @@
+{
+  "id": "13beccd2-4d88-43b1-b1ed-2e5e717b666c",
+  "date": "2015-07-03",
+  "summary": "Christopher Eugene Mullinex, adult man, drowned after jumping into Lake Granby in apparent 40-50 ft depth; body not found and recovered until after three days of searching; the tragedy led to the Christopher Mullinex Water Rescue Fund and later the Headwaters Water Rescue Authority.",
+  "location": "Lake Granby",
+  "county": "Grand",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Grand County Sheriff's Office",
+  "source_urls": "https://www.co.grand.co.us/CivicAlerts.aspx?AID=605&ARC=1048",
+  "notes": "Dated account is the June 24, 2022 GCSO release \"Headwaters Rescue Authority: Formed Out of Tragedy\" recounting the July 3, 2015 drowning.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
