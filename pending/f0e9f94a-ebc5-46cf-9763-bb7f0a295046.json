@@ -1,0 +1,18 @@
+{
+  "id": "f0e9f94a-ebc5-46cf-9763-bb7f0a295046",
+  "date": "2018-12-04",
+  "summary": "CU physics graduate student Bill Brockmueller, 26, crashed into a tree while skiing at Eldora without a helmet; ski patrol called 3:45 p.m.; airlifted to Boulder Community Health's Foothills Hospital in critical condition with head, back and leg injuries; died after life support was withdrawn (Dec 10).",
+  "location": "Eldora Mountain Resort",
+  "county": "Boulder",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Eldora ski patrol; Boulder County Sheriff's Office; Boulder County Coroner's Office",
+  "source_urls": "https://snowbrains.com/colorado-student-dies-eldora-tree-strike/",
+  "notes": "Date is the crash date; died Mon 2018-12-10 after ventilator removal. Corroborated by the Mountain-Ear 'Best of Nederland 2018' year-in-review blurb (seen in search results). Eldora in-bounds fatality precedent: ids 3395-3402, all other/fatality.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

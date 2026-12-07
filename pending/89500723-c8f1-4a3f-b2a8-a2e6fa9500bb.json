@@ -1,0 +1,18 @@
+{
+  "id": "89500723-c8f1-4a3f-b2a8-a2e6fa9500bb",
+  "date": "2012-07-10",
+  "summary": "22-year-old woman became stuck while scrambling on the First Flatiron around 4:45 p.m.; uninjured, assisted back down by Rocky Mountain Rescue Group.",
+  "location": "First Flatiron, Boulder",
+  "county": "Boulder",
+  "incident_type": "assist",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group; Boulder County Sheriff; Boulder Open Space and Mountain Parks rangers",
+  "source_urls": "https://c1n.tv/boulderchannel1/boneheads-kept-rescuers-busy-tuesday/",
+  "notes": "Same-day companion rescue to id 161 (16-year-old Fandango fall, ~6 p.m.); the same source article covers three rescues that day.",
+  "peak": "The Flatirons",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

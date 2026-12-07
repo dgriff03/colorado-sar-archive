@@ -1,0 +1,18 @@
+{
+  "id": "f2bd13fb-447a-415e-b80d-c487064f285b",
+  "date": "2012-07-10",
+  "summary": "52-year-old man injured his leg on the Green Ridge Trail off Flagstaff Drive and required advanced medical care; Rocky Mountain Rescue Group carried him out by litter.",
+  "location": "Green Ridge Trail off Flagstaff Drive, Flagstaff Mountain, Boulder",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group",
+  "source_urls": "https://c1n.tv/boulderchannel1/boneheads-kept-rescuers-busy-tuesday/",
+  "notes": "Same-day companion rescue to id 161; the same source article covers three rescues that day (First Flatiron stuck 22F at 4:45 p.m., Fandango fall ~6 p.m., Green Ridge leg injury).",
+  "peak": "Flagstaff Mountain",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

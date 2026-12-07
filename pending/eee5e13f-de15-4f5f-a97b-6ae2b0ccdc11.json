@@ -1,0 +1,18 @@
+{
+  "id": "eee5e13f-de15-4f5f-a97b-6ae2b0ccdc11",
+  "date": "2012-04-09",
+  "summary": "Man in his early 20s scrambling alone on the Red Rocks formation near Mt. Sanitas Trail and Settler's Park fell ~65 ft around 11:42 a.m., suffering severe head trauma; airlifted to St. Anthony's Central Hospital in Denver.",
+  "location": "Red Rocks formation, near Mount Sanitas Trail and Settler's Park, Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group; Boulder County Sheriff; Boulder Fire Department; Boulder Open Space and Mountain Parks rangers; AMR Ambulance",
+  "source_urls": "https://c1n.tv/boulderchannel1/climber-airlifted-to-hospital-after-65-foot-fall/",
+  "notes": "Date pinned from the c1n.tv category listing (Apr 9th; 'Monday, April 9, 2012' on the same page); the article itself carries no date in the fetch. Victim unnamed.",
+  "peak": "Mount Sanitas",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
