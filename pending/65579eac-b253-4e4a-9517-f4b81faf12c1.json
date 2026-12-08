@@ -1,0 +1,18 @@
+{
+  "id": "65579eac-b253-4e4a-9517-f4b81faf12c1",
+  "date": "2023-07-25",
+  "summary": "Hiker Allison and her Australian Shepherd Gideon became lost off-route on Mount Antero after summiting and attempting an 'easy way down'; last heard from 9:30 a.m. July 25 with a summit photo; found safe by a group of hikers ~5:10 p.m. July 26, stranded far from the standard route/road, after 30+ hours.",
+  "location": "Mount Antero, off standard route/road",
+  "county": "Chaffee",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Chaffee County Search and Rescue North",
+  "source_urls": "https://thenextsummit.org/urgent-search-underway-for-missing-hiker-on-mount-antero/",
+  "notes": "Date is the start of the incident (last contact Tue 2023-07-25 9:30 a.m.); found Wed 2023-07-26 ~5:10 p.m. Source is The Next Summit blog (published 2023-07-26); surfaced via the Mountain Mail chunk sweep, not a Mountain Mail article. Dog Gideon also rescued; victim count counts the hiker only.",
+  "peak": "Mount Antero",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

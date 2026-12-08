@@ -1,0 +1,18 @@
+{
+  "id": "81619035-ffcd-4ea1-8ead-96292580b7d3",
+  "date": "2016-06-17",
+  "summary": "A 43-year-old man was found dead after a jet-ski collision on Lake Pueblo at around 6:30 p.m.; Colorado Parks and Wildlife, Pueblo County Sheriff's Office, and Pueblo West Fire Department responded but could not resuscitate him.",
+  "location": "Lake Pueblo State Park",
+  "county": "Pueblo",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife; Pueblo County Sheriff's Office; Pueblo West Fire Department",
+  "source_urls": "https://www.newslocker.com/en-us/region/colorado-springs/one-dead-after-jet-ski-accident-at-lake-pueblo-state-park/",
+  "notes": "Victim unnamed. Source is a NewsLocker item dated 18-06-2016 18:33 ('left one man dead on Friday'), parent-opened live. Found via the Pueblo County SO chunk's search-index sweep; not a PCSO DocumentCenter page.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
