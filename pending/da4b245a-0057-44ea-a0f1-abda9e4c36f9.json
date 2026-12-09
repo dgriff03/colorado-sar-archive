@@ -1,0 +1,18 @@
+{
+  "id": "da4b245a-0057-44ea-a0f1-abda9e4c36f9",
+  "date": "2013-06-03",
+  "summary": "A man fell into a waterfall in Williams Canyon (closed after the Waldo Canyon fire) on a Monday afternoon; he had no head trauma but could not move. El Paso County Search and Rescue entered the canyon from Manitou Springs and Rampart Range Road; coordinates were uncertain, so Manitou authorities were also asked to check Rainbow Falls.",
+  "location": "Williams Canyon, Manitou Springs area",
+  "county": "El Paso",
+  "incident_type": "fall",
+  "outcome": "unknown",
+  "victims": 1,
+  "responding_agency": "El Paso County Search and Rescue",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2013/06/rescuers-called-after-man-falls-in-waterfall/",
+  "notes": "Date approximate: article carries no printed date; search-index age lands publication on Mon 2013-06-03, matching the report's 'Monday afternoon'. Outcome unknown - breaking report, rescue underway at publication.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

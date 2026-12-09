@@ -1,0 +1,18 @@
+{
+  "id": "d43b4141-e58d-461e-9f5c-5521700e0052",
+  "date": "2010-07-17",
+  "summary": "Hiker Marian Steele broke her foot about two miles below the Pikes Peak summit while descending the Barr Trail with a partner; two Air Force Academy cadets (Stephen Shaffer, Stephen Newell) carried her to the summit, where they turned her over to El Paso County Search and Rescue, which was at the summit for an unrelated call.",
+  "location": "Barr Trail above treeline, Pikes Peak",
+  "county": "El Paso",
+  "incident_type": "injury",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "El Paso County Search and Rescue",
+  "source_urls": "https://www.war.gov/News/News-Stories/Article/Article/428899",
+  "notes": "Year approximate: article text gives 'July 17' but no year; year inferred from the article's last-updated stamp (~2010-07-23, days after the hike).",
+  "peak": "Pikes Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

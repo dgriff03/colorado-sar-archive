@@ -1,0 +1,18 @@
+{
+  "id": "0b5b6324-e14e-4fc5-be23-1b11d8da8261",
+  "date": "2021-07-03",
+  "summary": "Seven hikers from Denver and Pueblo became lost near the Dry Saint Vrain Trailhead near Lyons at 5:21 p.m. on their way back from Egg Lake; rescuers found them on a trail and assisted one, a 21-year-old woman from Pueblo, back to the trailhead because of exhaustion.",
+  "location": "Dry Saint Vrain Trailhead near Lyons (Egg Lake)",
+  "county": "Boulder",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 7,
+  "responding_agency": "Boulder County Sheriff's Office",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2021/07/three-rescue-missions-executed-in-one-day-from-trails-in-boulder-county-copy/",
+  "notes": "Date approximate: same search-index-age method as the Fern Canyon insert from this article (publication Sun 2021-07-04; incidents 'Saturday' -> Sat 2021-07-03). One of three same-day Boulder rescues in this article.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

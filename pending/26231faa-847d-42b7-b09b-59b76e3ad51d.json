@@ -1,0 +1,18 @@
+{
+  "id": "26231faa-847d-42b7-b09b-59b76e3ad51d",
+  "date": "2026-12-06",
+  "summary": "Injured female solo skier from Salida rescued from the Perfect Trees area on Monarch Pass; leg injury; Chaffee County Search and Rescue South paged at 8:20 a.m., two backcountry skiers and two Monarch Ski Patrol patrollers crossed the ridgeline from Monarch Crest with a rescue toboggan, reached her in ~1.5 hours and transported her to a waiting ambulance in ~3 more hours",
+  "location": "Perfect Trees area, Monarch Pass",
+  "county": "Chaffee",
+  "incident_type": "injury",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Chaffee County Search and Rescue South; Monarch Ski Patrol",
+  "source_urls": "https://snowbrains.com/perfect-trees-rescue/|https://www.themountainmail.com/news/sar-rescues-injured-salidan-from-perfect-trees/article_edba5692-b268-4fe7-8e43-2998b197ee38.html",
+  "notes": "Freshness sweep 2026-12-09: SnowBrains article (published 2026-12-09 06:33 UTC, parent-opened live) + The Mountain Mail (SAR press release sent late Dec 7; PIO Evan Brady, parent-opened live). Solo skier, leg injury, well prepared for cold; second SAR team on snowmobiles to Monarch Park area; CCEMS ambulance at Monarch Park pull-off; ~4.5 hrs total; no avalanche danger. Date Sun Dec 6, 2026 (weekday-verified).",
+  "peak": "Monarch Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "887c4378-3948-477d-9fb9-3791c7df6ce4",
+  "date": "2013-08-15",
+  "summary": "Kyle Willis, 27, and Ryan Watts, 24, became separated after dark while climbing on Redgarden Wall and were reported stranded at 1 a.m.; Ryan made it down and ran into a Rocky Mountain Rescue Group member, who summoned the team, and rescuers guided Kyle down to the base. Both uninjured.",
+  "location": "Redgarden Wall, Eldorado Canyon State Park",
+  "county": "Boulder",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 2,
+  "responding_agency": "Boulder County Sheriff's Office",
+  "source_urls": "https://americanalpineclub.org/publications/accidents/stranded-darkness-inadequate-equipment-2/",
+  "notes": "Source: American Alpine Club Accidents, citing the Boulder County Sheriff's Office; climb year 2013. Distinct from id 2808 (Paul Nahon, Longs Peak Narrows, same date).",
+  "peak": "Eldorado Canyon",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

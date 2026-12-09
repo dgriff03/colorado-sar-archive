@@ -1,0 +1,18 @@
+{
+  "id": "d3e41e64-041e-40d9-9140-b16561bca430",
+  "date": "2021-07-03",
+  "summary": "A 69-year-old man from Longmont hiking with others became lightheaded and ill while descending the Fern Canyon Trail around 1 p.m.; rescuers met him on the trail, medically evaluated him, and escorted him down to Bear Canyon Road.",
+  "location": "Fern Canyon Trail, Chautauqua Park area",
+  "county": "Boulder",
+  "incident_type": "medical",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2021/07/three-rescue-missions-executed-in-one-day-from-trails-in-boulder-county-copy/",
+  "notes": "Date approximate: article carries no printed date; search-index age 1,984 days before 2026-12-09 = publication Sun 2021-07-04; article says the incidents happened 'Saturday' and the sheriff 'said Sunday' -> Sat 2021-07-03. One of three same-day Boulder rescues in this article.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

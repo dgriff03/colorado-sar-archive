@@ -1,0 +1,18 @@
+{
+  "id": "a6195eab-cda6-444f-9872-ae1fb432b062",
+  "date": "2020-10-26",
+  "summary": "A 25-year-old man got his ankle stuck between two rocks while hiking back up a hill during a sledding trip on the NCAR-Bear Connector Trail and could not walk out; Rocky Mountain Rescue Group gave first aid and carried him 100-200 ft to a waiting vehicle, and he was driven to fire/medical personnel and transported to a local hospital. Rescue took ~1 hr 15 min.",
+  "location": "NCAR-Bear Connector Trail",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2020/10/injured-man-rescued-from-boulder-trail-after-hiking-accident/",
+  "notes": "Date approximate: article carries no printed date; search-index age 2,234 days = publication Tue 2020-10-27; article says 'announced Tuesday' and 'informed of the rescue Monday at around 3:10 p.m.' -> Mon 2020-10-26.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
