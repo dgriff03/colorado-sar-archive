@@ -1,0 +1,18 @@
+{
+  "id": "a95dc2c6-906e-4b47-aba7-eafe04ace4be",
+  "date": "2018-09-12",
+  "summary": "A climber suffered serious injuries to his face after falling off the Second Flatiron outside Boulder on a Wednesday afternoon.",
+  "location": "Second Flatiron, Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "unknown",
+  "victims": 1,
+  "responding_agency": "",
+  "source_urls": "https://www.alpineinstitute.com/climbing-and-outdoor-news-from-here-and-abroad-9-13-18/",
+  "notes": "Run 1036 chunk B (Boulder Weekly via Alpine Institute roundup): Denver Post quote via the AAI roundup dated 9/13/18; 'Wednesday afternoon' = 2018-09-12. Outcome unknown - transport/hospitalization not stated in the roundup; the Denver Post original is policy-blocked for direct reading.",
+  "peak": "The Flatirons",
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": null,
+  "place_type": null
+}

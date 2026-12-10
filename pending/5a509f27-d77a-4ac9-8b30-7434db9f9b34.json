@@ -1,0 +1,18 @@
+{
+  "id": "5a509f27-d77a-4ac9-8b30-7434db9f9b34",
+  "date": "2026-12-01",
+  "summary": "79-year-old motorcyclist Leslie Holien lost control of his BMW motorcycle on an icy stretch of Colorado Highway 141 near milepost 94, about 2 miles south of the Mesa County line, went across the northbound lanes and down a steep embankment into thick oak brush about 37 feet from the roadway, hidden from passing motorists; reported missing to the Montrose Police Department on Dec 4 after family could not reach him; an Intermountain Life Flight crew from Moab spotted the motorcycle from the air at about 10:25 a.m. on Dec 8, landed on the highway and found Holien conscious and calling for help; airlifted to a local hospital with moderate injuries and complications from prolonged exposure to extreme cold",
+  "location": "Colorado Highway 141 near milepost 94",
+  "county": "Montrose",
+  "incident_type": "vehicle",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Colorado State Patrol; Montrose Police Department; Intermountain Life Flight",
+  "source_urls": "https://mckinneytimes.com/stories/79-year-old-motorcyclist-found-alive-several-days-after-crashing-on-highway-141-in-montrose-county,2331267|https://brightgram.com/state/colorado/10958376/79-year-old-motorcyclist-rescued-nearly-7-days-after-crash-on-colorado-highway-141/",
+  "notes": "Freshness sweep 2026-12-10: KRDO article (via McKinney Times republication, parent-opened live) + KJCT article (via Brightgram, parent-opened live). Crash ~1 p.m. Tue Dec 1, 2026 (weekday-verified); last seen ~11:20 a.m. Dec 1; helmeted, proper endorsement; Montrose PD requested Life Flight aerial search; exact crash day/time not fully determined per CSP. Scope note: highway crash with a multi-day missing-person search and requested aerial search + helicopter evacuation; filed as vehicle/airlifted per the Alpine 2026-132 vehicle precedent.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

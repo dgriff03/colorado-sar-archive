@@ -1,0 +1,18 @@
+{
+  "id": "b310af45-d787-494f-b2ae-8b38ffe28130",
+  "date": "2014-04-08",
+  "summary": "A 60-year-old skier was seriously injured in a collision with an unidentified male snowboarder under the Cinch Express Lift near the intersection of the Sheephorn and Centennial runs, just above Spruce Saddle Lodge, Beaver Creek, around 3:30 p.m.; the snowboarder told the victim he would call for help, then fled before ski patrol arrived. Beaver Creek Ski Patrol gave emergency aid; the victim was transported to a hospital, then to a Denver-area hospital. The Eagle County Sheriff's Office sought witnesses and the suspect.",
+  "location": "Beaver Creek, under Cinch Express Lift near Sheephorn/Centennial runs, above Spruce Saddle Lodge",
+  "county": "Eagle",
+  "incident_type": "other",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Beaver Creek Ski Patrol; Eagle County Sheriff's Office",
+  "source_urls": "https://www.realvail.com/sheriff-seeks-suspect-skier-snowboarder-collision-beaver-creek/a800/",
+  "notes": "Run 1036 chunk A (Vail Daily): resolves the April-2014 Beaver Creek collision parked since run 1015; article published 2014-04-15 says the collision occurred 'Tuesday, April 8, at about 3:30 p.m.' Coded other/injury per the id 3898 Bachelor Gulch collision precedent (same pattern, same source class).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
