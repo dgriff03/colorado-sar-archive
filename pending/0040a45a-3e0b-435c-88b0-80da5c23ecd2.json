@@ -1,0 +1,18 @@
+{
+  "id": "0040a45a-3e0b-435c-88b0-80da5c23ecd2",
+  "date": "2014-07-24",
+  "summary": "Mary Johnson, 57, of Dallas, Texas, drowned on a commercial Timberline Tours trip when the guide fell from the raft entering Class V Pine Creek Rapids on the Arkansas River about 14 miles north of Buena Vista (river at 853 cfs); the raft lodged in a suck hole and threw several occupants in, all of whom swam to shore except Johnson, who was pulled to shore by a safety kayaker; CPR by the kayaker and Chaffee County EMS was unsuccessful and she was pronounced dead at the scene around noon.",
+  "location": "Pine Creek Rapids, Arkansas River ~14 mi north of Buena Vista",
+  "county": "Chaffee",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Chaffee County EMS; Chaffee County Search and Rescue North; Chaffee County Sheriff's Office; Colorado Parks and Wildlife; Chaffee County Fire",
+  "source_urls": "https://www.americanwhitewater.org/accident/2014-07-24-arkansas-02-granite-to-numbers-launch-site-does-not-apply/",
+  "notes": "American Whitewater accident record embedding FOX21/Chaffee County Sheriff's Office release posted 07/24/2014 (Thursday-verified) + Gazette account. Run 1037 chunk C.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

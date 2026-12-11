@@ -1,0 +1,18 @@
+{
+  "id": "a8046cc6-26c9-40b5-a6b4-0f8f7cb0af65",
+  "date": "2026-12-08",
+  "summary": "Solo hiker Aidan Alvidrez summited Mount Elbert around 2 p.m. Tuesday Dec 8, became disoriented on the descent in snow and strong winds after his phone froze and shut off, losing GPS; reported missing late Tuesday by his roommate while Lake County Search and Rescue searched in brutal conditions (wind erasing footprints near 12,000 ft, aerial help limited). He followed moose tracks along a river, struggled through waist-deep snow and repeatedly fell into the water, spent the night in a tree, then found an unoccupied cabin Wednesday, broke a window to get inside, charged his phone and called 911; hospitalized with frostbite on his toes after ~26 hours out",
+  "location": "Mount Elbert",
+  "county": "Lake",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Lake County Search and Rescue",
+  "source_urls": "https://www.9news.com/article/news/local/colorado-hiker-shares-survival-story-after-getting-lost-in-freezing-conditions-on-mount-elbert/73-c22edd44-66d2-40dd-8343-56faae858fed|https://kosi101.com/colorado-hiker-survives-dangerous-night-on-mt-elbert/",
+  "notes": "Freshness sweep 2026-12-11: 9NEWS report (Dec 10, via Brightgram parent-opened live; 9news.com itself policy-blocked for browser.open) + KOSI 101.1 recap of 9NEWS (published 2026-12-10T18:41:55-07:00, parent-opened live). Surname spelled Alvidrez by 9NEWS/Brightgram, Albidrez by KOSI — 9NEWS spelling used. Date Tue Dec 8, 2026 (weekday-verified); located Wed Dec 9 after self-rescue to cabin.",
+  "peak": "Mount Elbert",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

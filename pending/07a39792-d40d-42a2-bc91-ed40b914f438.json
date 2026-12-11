@@ -1,0 +1,18 @@
+{
+  "id": "07a39792-d40d-42a2-bc91-ed40b914f438",
+  "date": "2011-06-02",
+  "summary": "Susan Pyeatt-Terpening, 65, of Glendale, Arizona, drowned after a raft on a co-worker team-building trip overturned at Needles Eye on the Colorado River near Radium; a possible-drowning report came in at 3:15 p.m., she was removed from the river at the Radium BLM Campground and pronounced dead there; Grand County Search and Rescue and Grand County EMS responded.",
+  "location": "Needles Eye, Colorado River near Radium (recovered at Radium BLM Campground)",
+  "county": "Grand",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Grand County Search and Rescue; Grand County EMS; Grand County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/accident/2011-06-17-colorado-river-near-radium-does-not-apply/",
+  "notes": "American Whitewater accident record embedding Denver Post account posted 06/03/2011 ('Thursday afternoon' = Thursday 2011-06-02, weekday-verified; AW accident_date/slug 2011-06-17 appears erroneous - date-pin rule applied). Run 1037 chunk C.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
