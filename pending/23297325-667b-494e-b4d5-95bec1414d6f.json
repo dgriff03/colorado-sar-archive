@@ -1,0 +1,18 @@
+{
+  "id": "23297325-667b-494e-b4d5-95bec1414d6f",
+  "date": "2016-08-16",
+  "summary": "A 36-year-old man from Lakewood was rescued from the Second Flatiron near Boulder on a Tuesday morning after spending the night stranded on the rock.",
+  "location": "Second Flatiron, near Boulder",
+  "county": "Boulder",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "",
+  "source_urls": "https://www.alpineinstitute.com/climbing-and-outdoor-news-from-here-and-abroad-8-18-16/",
+  "notes": "Run 1036 chunk B (Boulder Weekly via Alpine Institute roundup): 9News quote via the AAI roundup dated 8/18/16; 'Tuesday morning' = 2016-08-16. Responding agency not stated in the roundup (the 9News original would name it).",
+  "peak": "The Flatirons",
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": null,
+  "place_type": null
+}
