@@ -13,6 +13,6 @@
   "peak": null,
   "setting": null,
   "detail_score": "MECHANISM_SINGLE_SOURCE",
-  "place": null,
-  "place_type": null
+  "place": "Lake Pueblo State Park",
+  "place_type": "lake"
 }
