@@ -1,0 +1,18 @@
+{
+  "id": "59135062-ddfd-4158-8467-80c32c73f9ff",
+  "date": "2023-06-15",
+  "summary": "48-year-old woman who entered Boulder Creek to help a family member was swept away by the current; bystanders pulled her to the south bank and began CPR; firefighters swam her to the north bank; taken to hospital in critical condition and died over the weekend.",
+  "location": "Boulder Creek, Boulder",
+  "county": "Boulder",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Boulder Fire-Rescue; Boulder Police; Boulder Emergency Squad; American Medical Response",
+  "source_urls": "https://bouldercolorado.gov/news/woman-dies-after-being-pulled-creek",
+  "notes": "Date is the rescue date (Thu June 15, 2023; died over the weekend). Year confirmed by the article's ~June 2023 crawl age plus the KSUT Aug 2023 roundup counting three 2023 Boulder Creek deaths. City's fifth water rescue in two weeks. Incidental find while chasing a Mountain-Ear lead; source is the City of Boulder, not the Mountain-Ear.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
