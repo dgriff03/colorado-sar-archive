@@ -1,0 +1,18 @@
+{
+  "id": "f23c1cb8-8430-40dc-a354-c6b04fc6c88e",
+  "date": "2015-02-21",
+  "summary": "Four anglers — Ben Adair IV, 11, Alan Hueycutt, 47, Eric Kaiser, 55, and Steven Kaiser, 66 — drove an ATV and a Ford Ranger through thin ice near the power plant during the Twin Lakes Ice Fishing Tournament; all four ended up in open water/on drifting ice, Hueycutt in the water 10-15 minutes; bystander Patrick Duncan, 33, paddled out in a flat-bottom boat and pulled the boy and Steven Kaiser in; all four survived with no hypothermia or frostbite.",
+  "location": "Twin Lakes, near the power plant, Twin Lakes Reservoir",
+  "county": "Lake",
+  "incident_type": "other",
+  "outcome": "rescued",
+  "victims": 4,
+  "responding_agency": "Lake County Fire Department; Lake County Sheriff's Office; Lake County SAR (dispatched, ~30 min away; rescue completed by bystander)",
+  "source_urls": "https://www.themountainmail.com/news/article_e20d3f12-bc3a-11e4-b715-e3df9c3da5b3.html",
+  "notes": "Date approximate/inferred: article carries no printed date; TownNews UUID-v1 publication timestamp Tue 2015-02-24 15:36 UTC (parent-decoded), incident 'Saturday' of the Twin Lakes Ice Fishing Derby -> Sat 2015-02-21; method validated against four already-indexed Mountain Mail rows (pub lags 1-7 days).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

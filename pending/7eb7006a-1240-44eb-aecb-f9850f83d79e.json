@@ -1,0 +1,18 @@
+{
+  "id": "7eb7006a-1240-44eb-aecb-f9850f83d79e",
+  "date": "2019-07-05",
+  "summary": "Unidentified 57-year-old man drowned after the private raft he was in (5 people) hit a rock and flipped at Bear Creek Falls rapid on the Arkansas River (Salida to Rincon section); four companions were rescued by nearby kayakers, the victim was carried downstream, pulled out face-down, and died at the scene despite CPR by Arkansas Headwaters rangers.",
+  "location": "Bear Creek Falls rapid, Arkansas River, Salida to Rincon section",
+  "county": "Chaffee",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Arkansas Headwaters Recreation Area rangers; Chaffee County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/accident/2019-07-05-arkansas-07-salida-to-rincon-does-not-apply/",
+  "notes": "American Whitewater accident record 67482 reproducing the AP report (parent-verified live + corroborated by search result: 5-person raft, kayakers rescued four, CPR by AHRA rangers); victim unnamed, 57. Second 2019 Chaffee row (with id 3844). Found via the Mountain Mail chunk sweep; source is AWW, not the Mountain Mail.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
