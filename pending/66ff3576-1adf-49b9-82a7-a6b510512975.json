@@ -1,0 +1,18 @@
+{
+  "id": "66ff3576-1adf-49b9-82a7-a6b510512975",
+  "date": "2010-03-04",
+  "summary": "A 23-year-old male climber and his friend began to rappel the Redguard route in Eldorado Canyon State Park sometime around 7:00 p.m., descended in the wrong spot and became stuck; they called two friends, then 911 after several hours. Rocky Mountain Rescue performed a technical rescue of the two stuck climbers and evacuated them without incident and injury.",
+  "location": "Redguard route, Eldorado Canyon State Park",
+  "county": "Boulder",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 2,
+  "responding_agency": "Boulder County Sheriff's Office",
+  "source_urls": "http://aac-publications.s3.amazonaws.com/documents/anam/2011/PDF/ANAM_2011_10_1_043b.pdf",
+  "notes": "Year approximate: ANAM_2011 PDF gives only 'March 4'; ANAM_2011 covers 2010 climbs (publication year = climb year + 1, verified on the live AAC site: Redgarden article Climb Year 2013 / Publication Year 2014).",
+  "peak": "Eldorado Canyon",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

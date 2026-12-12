@@ -1,0 +1,18 @@
+{
+  "id": "6214df09-7e66-4988-bc1a-755cd8e461b2",
+  "date": "2021-07-03",
+  "summary": "A 51-year-old man visiting from Laramie, Wyoming, called 911 around 2:45 p.m. after a rainstorm made the rock too slick to climb up or down on the Second Flatiron; rescuers climbed to him and escorted him to the ground and back to the trailhead.",
+  "location": "Second Flatiron",
+  "county": "Boulder",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2021/07/three-rescue-missions-executed-in-one-day-from-trails-in-boulder-county-copy/",
+  "notes": "Date approximate: same search-index-age method as the Fern Canyon insert from this article (publication Sun 2021-07-04; incidents 'Saturday' -> Sat 2021-07-03). One of three same-day Boulder rescues in this article.",
+  "peak": "The Flatirons",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

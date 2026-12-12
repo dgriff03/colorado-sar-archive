@@ -1,0 +1,18 @@
+{
+  "id": "2a5e6a20-8985-4540-9e93-26463e3815c5",
+  "date": "2017-03-17",
+  "summary": "A young boy hiking with his family fell near Gold Camp Road in southwest Colorado Springs on a Friday afternoon and was dead when a high-angle rescue team found him; police investigated the fall as an accident. Name and exact age not released.",
+  "location": "Gold Camp Road, southwest Colorado Springs",
+  "county": "El Paso",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "",
+  "source_urls": "https://www.newslocker.com/en-us/region/aurora/boy-falls-to-death-hiking-with-family-in-colorado-springs/",
+  "notes": "Date pinned: NewsLocker item timestamped Mon 2017-03-20 14:31 reports the boy 'fell near Gold Camp Road on Friday afternoon'; the Friday before is Mar 17, 2017. Source is NewsLocker reproducing the Gazette report (original Gazette URL is a goo.gl short link). Source does not name the responding agency. Fills the El Paso 2017 zero-row year.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": null,
+  "place_type": null
+}

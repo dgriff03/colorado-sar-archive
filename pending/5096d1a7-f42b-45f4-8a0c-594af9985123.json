@@ -1,0 +1,18 @@
+{
+  "id": "5096d1a7-f42b-45f4-8a0c-594af9985123",
+  "date": "2012-04-27",
+  "summary": "A hiker on the lower Barr Trail suffered chest pains and went into cardiac arrest after El Paso County Search and Rescue reached him; rescuers successfully defibrillated him and he survived. It is unknown whether he had hiked the Incline or only the Barr Trail.",
+  "location": "lower Barr Trail, Manitou Springs",
+  "county": "El Paso",
+  "incident_type": "medical",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "El Paso County Search and Rescue",
+  "source_urls": "https://www.manitouincline.com/news/death-on-the-incline/",
+  "notes": "Date approximate (+/-1 day): manitouincline.com post written the afternoon of the May 8, 2012 McMichael death (id 3067) says 'a week and a half ago' SAR responded to the lower Barr Trail call; May 8 minus ~10-11 days = Apr 27-28, 2012; filed as 2012-04-27. Source URL also sits on id 3067 - the same post covers both the McMichael death and this earlier Barr Trail arrest (distinct incidents).",
+  "peak": "Pikes Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
