@@ -1,0 +1,18 @@
+{
+  "id": "35c03984-7e2f-497c-a15b-a3bf79a74327",
+  "date": "2011-06-23",
+  "summary": "Frank Diskin, 69, of Parsons, Kansas, drowned after a commercial Rocky Mountain Adventures raft 'dump-trucked' near the Mishawaka Inn on the Cache la Poudre River at about 12:40 p.m., sweeping four people downriver; one companion broke a leg and was rescued and two uninjured rafters were retrieved from an island near the inn; the coroner ruled heart-disease complications also contributed to Diskin's death.",
+  "location": "Cache la Poudre River near Mishawaka Inn, Poudre Canyon Highway",
+  "county": "Larimer",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 2,
+  "responding_agency": "Larimer County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/content/Accident/detail/accidentid/3499",
+  "notes": "American Whitewater accident record embedding Denver Post accounts posted 06/24-06/25/2011 (Thursday 2011-06-23, weekday-verified). Victims = 1 fatality + 1 broken leg. Rescuer of companions not named in source; sheriff's office is reporting/responding authority. Run 1037 chunk C.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
