@@ -1,0 +1,18 @@
+{
+  "id": "7fb91667-c4f3-4b75-ac98-7c2995c9bc14",
+  "date": "2018-12-16",
+  "summary": "Daniel Giger, 21, University of Colorado Boulder student from Newport Beach, California, collided with a tree on an intermediate trail on Peak 7 at Breckenridge Ski Resort Sunday afternoon before 4 p.m.; Breckenridge Ski Patrol responded and he was transported to St. Anthony Summit Medical Center in Frisco, where he was pronounced deceased.",
+  "location": "Peak 7, Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol; Summit County Sheriff's Office",
+  "source_urls": "https://www.skitalk.com/threads/breckenridge-skiing-death-daniel-giger.13039/|https://alwaysmountaintime.com/ksmt/local-news/family-remembers-boulder-student-who-died-in-breckenridge-skiing-accident-as-adventurous-daring/",
+  "notes": "Run 1038 insert (Unofficial Networks chunk bycatch — no UN article surfaced; Summit Daily original is policy-blocked for text fetch, so inserted from SkiTalk thread quoting the Summit County Sheriff's Office release plus KSMT/alwaysmountaintime republication of the Summit Daily family article, both parent-opened live; bycatch precedent disclosed). Date explicit: Sunday Dec. 16, 2018 (weekday-verified).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "DETAILED_MULTIPLE_SOURCES",
+  "place": "Peak 7",
+  "place_type": "peak"
+}

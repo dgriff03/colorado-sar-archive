@@ -1,0 +1,18 @@
+{
+  "id": "337d25d9-4b92-4de7-8d02-5c23ecc52a0a",
+  "date": "2016-07-03",
+  "summary": "Overdue party of two plus a dog on the Summerville Trail in Taylor Canyon; Western State Colorado University Mountain Rescue Team searched and located them; CBSAR on standby only, did not field a team.",
+  "location": "Summerville Trail, Taylor Canyon",
+  "county": "Gunnison",
+  "incident_type": "lost/stranded",
+  "outcome": "located",
+  "victims": 2,
+  "responding_agency": "Western State Colorado University Mountain Rescue Team",
+  "source_urls": "https://crestedbuttenews.com/2016/07/summer-season-keeps-search-and-rescue-ems-busy-around-valley/",
+  "notes": "Run 1038 insert (CBN 2016 roundup, Sunday call = 2016-07-03). Parent-opened live.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Summerville Trail",
+  "place_type": "trail"
+}

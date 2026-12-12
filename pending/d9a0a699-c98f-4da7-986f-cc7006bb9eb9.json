@@ -1,0 +1,18 @@
+{
+  "id": "d9a0a699-c98f-4da7-986f-cc7006bb9eb9",
+  "date": "2022-10-08",
+  "summary": "49-year-old hiker with a lower-leg injury in the Bridal Veil Falls area, ~21 mi from the same-day Hope Lake mission; sheriff's air resource assisted after finishing the first mission; hiker brought to safety with deputies and Telluride Police.",
+  "location": "Bridal Veil Falls area, Telluride",
+  "county": "San Miguel",
+  "incident_type": "injury",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "San Miguel County Sheriff's Office Search and Rescue; Telluride Police Department",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2022/10/2-incidents-leave-hikers-injured-in-san-miguel-county/",
+  "notes": "Run 1038 insert (San Miguel chunk). Same Gazette article and date pin as the Hope Lake insert (Saturday 2022-10-08). Parent-opened live.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Bridal Veil Falls",
+  "place_type": "waterfall"
+}

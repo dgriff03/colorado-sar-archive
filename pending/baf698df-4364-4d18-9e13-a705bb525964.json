@@ -1,0 +1,18 @@
+{
+  "id": "baf698df-4364-4d18-9e13-a705bb525964",
+  "date": "2020-10-10",
+  "summary": "Parked Jeep Wrangler Sport rolled driverless down several Black Bear Pass switchbacks onto Bridal Veil Road after the 22-year-old driver stepped out to spot another vehicle; 23-year-old female passenger ejected with serious spinal injuries, flown from Telluride Medical Center to St. Mary's Hospital, Grand Junction; driver thrown into rocks with minor injuries; two dogs survived.",
+  "location": "Black Bear Pass switchbacks / Bridal Veil Road, Telluride",
+  "county": "San Miguel",
+  "incident_type": "vehicle",
+  "outcome": "transported, hospitalized",
+  "victims": 2,
+  "responding_agency": "San Miguel County Sheriff's Office; Telluride EMS",
+  "source_urls": "https://www.thedrive.com/news/37023/this-jeep-wrangler-is-completely-unrecognizable-after-falling-off-colorados-black-bear-pass",
+  "notes": "Run 1038 insert (San Miguel chunk). The Drive states incident occurred Oct. 10 (2020; updated Oct. 14, 2020), quoting San Miguel County Sheriff's Office release; 2020-10-10 was a Saturday. Parent-opened live.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Black Bear Pass Switchbacks",
+  "place_type": "pass"
+}

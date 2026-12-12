@@ -1,0 +1,18 @@
+{
+  "id": "ee26637f-5a07-4be3-bf44-b6c6d312be43",
+  "date": "2018-02-25",
+  "summary": "Male skier died after hitting a tree at Keystone Resort shortly before 1 p.m. Sunday; CPR in progress when Summit County officials responded; Keystone Ski Patrol transported him to Saint Anthony Keystone Medical Clinic, where he was pronounced dead; identity not released in initial reports.",
+  "location": "Keystone Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Keystone Ski Patrol; Summit County Sheriff's Office",
+  "source_urls": "https://snowbrains.com/skier-dies-after-hitting-a-tree-at-keystone-resort-co-on-sunday/",
+  "notes": "Run 1038 insert (Unofficial Networks chunk bycatch — UN covered it in a combined article whose URL was unrecoverable; inserted from SnowBrains reporting the Summit County Sheriff's Office release, parent-opened live; bycatch precedent disclosed). SnowBrains published 2018-02-26 reporting Sunday incident = 2018-02-25 (weekday-verified). Resort tree-collision fatality, cf. id 2669.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Keystone Resort",
+  "place_type": "ski_area"
+}

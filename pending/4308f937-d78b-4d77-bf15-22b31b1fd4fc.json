@@ -1,0 +1,18 @@
+{
+  "id": "4308f937-d78b-4d77-bf15-22b31b1fd4fc",
+  "date": "2016-07-04",
+  "summary": "Intoxicated female at Long Lake; CBSAR team went up and helped carry her out.",
+  "location": "Long Lake, Crested Butte area",
+  "county": "Gunnison",
+  "incident_type": "medical",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Crested Butte Search and Rescue",
+  "source_urls": "https://crestedbuttenews.com/2016/07/summer-season-keeps-search-and-rescue-ems-busy-around-valley/",
+  "notes": "Run 1038 insert (CBN 2016 roundup, Monday call = 2016-07-04). Parent-opened live.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Long Lake",
+  "place_type": "lake"
+}
