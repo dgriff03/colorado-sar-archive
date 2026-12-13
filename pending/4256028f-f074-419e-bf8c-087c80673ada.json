@@ -1,0 +1,18 @@
+{
+  "id": "4256028f-f074-419e-bf8c-087c80673ada",
+  "date": "2022-05-20",
+  "summary": "Two campers in their 20s reported in distress about 6 miles up the Conundrum Creek Trail, one reported suffering frostbite and unable to move, gear broken and unable to make food; Mountain Rescue Aspen ground team (17 members total) made contact at 5:04 p.m., found no serious injuries, and both campers walked out with assistance; out of field about 11:30 p.m.",
+  "location": "Conundrum Creek Trail, about 6 mi in, south of Aspen",
+  "county": "Pitkin",
+  "incident_type": "injury",
+  "outcome": "walked out",
+  "victims": 2,
+  "responding_agency": "Mountain Rescue Aspen; Pitkin County Sheriff's Office",
+  "source_urls": "https://snowbrains.com/campers-unprepared-for-change-in-weather-suffer-frostbite-and-require-rescue-near-aspen-co/",
+  "notes": "Run 1039 insert (Pitkin SO chunk). PCSO release via SnowBrains (published 2022-05-27); report May 20, 2022, 12:40 p.m. (Friday, weekday-verified). Frostbite was the initial report; no serious injuries on contact. Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Conundrum Creek Trail",
+  "place_type": "trail"
+}

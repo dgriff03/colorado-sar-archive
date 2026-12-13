@@ -1,0 +1,18 @@
+{
+  "id": "7848a77e-f027-46b0-ab0c-50548fc49c39",
+  "date": "2020-01-04",
+  "summary": "25-year-old snowboarder fell about 100 ft from cliffs on the south side of Quandary Peak near the Blue Lakes dam and called 911 about 1:30 p.m.; 15 Summit County Rescue Group rescuers on snowmobiles found him about 100 ft above the Blue Lakes road, his board some 200 vertical ft above him on a cliff band; Flight for Life landed on the road below the dam and transported him to hospital; injuries not reported.",
+  "location": "Quandary Peak, south side near Blue Lakes dam",
+  "county": "Summit",
+  "incident_type": "fall",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Summit County Rescue Group; Flight for Life",
+  "source_urls": "https://alwaysmountaintime.com/ksmt/local-news/volunteers-rescue-man-who-fell-100-feet-on-quandary-peak/",
+  "notes": "Run 1039 insert (Summit Daily chunk, KSMT syndication via Summit Daily). Embedded Summit County Rescue Group post dated Saturday, January 4, 2020 pins the date (weekday-verified). Parent-opened live; central dedupe clean (no Summit rows 2020-01-02..06).",
+  "peak": "Quandary Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

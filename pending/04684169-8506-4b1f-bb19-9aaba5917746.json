@@ -1,0 +1,18 @@
+{
+  "id": "04684169-8506-4b1f-bb19-9aaba5917746",
+  "date": "2016-09-13",
+  "summary": "Charlie Johnson, 55, of Wisconsin, hunting near Sunlight Mountain, got lost Tuesday night after leaving his campsite; friends called 911 when he had not returned by 11 p.m.; about 20 Mountain Rescue Aspen members were called out; he was found Wednesday afternoon in the Miner Basin area, reported as about 17 miles south of Sunlight, after a cold night out, and escorted back to his campsite; no injury reported.",
+  "location": "Miner Basin area, south of Sunlight Mountain",
+  "county": "Pitkin",
+  "incident_type": "lost/stranded",
+  "outcome": "located uninjured, escorted out",
+  "victims": 1,
+  "responding_agency": "Mountain Rescue Aspen; Pitkin County Sheriff's Office",
+  "source_urls": "https://www.kmts.com/news/news-242",
+  "notes": "Run 1039 insert (Pitkin SO chunk). KMTS roundup citing Pitkin County Sheriff's Office reports, published Friday 2016-09-16; lost Tuesday night = 2016-09-13, found Wednesday 2016-09-14 (weekday-verified). COUNTY FLAG: filed Pitkin per reporting/responding agency; Miner Basin GNIS coordinates plot near the Pitkin/Garfield/Mesa county lines and the '17 miles south' figure is approximate, so county is uncertain. Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Miner Basin",
+  "place_type": "other"
+}

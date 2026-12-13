@@ -1,0 +1,18 @@
+{
+  "id": "eb0326de-e95c-440a-9516-631784410975",
+  "date": "2021-06-05",
+  "summary": "Two women activated an SOS near Lost Man Lake, stranded in hazardous weather and difficult terrain, inadequately prepared, with creek levels rising; 20+ Mountain Rescue Aspen members brought gear, clothing, food and water and assisted them hiking out to Lower Lost Man; all rescuers out of the field by 2:00 a.m.; no injuries reported.",
+  "location": "Lost Man Lake area / Lost Man Trail, Hunter-Fryingpan Wilderness, east of Aspen",
+  "county": "Pitkin",
+  "incident_type": "lost/stranded",
+  "outcome": "escorted out uninjured",
+  "victims": 2,
+  "responding_agency": "Mountain Rescue Aspen; Pitkin County Sheriff's Office",
+  "source_urls": "https://snowbrains.com/2-unprepared-woman-rescue-colorado-wilderness/",
+  "notes": "Run 1039 insert (Pitkin SO chunk). PCSO/MRA release via SnowBrains; SOS Saturday, June 5, 2021, 4:45 p.m. (weekday-verified). Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Lost Man Lake",
+  "place_type": "lake"
+}
