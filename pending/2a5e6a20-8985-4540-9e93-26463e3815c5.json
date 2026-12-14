@@ -13,6 +13,6 @@
   "peak": null,
   "setting": "frontcountry",
   "detail_score": "HOW_MINIMAL_SOURCING",
-  "place": null,
-  "place_type": null
+  "place": "Gold Camp Road",
+  "place_type": "road"
 }

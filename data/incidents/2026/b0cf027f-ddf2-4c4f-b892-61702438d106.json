@@ -13,6 +13,6 @@
   "peak": null,
   "setting": "wilderness",
   "detail_score": "DETAILED_MULTIPLE_SOURCES",
-  "place": null,
-  "place_type": null
+  "place": "Swampy Pass",
+  "place_type": "pass"
 }

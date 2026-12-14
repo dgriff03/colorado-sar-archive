@@ -13,6 +13,6 @@
   "peak": null,
   "setting": "wilderness",
   "detail_score": "HOW_MINIMAL_SOURCING",
-  "place": null,
-  "place_type": null
+  "place": "Flat Tops Wilderness",
+  "place_type": "wilderness"
 }

@@ -13,6 +13,6 @@
   "peak": null,
   "setting": "wilderness",
   "detail_score": "MECHANISM_SINGLE_SOURCE",
-  "place": null,
-  "place_type": null
+  "place": "Florence River Park",
+  "place_type": "park"
 }

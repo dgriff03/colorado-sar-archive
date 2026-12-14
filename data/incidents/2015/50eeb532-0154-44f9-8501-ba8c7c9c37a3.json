@@ -13,6 +13,6 @@
   "peak": null,
   "setting": "wilderness",
   "detail_score": "BASIC_FACTS",
-  "place": null,
-  "place_type": null
+  "place": "Fryingpan River",
+  "place_type": "river"
 }

@@ -13,7 +13,7 @@
   "peak": null,
   "setting": "frontcountry",
   "detail_score": "MECHANISM_SINGLE_SOURCE",
-  "place": null,
-  "place_type": null,
+  "place": "Betasso Loop Trail",
+  "place_type": "trail",
   "legacy_id": 3731
 }
