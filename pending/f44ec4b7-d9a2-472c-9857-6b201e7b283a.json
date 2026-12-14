@@ -1,0 +1,18 @@
+{
+  "id": "f44ec4b7-d9a2-472c-9857-6b201e7b283a",
+  "date": "2022-10-08",
+  "summary": "28-year-old Cortez woman fell after a wrong turn near Poverty Gulch on the Hope Lake trail (~17 mi from Telluride), lower-leg injury, unable to bear weight; sheriff's air resource inserted SAR, who litter-carried her to the helicopter; pair returned to their vehicles and sought medical care on their own.",
+  "location": "Hope Lake Trail / Poverty Gulch area",
+  "county": "San Miguel",
+  "incident_type": "injury",
+  "outcome": "carried out, airlifted",
+  "victims": 1,
+  "responding_agency": "San Miguel County Sheriff's Office Search and Rescue",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2022/10/2-incidents-leave-hikers-injured-in-san-miguel-county/",
+  "notes": "Run 1038 insert (San Miguel chunk). Gazette article (Oct. 2022 URL) says SAR deployed 'on Saturday'; Telluride Local News Oct. 12, 2022 episode leads with the two San Miguel SAR missions, pinning Saturday 2022-10-08 (weekday-verified). Shared article URL with the same-day Bridal Veil Falls insert. Parent-opened live.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Hope Lake Trail",
+  "place_type": "trail"
+}

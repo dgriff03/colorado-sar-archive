@@ -1,0 +1,18 @@
+{
+  "id": "add958c6-432a-4fd0-b21f-3697fd1e1bb8",
+  "date": "2016-07-03",
+  "summary": "Woman thrown from a horse at Fantasy Ranch; CBSAR assisted EMS and she was evacuated by helicopter to St. Mary's Medical Center in Grand Junction; extent of injuries not reported.",
+  "location": "Fantasy Ranch, Crested Butte area",
+  "county": "Gunnison",
+  "incident_type": "injury",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Crested Butte Search and Rescue; Crested Butte Fire Protection District EMS",
+  "source_urls": "https://crestedbuttenews.com/2016/07/summer-season-keeps-search-and-rescue-ems-busy-around-valley/",
+  "notes": "Run 1038 insert (CBN 2016 roundup, Sunday call = 2016-07-03). Parent-opened live.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Fantasy Ranch",
+  "place_type": "other"
+}

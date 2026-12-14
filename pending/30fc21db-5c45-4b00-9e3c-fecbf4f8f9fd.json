@@ -1,0 +1,18 @@
+{
+  "id": "30fc21db-5c45-4b00-9e3c-fecbf4f8f9fd",
+  "date": "2015-08-01",
+  "summary": "Elderly Florida couple's off-highway vehicle slid off Black Bear Pass near the 'steps' above Telluride while turning around, rolling several times ~75 yards and landing on its roof; 20+ responders conducted a 90-minute extraction; the 70-year-old wife had non-life-threatening injuries, the 70-year-old driver reported no injury; pass closed several hours with 100+ vehicles queued.",
+  "location": "Black Bear Pass, near the 'steps', above Telluride",
+  "county": "San Miguel",
+  "incident_type": "vehicle",
+  "outcome": "injury",
+  "victims": 2,
+  "responding_agency": "San Miguel County Sheriff's Office Search and Rescue; Telluride EMS/Fire",
+  "source_urls": "https://expeditionportal.com/sheriff-calls-for-the-closure-of-black-bear-pass-to-motor-vehicles/",
+  "notes": "Run 1038 insert (San Miguel chunk, non-CivicAlerts syndication angle). Date pinned by San Miguel County Sheriff release dated August 1, 2015, 'Saturday afternoon' (2015-08-01 was a Saturday); Expedition Portal published 2015-08-02. Names/ages from sheriff release text reproduced in forum repost found in parent search; summary paraphrased.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Black Bear Pass",
+  "place_type": "pass"
+}

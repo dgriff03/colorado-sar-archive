@@ -1,0 +1,18 @@
+{
+  "id": "348a0d2a-a845-4406-821c-c7a607f613f2",
+  "date": "2018-03-23",
+  "summary": "George Constantine, 72, of Denver, collided with a tree while skiing on Peak 9 at Breckenridge Ski Resort ~3:55 p.m. Friday; transported to the medical clinic and pronounced dead; coroner attributed death to exsanguination from blunt-force trauma; he was wearing a helmet.",
+  "location": "Peak 9, Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Summit County Sheriff's Office; Breckenridge Ski Patrol",
+  "source_urls": "https://snowbrains.com/fatal-tree-strike-breckenridge/",
+  "notes": "Run 1038 insert (Unofficial Networks chunk bycatch — no UN article surfaced; inserted from SnowBrains quoting Summit County Sheriff's Office and coroner statements, parent-opened live; bycatch precedent disclosed). Date explicit in sheriff statement: March 23, 2018 (Friday, weekday-verified).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Peak 9",
+  "place_type": "peak"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a971f337-6cf0-4b96-b4b5-beaa40ba0dd9",
+  "date": "2026-12-11",
+  "summary": "Missing 70-year-old man in the North Table Mountain area; Alpine Rescue Team paged at 7:17 p.m. (mission 2026-178); thin mission-log post, outcome unreported",
+  "location": "North Table Mountain area",
+  "county": "Jefferson",
+  "incident_type": "lost/stranded",
+  "outcome": "assist",
+  "victims": 1,
+  "responding_agency": "Alpine Rescue Team",
+  "source_urls": "https://alpinerescueteam.org/2026-178-team-paged-for-a-missing-70-yom-in-the-north-table-mountain-area/",
+  "notes": "Freshness sweep 2026-12-12: Alpine Rescue Team mission log 2026-178, dated December 11, 2026, paged 12/11/26 19:17 (parent-opened live). No corroborating news report found in sweep searches; outcome unreported in source.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "North Table Mountain",
+  "place_type": "peak"
+}

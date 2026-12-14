@@ -1,0 +1,18 @@
+{
+  "id": "177b1400-10d6-4c32-8a5d-1a451ddd629d",
+  "date": "2020-10-03",
+  "summary": "25-year-old Denver woman fell at least 30 ft at Bridal Veil Falls while climbing down to a 3.5-month-old puppy stuck in a chute after tumbling 15 ft; she landed on a male companion below and both slid another ~20 ft down scree; technical rope/litter rescue; woman transported via Telluride Regional Medical Center to St. Mary's Hospital, Grand Junction, with non-life-threatening traumatic injuries; man treated and released with minor injuries; puppy rope-rescued uninjured.",
+  "location": "Bridal Veil Falls, Telluride",
+  "county": "San Miguel",
+  "incident_type": "fall",
+  "outcome": "transported, hospitalized",
+  "victims": 2,
+  "responding_agency": "San Miguel County Search and Rescue; Telluride Fire Protection District",
+  "source_urls": "https://snowbrains.com/puppy-rescue-woman-falls-off-cliff/",
+  "notes": "Run 1038 insert (San Miguel chunk). SnowBrains published 2020-10-06 reporting 'Saturday afternoon' rescue; Saturday before publication = 2020-10-03 (weekday-verified). Source credits San Miguel County Sheriff's Office Facebook page photos; cited URL is the SnowBrains article, parent-opened live.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Bridal Veil Falls",
+  "place_type": "waterfall"
+}

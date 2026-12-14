@@ -1,0 +1,18 @@
+{
+  "id": "1659fba0-3406-40a5-85f3-061037dc9ff5",
+  "date": "2016-07-02",
+  "summary": "Overdue party of two hiking from Crested Butte toward Aspen (the 'Maroon Bells folks') did not arrive when family expected; CBSAR searched and located them unharmed, unaware anyone was looking for them.",
+  "location": "Crested Butte to Aspen hiking route (Maroon Bells area)",
+  "county": "Gunnison",
+  "incident_type": "lost/stranded",
+  "outcome": "located uninjured",
+  "victims": 2,
+  "responding_agency": "Crested Butte Search and Rescue",
+  "source_urls": "https://crestedbuttenews.com/2016/07/summer-season-keeps-search-and-rescue-ems-busy-around-valley/",
+  "notes": "Run 1038 insert (CBN 2016 roundup). Article published 2016-07-07, 'four calls in three days over the Fourth of July weekend' sequenced Saturday/Sunday/Sunday/Monday = 2016-07-02/03/03/04 (weekday-verified). Exact location/county not stated; Gunnison inferred from CBSAR response on the Crested Butte side. Shared roundup URL with three sibling inserts. Parent-opened live.",
+  "peak": "Maroon Bells",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
