@@ -1,0 +1,18 @@
+{
+  "id": "b7e81feb-1a15-480e-9735-8caeeaa21f65",
+  "date": "2019-05-21",
+  "summary": "Two snowboarders left Arapahoe Basin's Montezuma Bowl toward the south-face chutes of Lenawee Mountain, went too far east and got lost in whiteout; climbing back up, they triggered a small slide that carried one of them about 50 yards downhill; his companion self-exited and raised the alarm; Arapahoe Basin Ski Patrol and Summit County Rescue Group rescued the caught snowboarder after about 4.5 hours lost on the back of the mountain; no injuries reported.",
+  "location": "Montezuma Bowl backcountry / Lenawee Mountain, Arapahoe Basin",
+  "county": "Summit",
+  "incident_type": "avalanche",
+  "outcome": "rescued-uninjured",
+  "victims": 2,
+  "responding_agency": "Summit County Rescue Group; Arapahoe Basin Ski Patrol",
+  "source_urls": "https://snowbrains.com/lost-snowboarders-arapahoe-avalanche/",
+  "notes": "Run 1039 insert (Summit Daily chunk). SnowBrains published 2019-05-22 reporting the incident 'yesterday' and quoting Summit Daily coverage, pinning 2019-05-21 (Tuesday, weekday-verified). Victims=2 (both lost; one caught in slide and rescued, one self-rescued). Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Montezuma Bowl Backcountry",
+  "place_type": "other"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2b8d6e9c-0d60-4ca1-ba1c-0e96ee1c270a",
+  "date": "2019-08-10",
+  "summary": "54-year-old man from Austin, Texas, left his hiking group Friday morning to solo-attempt the 27-mile Four Pass Loop from Maroon Lake and camped Friday night in Fravert Basin; friends reported him overdue Saturday; 20+ Mountain Rescue Aspen volunteers in three teams found him near the West Maroon Pass summit at 3:30 p.m. Saturday, treated a knee injury, helped him to Crater Lake, then litter-carried him to an ambulance at the Maroon Bells day-use area.",
+  "location": "Near West Maroon Pass summit, Four Pass Loop, Maroon Bells-Snowmass Wilderness",
+  "county": "Pitkin",
+  "incident_type": "injury",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Mountain Rescue Aspen; Pitkin County Sheriff's Office",
+  "source_urls": "https://alwaysmountaintime.com/kske/local-news/texas-hiker-rescued-after-leaving-group-for-solo-attempt-of-four-pass-loop-near-aspen/",
+  "notes": "Run 1039 insert (Pitkin SO chunk). KSKE republication of Post Independent coverage of the Pitkin County Sheriff's Office Sunday-morning release; page last-updated stamp 2681 days before 2026-12-13 = Sunday 2019-08-11, pinning Friday 2019-08-09 start / Saturday 2019-08-10 rescue (weekday-verified; date inferred from stamp + weekday chain, flagged here). Parent-opened live; dedupe clean (no Pitkin rows August 2019).",
+  "peak": "Maroon Bells",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

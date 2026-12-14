@@ -1,0 +1,18 @@
+{
+  "id": "c239044e-2d76-4ae9-9f95-1d13d08e7db4",
+  "date": "2021-04-06",
+  "summary": "Two male hikers, one from Tampa, Florida and one dressed in shorts, became stuck on a cliff face near the Rim Trail north of Snowmass Village, too steep to move in any direction, and separated from each other; 12 Mountain Rescue Aspen volunteers fielded (7 more coordinating), climbers rappelled to each hiker and escorted/lowered them off the cliff to the trailhead; both uninjured and declined medical treatment; out of field 3:30 p.m.",
+  "location": "Rim Trail cliff face, north side of Snowmass Village",
+  "county": "Pitkin",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 2,
+  "responding_agency": "Mountain Rescue Aspen; Pitkin County Sheriff's Office; Snowmass Village Police Department",
+  "source_urls": "https://snowbrains.com/snowmass-hikers-dressed-shorts-rescued/",
+  "notes": "Run 1039 insert (Pitkin SO chunk). Pitkin County Sheriff's Office / Mountain Rescue Aspen release republished by SnowBrains; incident Tuesday, April 6, 2021, call 12:40 p.m. (weekday-verified). Parent-opened live; dedupe clean (Rim Trail token 0 rows).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Rim Trail Cliff Face",
+  "place_type": "trail"
+}
