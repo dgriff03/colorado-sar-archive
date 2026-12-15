@@ -1,0 +1,18 @@
+{
+  "id": "ee251adb-e126-4c75-afac-a9982f7c5b87",
+  "date": "2026-12-14",
+  "summary": "Adult fell through the ice on a pond at Meadow Hills Golf Course in Aurora while trying to rescue their dog, which had fallen through first, and could not escape; Aurora Fire Rescue ladder firefighters in drysuits, tethered to personnel on shore, pulled the adult out first and then the dog after a 3:21 p.m. 911 report; the person was taken to a hospital and the dog to an animal hospital for cold-exposure treatment, both expected to be OK",
+  "location": "Meadow Hills Golf Course pond (3609 S. Dawson St.), Aurora",
+  "county": "Arapahoe",
+  "incident_type": "other",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Aurora Fire Rescue",
+  "source_urls": "https://krystal93.com/adult-rescued-by-aurora-firefighters-after-falling-through-ice-trying-to-save-dog/",
+  "notes": "Freshness sweep 2026-12-15: Krystal 93 carrying the Denver7 report (published 2026-12-14 19:47 MST, parent-opened live), reporting Aurora Fire Rescue's account; adult unnamed in source; county Arapahoe per Meadow Hills Golf Course address listing (3609 S Dawson St, Aurora, CO 80014, Arapahoe County). Precedent for scope/type: id 3908 (2026-11-17 Sand Creek Park ice fatality, other/frontcountry).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Meadow Hills Golf Course",
+  "place_type": "other"
+}

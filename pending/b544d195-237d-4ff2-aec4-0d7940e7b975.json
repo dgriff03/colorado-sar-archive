@@ -1,0 +1,18 @@
+{
+  "id": "b544d195-237d-4ff2-aec4-0d7940e7b975",
+  "date": "2023-04-08",
+  "summary": "Skier with a knee injury on North Walton Peak on Rabbit Ears Pass; four Routt County Search and Rescue members reached her by snowmobile within 90 minutes and transported her to a waiting ambulance.",
+  "location": "North Walton Peak, Rabbit Ears Pass",
+  "county": "Routt",
+  "incident_type": "injury",
+  "outcome": "evacuated",
+  "victims": 1,
+  "responding_agency": "Routt County Search and Rescue",
+  "source_urls": "https://myemail.constantcontact.com/Far-Routt-Newsletter.html?soid=1139552188087&aid=EHViCibaO8M",
+  "notes": "Far Routt Newsletter, Summer Edition August 2023, RCSAR mission summaries (April 8, 2023 entry); hospital not stated. Mission missed when this edition was first mined (ids 1198/1200/1218 cite the same newsletter). Bycatch via backfill run 1041 Steamboat Pilot chunk.",
+  "peak": "Rabbit Ears Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
