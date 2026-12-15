@@ -1,0 +1,18 @@
+{
+  "id": "c09dc021-b0d6-4764-b706-b54d4fad5d06",
+  "date": "2018-06-27",
+  "summary": "Injured man near the Geneva Lake trailhead; Marble Fire and West Elk Search and Rescue responded but found a third party had already evacuated him.",
+  "location": "Geneva Lake trailhead",
+  "county": "Gunnison",
+  "incident_type": "injury",
+  "outcome": "evacuated",
+  "victims": 1,
+  "responding_agency": "West Elk Search and Rescue; Marble Fire; Gunnison County Sheriff's Office",
+  "source_urls": "https://gunnisoncounty.org/Archive/ViewFile/Item/2861",
+  "notes": "Gunnison County Sheriff's Office press release dated July 2, 2018, item 10 (06/27/18); severity/destination not stated. Item skipped when this release was first mined (ids 3058/3059 cite the same document). Backfill run 1041 (Gunnison County SAR archives chunk).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Geneva Lake Trailhead",
+  "place_type": "trailhead"
+}
