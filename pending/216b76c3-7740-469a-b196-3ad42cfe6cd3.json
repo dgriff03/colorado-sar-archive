@@ -1,0 +1,18 @@
+{
+  "id": "216b76c3-7740-469a-b196-3ad42cfe6cd3",
+  "date": "2025-10-10",
+  "summary": "83-year-old ranch worker with possible dementia missing off Little Piney Creek Road near Bond; VMRG thermal drone located him 20 minutes after arrival; declined medical care and was escorted home",
+  "location": "Little Piney Creek Road near Bond",
+  "county": "Eagle",
+  "incident_type": "lost/stranded",
+  "outcome": "located uninjured, escorted out",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "BASIC_FACTS",
+  "place": "Little Piney Creek Road",
+  "place_type": "road"
+}

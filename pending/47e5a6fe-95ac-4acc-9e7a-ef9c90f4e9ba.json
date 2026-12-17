@@ -1,0 +1,18 @@
+{
+  "id": "47e5a6fe-95ac-4acc-9e7a-ef9c90f4e9ba",
+  "date": "2025-11-02",
+  "summary": "Female climber fell ~30-40 ft at Wolcott Cliffs; condition deteriorated from stable to critical during rope evacuation; UTV transfer to Flight for Life on US-6",
+  "location": "Wolcott Cliffs",
+  "county": "Eagle",
+  "incident_type": "fall",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "BASIC_FACTS",
+  "place": "Wolcott Cliffs",
+  "place_type": "other"
+}

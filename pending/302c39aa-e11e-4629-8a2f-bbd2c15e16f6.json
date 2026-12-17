@@ -1,0 +1,18 @@
+{
+  "id": "302c39aa-e11e-4629-8a2f-bbd2c15e16f6",
+  "date": "2025-10-22",
+  "summary": "29-year-old stranded with two flat tires after driving sedan up Jeep road near Sheephorn outside Bond; located in vehicle at 7:55 a.m. and transported to Edwards",
+  "location": "Sheephorn near Bond",
+  "county": "Eagle",
+  "incident_type": "vehicle",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "Sheephorn",
+  "place_type": "other"
+}

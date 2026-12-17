@@ -1,0 +1,18 @@
+{
+  "id": "4a158ca9-6f28-4aa0-a229-2b5d6aead1f3",
+  "date": "2025-12-31",
+  "summary": "31-year-old female dislocated shoulder skiing below Peter Estin Hut; snowmobile/tracked-UTV evacuation to Yeoman Park trailhead",
+  "location": "Peter Estin Hut, south of Eagle",
+  "county": "Eagle",
+  "incident_type": "injury",
+  "outcome": "evacuated",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "Peter Estin Hut",
+  "place_type": "other"
+}

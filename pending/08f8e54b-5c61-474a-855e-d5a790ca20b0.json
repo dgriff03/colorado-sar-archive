@@ -1,0 +1,18 @@
+{
+  "id": "08f8e54b-5c61-474a-855e-d5a790ca20b0",
+  "date": "2025-05-07",
+  "summary": "Vail resident reported missing May 7; vehicle found abandoned at Officers Gulch near Frisco May 13; remains located by a hunter in rugged terrain above Officers Gulch Pond in August, with VMRG cadaver-dog team assisting recovery",
+  "location": "Officers Gulch, near Frisco",
+  "county": "Summit",
+  "incident_type": "lost/stranded",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Summit County Rescue Group; Vail Mountain Rescue Group (mutual aid)",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report mutual-aid section; exact August recovery date not stated. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Officers Gulch",
+  "place_type": "gulch"
+}

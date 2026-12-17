@@ -1,0 +1,18 @@
+{
+  "id": "335c568a-e540-4493-ae0e-233024c779ec",
+  "date": "2025-05-19",
+  "summary": "30-year-old male snowskater missing overnight on Mount Justice south of Marble; located safe in Paonia as VMRG mutual-aid team was en route",
+  "location": "Mount Justice, south of Marble",
+  "county": "Gunnison",
+  "incident_type": "lost/stranded",
+  "outcome": "located uninjured",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group (mutual aid)",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report mutual-aid section. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Mount Justice",
+  "place_type": "peak"
+}

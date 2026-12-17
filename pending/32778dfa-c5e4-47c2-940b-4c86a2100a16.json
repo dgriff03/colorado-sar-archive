@@ -1,0 +1,18 @@
+{
+  "id": "32778dfa-c5e4-47c2-940b-4c86a2100a16",
+  "date": "2025-11-20",
+  "summary": "Hiker with special needs lost with his dog on Schoolhouse Rock Trail outside Eagle; drone located him and ground team assisted both to trailhead",
+  "location": "Schoolhouse Rock Trail, Eagle",
+  "county": "Eagle",
+  "incident_type": "lost/stranded",
+  "outcome": "escorted out uninjured",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "Schoolhouse Rock Trail",
+  "place_type": "trail"
+}

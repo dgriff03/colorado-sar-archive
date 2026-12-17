@@ -1,0 +1,18 @@
+{
+  "id": "05e7de16-f0e1-498e-9e8d-9b848735c063",
+  "date": "2025-09-17",
+  "summary": "UTV rollover on BLM Road 8530 near Bond; male with severe arm and neck injuries; VMRG assisted access and evacuation, air ambulance transport",
+  "location": "BLM Road 8530 near Bond",
+  "county": "Eagle",
+  "incident_type": "vehicle",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "BLM Road 8530",
+  "place_type": "road"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "b863df07-ba76-4c92-b452-a2d4b46abd08",
+  "date": "2025-08-05",
+  "summary": "Hiker on multi-day Homestake Creek/Missouri Lakes trip with signs of high-altitude pulmonary edema; CareFlight located party after VMRG visibility instructions and extracted patient to Aspen Valley Hospital",
+  "location": "Missouri Lakes / Homestake Creek Trail",
+  "county": "Eagle",
+  "incident_type": "medical",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "Missouri Lakes",
+  "place_type": "other"
+}

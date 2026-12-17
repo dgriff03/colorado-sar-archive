@@ -1,0 +1,18 @@
+{
+  "id": "c6063d5b-f6cb-4e00-b288-8e7786d0e899",
+  "date": "2025-07-04",
+  "summary": "Vehicle rollover on FS 704 near Homestake Road; adult female with head injury; VMRG provided 4x4 support and secured alternate landing zone for Classic Air transfer",
+  "location": "FS 704 near Homestake Road",
+  "county": "Eagle",
+  "incident_type": "vehicle",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "FS 704",
+  "place_type": "other"
+}
