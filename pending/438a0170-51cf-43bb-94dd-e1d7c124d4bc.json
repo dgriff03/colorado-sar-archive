@@ -1,0 +1,18 @@
+{
+  "id": "438a0170-51cf-43bb-94dd-e1d7c124d4bc",
+  "date": "2025-12-03",
+  "summary": "19-year-old male last seen Dec 3 in Woody Creek area; VMRG K9 searched Dec 7 and 12 assisting Mountain Rescue Aspen; found deceased Dec 14 more than two miles outside search areas",
+  "location": "Woody Creek",
+  "county": "Pitkin",
+  "incident_type": "lost/stranded",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Mountain Rescue Aspen; Vail Mountain Rescue Group K9 (mutual aid)",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report mutual-aid section. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Woody Creek",
+  "place_type": "creek"
+}

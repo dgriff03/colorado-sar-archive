@@ -1,0 +1,18 @@
+{
+  "id": "7d3cc7e5-4f43-4afb-a714-e3b72efe81bc",
+  "date": "2022-05-17",
+  "summary": "Two adults and four children (ages 7, 9, 13, 14) had their raft pinned on a rock by high runoff current in the Roaring Fork River about a mile below Ironbridge near Glenwood Springs Tuesday evening; Garfield County Search and Rescue with Glenwood Springs Fire and sheriff's deputies got all six out of the river and 70 yards up the steep embankment shortly after 9 p.m.",
+  "location": "Roaring Fork River, ~1 mi below Ironbridge, near Glenwood Springs",
+  "county": "Garfield",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued",
+  "victims": 6,
+  "responding_agency": "Garfield County Search and Rescue; Glenwood Springs Fire Department; Garfield County Sheriff's Office",
+  "source_urls": "http://www.garfieldcountyco.gov/news/gcsar-team-rescues-six-stranded-rafters-from-the-roaring-fork-river/",
+  "notes": "Garfield County press release dated May 18, 2022; incident Tuesday evening, photo caption dated Tuesday, May 17, 2022 (weekday-verified). Bycatch via county press-release archive, backfill run 1042 (Garfield County SAR archives chunk).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Roaring Fork River",
+  "place_type": "river"
+}

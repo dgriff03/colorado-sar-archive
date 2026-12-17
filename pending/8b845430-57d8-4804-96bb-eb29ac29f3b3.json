@@ -1,0 +1,18 @@
+{
+  "id": "8b845430-57d8-4804-96bb-eb29ac29f3b3",
+  "date": "2025-02-14",
+  "summary": "Two backcountry skiers descending from Peter Estin Hut requested help, low on food after ~1 mi/hr progress; located by snowmobile team uninjured and escorted to Yeoman Park trailhead",
+  "location": "Peter Estin Hut, south of Eagle",
+  "county": "Eagle",
+  "incident_type": "lost/stranded",
+  "outcome": "escorted out uninjured",
+  "victims": 2,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "BASIC_FACTS",
+  "place": "Peter Estin Hut",
+  "place_type": "other"
+}

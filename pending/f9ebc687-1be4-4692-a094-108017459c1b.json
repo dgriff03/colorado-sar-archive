@@ -1,0 +1,18 @@
+{
+  "id": "f9ebc687-1be4-4692-a094-108017459c1b",
+  "date": "2025-08-05",
+  "summary": "Three stranded motorists in their mid-70s whose Jeep Cherokee broke down in McAllister Gulch with no food or water; transported to Minturn",
+  "location": "McAllister Gulch, Shrine Pass",
+  "county": "Eagle",
+  "incident_type": "vehicle",
+  "outcome": "evacuated",
+  "victims": 3,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": "Shrine Pass",
+  "setting": "wilderness",
+  "detail_score": "BASIC_FACTS",
+  "place": null,
+  "place_type": null
+}

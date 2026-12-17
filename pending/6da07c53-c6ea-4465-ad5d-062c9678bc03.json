@@ -1,0 +1,18 @@
+{
+  "id": "6da07c53-c6ea-4465-ad5d-062c9678bc03",
+  "date": "2021-08-06",
+  "summary": "A Greyhound bus following GPS around the Glenwood Canyon I-70 closure became stuck ~22.5 miles up Coffee Pot Road Friday evening with 21 people aboard, tearing a hole in its oil pan; sheriff's deputies brought out an elderly passenger with heart conditions first, then Garfield County Search and Rescue members with two transport vans carried the remaining passengers and driver down, reaching I-70 shortly after midnight.",
+  "location": "Coffee Pot Road, ~22.5 mi up, White River National Forest",
+  "county": "Garfield",
+  "incident_type": "vehicle",
+  "outcome": "rescued",
+  "victims": 21,
+  "responding_agency": "Garfield County Sheriff's Office; Garfield County Search and Rescue",
+  "source_urls": "http://www.garfieldcountyco.gov/news/greyhound-bus-passengers-rescued-from-coffee-pot-road/",
+  "notes": "Garfield County press release dated August 7, 2021; incident Friday August 6, 2021 (weekday-verified). Bycatch via county press-release archive, backfill run 1042 (Garfield County SAR archives chunk).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Coffee Pot Road",
+  "place_type": "road"
+}

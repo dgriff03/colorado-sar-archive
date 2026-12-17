@@ -1,0 +1,18 @@
+{
+  "id": "4dd3339c-8215-4c52-a7f2-99303946f5a3",
+  "date": "2025-06-29",
+  "summary": "Female hiker fractured ankle on Pitkin Creek Trail; litter-packaged and evacuated to trailhead and ambulance with Vail Fire",
+  "location": "Pitkin Creek Trail",
+  "county": "Eagle",
+  "incident_type": "injury",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "Pitkin Creek Trail",
+  "place_type": "trail"
+}

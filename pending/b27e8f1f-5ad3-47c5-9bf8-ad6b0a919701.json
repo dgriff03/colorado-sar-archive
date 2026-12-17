@@ -1,0 +1,18 @@
+{
+  "id": "b27e8f1f-5ad3-47c5-9bf8-ad6b0a919701",
+  "date": "2025-07-19",
+  "summary": "Male dirt biker crashed in Traer Creek area north of Avon and fractured his leg; litter transport to trailhead and ambulance",
+  "location": "Traer Creek, north of Avon",
+  "county": "Eagle",
+  "incident_type": "injury",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "BASIC_FACTS",
+  "place": "Traer Creek",
+  "place_type": "creek"
+}

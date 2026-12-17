@@ -1,0 +1,18 @@
+{
+  "id": "6cfa4a90-f0ee-45d2-abf1-2b3999ebe067",
+  "date": "2025-01-05",
+  "summary": "Teenaged hut user had difficulty breathing after skiing to Vance's Cabin with family; evacuated by snowmobile and transported to Vail Health Hospital",
+  "location": "Vance's Cabin",
+  "county": "Eagle",
+  "incident_type": "medical",
+  "outcome": "evacuated",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "BASIC_FACTS",
+  "place": "Vance's Cabin",
+  "place_type": "other"
+}

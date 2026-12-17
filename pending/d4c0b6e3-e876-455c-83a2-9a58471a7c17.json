@@ -1,0 +1,18 @@
+{
+  "id": "d4c0b6e3-e876-455c-83a2-9a58471a7c17",
+  "date": "2025-12-16",
+  "summary": "17-year-old skier lost in out-of-bounds terrain below Beaver Creek, Apple SOS call; intercepted below Paulie's Plunge, escorted out and reunited with family",
+  "location": "Paulie's Plunge / below Beaver Creek, Eagle-Vail",
+  "county": "Eagle",
+  "incident_type": "lost/stranded",
+  "outcome": "escorted out uninjured",
+  "victims": 1,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "BASIC_FACTS",
+  "place": "Paulie's Plunge",
+  "place_type": "other"
+}

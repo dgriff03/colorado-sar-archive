@@ -1,0 +1,18 @@
+{
+  "id": "7f237167-8c9c-415b-8aad-37381ee0a696",
+  "date": "2019-06-13",
+  "summary": "Justin Yenter, 37, of Silt was knocked overboard by a sudden wind gust Thursday afternoon at Harvey Gap Reservoir while not wearing a personal flotation device and drowned; Garfield County Search and Rescue responded to the ~7 p.m. call with a Care Flight helicopter overhead search and the Summit County Dive Team assisting, and his body was recovered just after midnight.",
+  "location": "Harvey Gap Reservoir (Grass Valley Reservoir), near Silt",
+  "county": "Garfield",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Garfield County Search and Rescue; Care Flight; Summit County Dive Team; Colorado River Fire Rescue; Silt Police Department",
+  "source_urls": "https://www.kmts.com/news/mans-body-recovered-at-harvey-gap|https://www.kmts.com/news/identity-of-harvey-gap-drowning-victim-released",
+  "notes": "KMTS recovery article published Fri 2019-06-14 (call 'last night' ~7 p.m., body recovered just after midnight) + KMTS identity article published 2019-06-15 ('drowned Thursday afternoon', no PFD) pin Thursday 2019-06-13 (weekday-verified). Backfill run 1042 (Garfield County SAR archives chunk).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "DETAILED_MULTIPLE_SOURCES",
+  "place": "Harvey Gap Reservoir",
+  "place_type": "reservoir"
+}

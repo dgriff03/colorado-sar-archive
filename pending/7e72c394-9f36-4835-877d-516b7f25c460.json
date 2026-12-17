@@ -1,0 +1,18 @@
+{
+  "id": "7e72c394-9f36-4835-877d-516b7f25c460",
+  "date": "2012-01-13",
+  "summary": "Injured ice climber at Horsetail Falls evacuated by Ouray Mountain Rescue Team using a Guiding Line aerial ropeway system",
+  "location": "Horsetail Falls, backcountry outside Ouray",
+  "county": "Ouray",
+  "incident_type": "injury",
+  "outcome": "evacuated by litter",
+  "victims": 1,
+  "responding_agency": "Ouray Mountain Rescue Team",
+  "source_urls": "https://riggingforrescue.com/horsetail-mission/",
+  "notes": "Date approximate: Rigging for Rescue post published 2012-01-13 says team \"recently responded\"; incident shortly before that date. Run 1043.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Horsetail Falls",
+  "place_type": "waterfall"
+}

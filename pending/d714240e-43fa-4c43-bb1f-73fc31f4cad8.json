@@ -1,0 +1,18 @@
+{
+  "id": "d714240e-43fa-4c43-bb1f-73fc31f4cad8",
+  "date": "2025-07-20",
+  "summary": "Vehicle tumbled down ravine two miles south of Sylvan Lake around midnight; VMRG high-angle rope rescue raised two subjects, one deceased and one critically injured flown to St. Anthony Lakewood",
+  "location": "South of Sylvan Lake",
+  "county": "Eagle",
+  "incident_type": "vehicle",
+  "outcome": "fatality",
+  "victims": 2,
+  "responding_agency": "Vail Mountain Rescue Group",
+  "source_urls": "https://vailmountainrescue.org/wp-content/uploads/2026/01/2025-VMRG-Annual-Report.pdf",
+  "notes": "VMRG 2025 Annual Rescue Report; outcome reflects one fatality of two subjects. Run 1043.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Sylvan Lake",
+  "place_type": "lake"
+}
