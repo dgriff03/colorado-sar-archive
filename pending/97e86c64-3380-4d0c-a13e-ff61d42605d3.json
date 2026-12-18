@@ -1,0 +1,18 @@
+{
+  "id": "97e86c64-3380-4d0c-a13e-ff61d42605d3",
+  "date": "2021-03-31",
+  "summary": "33-year-old Denver man took an approximate 50-foot fall from a rock outcropping between the upper and lower parking areas at Many Parks Curve on Trail Ridge Road Wednesday afternoon; body transferred to the Larimer County Coroner's Office (NPS release same day).",
+  "location": "Many Parks Curve, Trail Ridge Road, Rocky Mountain National Park",
+  "county": "Larimer",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain National Park (NPS)",
+  "source_urls": "https://www.nps.gov/romo/learn/news/falling-fatality-near-many-parks-curve-in-rocky-mountain-national-park.htm",
+  "notes": "Run 1044 NPS RMNP chunk; parent-opened live. Dedupe clean: no Many Parks row, date window 2021-03-28..04-03 holds no RMNP fall.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Rocky Mountain National Park",
+  "place_type": "park"
+}
