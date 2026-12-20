@@ -1,0 +1,18 @@
+{
+  "id": "43dbe36d-87f6-4024-ac2e-9c6cbf7dfc96",
+  "date": "2020-06-12",
+  "summary": "CPW rangers ran search and rescue operations off Sailboard Road beach after reports of missing boaters/swimmers; a first body was located about 4:15 p.m. by sonar and a second shortly after by underwater drone, both recovered by Pueblo County Sheriff divers. The coroner identified Zion Thomkins, 21, of Philadelphia, and Michael Carter, 21, both Fort Carson military personnel, and said the two swimming deaths were unrelated to each other.",
+  "location": "Sailboard Road beach, Lake Pueblo State Park",
+  "county": "Pueblo",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 2,
+  "responding_agency": "Colorado Parks and Wildlife; Pueblo County Sheriff's Office divers",
+  "source_urls": "https://live-krdo13.pantheonsite.io/news/2020/06/12/2-bodies-recovered-by-rangers-at-lake-pueblo/",
+  "notes": "Run 1046 CPW chunk; KRDO reporting CPW release. Single row for the single recovery operation; coroner stated the two swimming incidents were unrelated. Date Friday-verified. Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Sailboard Road Beach",
+  "place_type": "road"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "d4c227a5-4536-440c-a1f6-f9821a687606",
+  "date": "2020-07-20",
+  "summary": "Injured female hiker on the Tenmile Traverse between Peaks 2 and 3; Flight For Life Lifeguard 2 inserted Summit County Rescue Group rescuers below Peak 3 to package her, and HAATS Black Hawk 'Talon 14', diverted from a simultaneous Mayflower Gulch search, hoisted her out with a Vail Mountain Rescue Group technician.",
+  "location": "Tenmile Traverse between Peaks 2 and 3, Tenmile Range",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Summit County Rescue Group; Colorado Army National Guard HAATS; Vail Mountain Rescue Group; Flight For Life",
+  "source_urls": "https://experiencejunkiejournal.com/blog/a-missing-soldier-and-too-many-helicopters/",
+  "notes": "Run 1046 COARNG chunk. First-person SCRG account; date pinned to Monday 2020-07-20 by embedded media filenames (VID_20200720/IMG_20200720) plus the account's 'It was a Monday'. Parent-opened live; dedupe clean (no 2020 Tenmile row). The same account's Mayflower Gulch/Pacific Tarn missing-soldier search may or may not be id 823 (2020-07-21 Tarn Lake) - merge parked, row untouched.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Tenmile Traverse",
+  "place_type": "climbing_area"
+}

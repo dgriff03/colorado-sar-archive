@@ -1,0 +1,18 @@
+{
+  "id": "40201c1c-59b7-4513-aac2-fc3a2d56f14b",
+  "date": "2017-12-02",
+  "summary": "Collin Zak, 23, of Ohio, died after snowboarding into a tree on the Mirage trail at Monarch Mountain; ski patrol found him unresponsive and CPR was unsuccessful.",
+  "location": "Mirage trail, Monarch Mountain",
+  "county": "Chaffee",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Monarch Ski Patrol; Chaffee County Sheriff's Office; Chaffee County EMS",
+  "source_urls": "https://snowbrains.com/snowboarder-dies-hitting-tree-weekend-monarch-mountain-co/",
+  "notes": "Inserted run 1045 (SnowBrains chunk); Chaffee County Sheriff press release dated Dec 2, 2017 quoted in source.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Mirage Trail",
+  "place_type": "trail"
+}

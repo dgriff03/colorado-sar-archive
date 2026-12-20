@@ -1,0 +1,18 @@
+{
+  "id": "8310e976-03a4-41eb-9603-f024ab7f2db3",
+  "date": "2026-12-19",
+  "summary": "Injured climber near Tunnel 2 in Clear Creek Canyon; Alpine Rescue Team paged code 3 at 9:59 a.m. (mission 2026-180); thin mission-log post, outcome unreported",
+  "location": "Clear Creek Canyon, near Tunnel 2",
+  "county": "Jefferson",
+  "incident_type": "injury",
+  "outcome": "assist",
+  "victims": 1,
+  "responding_agency": "Alpine Rescue Team",
+  "source_urls": "https://alpinerescueteam.org/2026-180-team-paged-code-3-for-an-injured-climber-near-tunnel-2-in-clear-creek-canyon/",
+  "notes": "Freshness sweep 2026-12-20: Alpine Rescue Team mission-log post parent-opened live (thin one-liner, paged 12/19/26 09:59); outcome unreported; outcome 'assist' per the Alpine thin-log precedent (ids 3926/3935/4016). County Jefferson per Tunnel 2 precedent (ids 1697/1720). No corroborating news report found in sweep searches; the Denver Post Red Slab fatal-climber item recirculating in search is Feb 2025 vintage, not this incident.",
+  "peak": "Clear Creek Canyon",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

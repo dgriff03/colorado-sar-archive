@@ -1,0 +1,18 @@
+{
+  "id": "ddb1daba-a70c-4119-847f-973612dcc12b",
+  "date": "2020-06-13",
+  "summary": "Two 28-year-old men fell off an innertube about 3:26 p.m. and drifted in strong winds, neither wearing a personal flotation device. CPW rangers pulled one out (transported with minor injuries); South Metro Fire Rescue dive teams and the CPW Marine Evidence Recovery Team searched for the second, located underwater about 4:30 p.m. by SMFR divers and declared deceased at a hospital. Three CPW boats were used; Jefferson and Douglas County sheriff deputies assisted.",
+  "location": "Chatfield State Park / Chatfield Reservoir",
+  "county": "Douglas",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 2,
+  "responding_agency": "Colorado Parks and Wildlife; South Metro Fire Rescue; Jefferson County Sheriff's Office; Douglas County Sheriff's Office",
+  "source_urls": "https://www.fishexplorer.com/CO/news.asp?action=det&nid=19260",
+  "notes": "Run 1046 CPW chunk; CPW release republished by FishExplorer. County Douglas per coroner handling identification (park spans Jefferson/Douglas). Date Saturday-verified (day before June 14 release). Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Chatfield State Park",
+  "place_type": "park"
+}

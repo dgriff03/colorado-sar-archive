@@ -1,0 +1,18 @@
+{
+  "id": "0d6538af-0371-4c1a-945c-934b1969c6f1",
+  "date": "2017-01-25",
+  "summary": "Kelsey Malin and a friend accidentally skied out of Monarch Mountain's boundary on Jan 25 and spent 52 hours / two nights in snow caves near Old Monarch Pass Road; a backcountry skier found them on day three and Monarch patrol rescued them by snowcat; both hospitalized in Salida with severe frostbite and hypothermia.",
+  "location": "backside of Monarch Mountain / Old Monarch Pass Road area",
+  "county": "Chaffee",
+  "incident_type": "lost/stranded",
+  "outcome": "transported, hospitalized",
+  "victims": 2,
+  "responding_agency": "Monarch Mountain Ski Patrol",
+  "source_urls": "https://snowbrains.com/a-pair-of-skiers-survive-52-hours-in-the-colorado-backcountry-completely-unprepared/",
+  "notes": "Inserted run 1045 (SnowBrains chunk); incident began Wed 2017-01-25, rescued day three.",
+  "peak": "Monarch Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

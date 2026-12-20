@@ -1,0 +1,18 @@
+{
+  "id": "2f472dab-9534-421d-ac70-1f5583882ace",
+  "date": "2024-07-20",
+  "summary": "Climber texted 911 about 12:48 p.m. reporting he was trapped but uninjured well off the standard route, heading toward the central couloir of North Maroon Peak; a bystander also activated a Garmin device. Mountain Rescue Aspen hiked in from 2:45 p.m. and a HAATS hoist helicopter arrived at 4:15 p.m., made contact and airlifted him about five minutes later; all rescuers were out by 6:05 p.m.",
+  "location": "North Maroon Peak, central couloir area",
+  "county": "Pitkin",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "Mountain Rescue Aspen; Pitkin County Sheriff's Office; Colorado Army National Guard HAATS",
+  "source_urls": "https://thenextsummit.org/climber-rescued-from-north-maroon-peak-near-aspen-after-getting-stuck-off-route/",
+  "notes": "Run 1046 COARNG chunk. Date Saturday-verified. Parent-opened live; dedupe clean (Pitkin window holds only ids 3461/3929).",
+  "peak": "North Maroon Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2dedf6fc-b3e4-4978-9793-52c170829f66",
+  "date": "2018-04-30",
+  "summary": "70-year-old Pueblo West man was seen in the water calling for help near the North Picnic area east of North Shore Marina after his small aluminum boat disappeared. CPW rangers began a sonar search shortly after noon Monday, joined by the Pueblo County Sheriff dive team, AMR and Flight for Life; Tuesday brought CPW high-powered towed sonar and the Colorado Springs Fire dive team. Divers recovered the body Wednesday afternoon in 109 ft of water, with the boat spotted nearby on the lake bottom.",
+  "location": "Lake Pueblo State Park, North Picnic area east of North Shore Marina",
+  "county": "Pueblo",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife; Pueblo County Sheriff's Office dive team; Colorado Springs Fire Department dive team",
+  "source_urls": "https://www.fishexplorer.com/CO/news.asp?action=det&nid=17580",
+  "notes": "Run 1046 CPW chunk; CPW news release republished by FishExplorer (credited on-page). Date Monday-verified (search began Mon Apr 30; body recovered Wed May 2). Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Lake Pueblo State Park",
+  "place_type": "lake"
+}

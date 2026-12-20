@@ -1,0 +1,18 @@
+{
+  "id": "bf5adb74-8261-40d0-9eb7-79b6cab23aea",
+  "date": "2022-05-07",
+  "summary": "29-year-old man separated from a towed inner tube about 6:45 p.m. without a life jacket and went missing in the reservoir. A seven-day multi-agency recovery followed (CPW Marine Evidence Recovery Team and park rangers, South Metro Fire Rescue, Summit County Sheriff's Office, Arapahoe County Sheriff's Office, Search and Rescue Dogs of the United States and volunteer sonar guides), with the reservoir closed to boating for five days. The body was found Saturday May 14 at 11:11 a.m. on the reservoir bottom by tow-fish sonar, ROV-confirmed, and recovered by a South Metro dive team.",
+  "location": "Cherry Creek State Park reservoir",
+  "county": "Arapahoe",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife Marine Evidence Recovery Team; South Metro Fire Rescue; Summit County Sheriff's Office; Arapahoe County Sheriff's Office",
+  "source_urls": "https://www.fishexplorer.com/CO/news.asp?action=det&nid=19460",
+  "notes": "Run 1046 CPW chunk; CPW release republished by FishExplorer. Date Saturday-verified (missing May 7; recovered May 14). Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Cherry Creek State Park Reservoir",
+  "place_type": "reservoir"
+}
