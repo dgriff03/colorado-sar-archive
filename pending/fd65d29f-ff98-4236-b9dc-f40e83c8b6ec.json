@@ -1,0 +1,18 @@
+{
+  "id": "fd65d29f-ff98-4236-b9dc-f40e83c8b6ec",
+  "date": "2019-07-04",
+  "summary": "Four people on a personal watercraft (two without personal flotation devices) tipped over about 4 p.m.; three were recovered and one female went missing. The search and rescue operation ran Thursday evening to midnight and Friday 5 a.m. to midnight with sonar, dive teams and an underwater ROV; CPW recovered the body early Saturday about 150-200 yards off the boat ramp and turned it over to the Morgan County Coroner.",
+  "location": "Jackson Lake State Park",
+  "county": "Morgan",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife; Platte Valley Fire Protection District dive team; Williams Fire Department; Morgan County Sheriff's Office",
+  "source_urls": "https://www.fishexplorer.com/CO/news.asp?action=det&nid=18052",
+  "notes": "Run 1046 CPW chunk; CPW release republished by FishExplorer. Date Thursday-verified. Victims=1 (fatal subject; cf. id 2952). Parent-opened live; dedupe clean (no Jackson Lake rows).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Jackson Lake State Park",
+  "place_type": "lake"
+}

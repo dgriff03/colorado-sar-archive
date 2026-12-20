@@ -1,0 +1,18 @@
+{
+  "id": "8a621c6d-7a89-4f96-908e-3b1d268a51fe",
+  "date": "2013-08-24",
+  "summary": "68-year-old woman lost while mushroom hunting on Greenhorn Mountain in the Wet Mountains spent Saturday night out alone in cotton clothing. Custer County SAR fielded 12 searchers at dawn Sunday joining the Huerfano County Sheriff's Office and Forest Service in the second operational period, with Flight for Life air assist; she was located about 2 p.m. Sunday tired, hungry and dehydrated but otherwise in good condition.",
+  "location": "Greenhorn Mountain, Wet Mountain Range",
+  "county": "Huerfano",
+  "incident_type": "lost/stranded",
+  "outcome": "located uninjured",
+  "victims": 1,
+  "responding_agency": "Custer County Search and Rescue; Huerfano County Sheriff's Office; US Forest Service; Flight for Life",
+  "source_urls": "https://custersar.org/ccsar-responds-to-another-lost-shroomer-26-aug-2013/",
+  "notes": "Run 1046 Huerfano chunk. DATE APPROXIMATE: report titled/dated Aug 26, 2013 but body says call late Saturday 'August 25' with Sunday search; Aug 25, 2013 was a Sunday, so the Saturday-to-Sunday sequence pins lost Sat 2013-08-24 / found Sun 2013-08-25 with an Aug 26 report date (body calendar dates off by one). Parent-opened live; dedupe clean under either 2012 or 2013 reading.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Greenhorn Mountain",
+  "place_type": "peak"
+}

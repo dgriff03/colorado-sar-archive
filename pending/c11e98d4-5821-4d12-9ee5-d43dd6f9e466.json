@@ -1,0 +1,18 @@
+{
+  "id": "c11e98d4-5821-4d12-9ee5-d43dd6f9e466",
+  "date": "2019-01-19",
+  "summary": "Abdul Jahangir, 46, of Tennessee, died after hitting a tree on the Easy Money run at Ski Granby Ranch on Saturday evening; patrol attended about 7:10 p.m. and he was pronounced dead at Middle Park Health in Granby.",
+  "location": "Easy Money run, Ski Granby Ranch",
+  "county": "Grand",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Granby Ranch Ski Patrol; Granby Police Department; Grand County EMS; Grand County Sheriff's Office",
+  "source_urls": "https://snowbrains.com/skier-died-tree-strike-granby-ranch-colorado/",
+  "notes": "Inserted run 1045 (SnowBrains chunk); Saturday evening pins 2019-01-19.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

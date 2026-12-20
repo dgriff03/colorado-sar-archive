@@ -1,0 +1,18 @@
+{
+  "id": "edf22fcf-3d77-4f09-80fd-4fdb2abce57a",
+  "date": "2026-12-19",
+  "summary": "Avalanche on Loveland Pass; Alpine Rescue Team paged code 3 at 12:22 p.m. (mission 2026-181); thin mission-log post, burial/subject and outcome unreported",
+  "location": "Loveland Pass",
+  "county": "Clear Creek",
+  "incident_type": "avalanche",
+  "outcome": "assist",
+  "victims": 1,
+  "responding_agency": "Alpine Rescue Team",
+  "source_urls": "https://alpinerescueteam.org/2026-181-team-paged-code-3-for-an-avalanche-on-loveland-pass/",
+  "notes": "Freshness sweep 2026-12-20: Alpine Rescue Team mission-log post parent-opened live (thin one-liner, paged 12/19/26 12:22); burial/subject not confirmed in log, number of subjects not stated, recorded as 1 per Loveland Pass avalanche precedent (ids 1532/1546/1556); outcome 'assist' per Alpine thin-log precedent. County Clear Creek per Loveland Pass precedent. Distinct from the Dec 10 CAIC Loveland Pass splitboarder slide (no injury/SAR, declined in prior sweeps). No corroborating news/CAIC report found in sweep searches; CAIC field-reports page rendered empty on direct read.",
+  "peak": "Loveland Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

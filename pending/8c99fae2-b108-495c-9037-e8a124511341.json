@@ -1,0 +1,18 @@
+{
+  "id": "8c99fae2-b108-495c-9037-e8a124511341",
+  "date": "2020-05-08",
+  "summary": "Timberline Fire Department, Gilpin Ambulance Authority, Colorado Parks and Wildlife, Central City Public Works and the Gilpin County Sheriff assisted with a search and rescue on Elk Park Road; two people were extracted in stable condition and summonsed for violating the COVID-era health order. Mechanism not stated in source.",
+  "location": "Elk Park Road",
+  "county": "Gilpin",
+  "incident_type": "other",
+  "outcome": "rescued",
+  "victims": 2,
+  "responding_agency": "Gilpin County Sheriff's Office; Timberline Fire Department; Gilpin Ambulance Authority; Colorado Parks and Wildlife; Central City Public Works",
+  "source_urls": "https://www.themtnear.com/stories/gilpin-county-sheriff-reports-may-2020,6580",
+  "notes": "Inserted run 1045 (county sheriff sweep chunk); Gilpin County Sheriff May 2020 report item dated 5/8/20; mechanism unstated in source, filed other/rescued.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Elk Park Road",
+  "place_type": "road"
+}

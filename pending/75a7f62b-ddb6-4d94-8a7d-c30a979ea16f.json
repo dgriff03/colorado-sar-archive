@@ -1,0 +1,18 @@
+{
+  "id": "75a7f62b-ddb6-4d94-8a7d-c30a979ea16f",
+  "date": "2025-06-24",
+  "summary": "Two 19-year-old hikers from North Carolina summited Capitol Peak, then attempted a shortcut descent of the north face and became stuck at about 13,000 ft; they called 911 about 8:20 p.m. and spent the night uninjured. On the morning of June 25 a Colorado Army National Guard HAATS Black Hawk picked up two Mountain Rescue Aspen hoist technicians at Sardy Field, was briefly delayed by lightning and snow, and hoisted both hikers one at a time; they were evaluated at Sardy Field and released.",
+  "location": "Capitol Peak north face (~13,000 ft)",
+  "county": "Pitkin",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 2,
+  "responding_agency": "Pitkin County Sheriff's Office; Mountain Rescue Aspen; Colorado Army National Guard HAATS",
+  "source_urls": "https://www.backpacker.com/news-and-events/news/helicopter-rescue-capitol-peak?scope=anon|https://timesng.com/north-carolina-hikers-rescued/",
+  "notes": "Run 1046 COARNG chunk; 2025 gap missed by freshness sweep. Row date = June 24 stuck/911 call (Tuesday-verified); hoist June 25. Both URLs parent-opened live; dedupe clean (only Pitkin row that week is id 1598, Snowmass Lake).",
+  "peak": "Capitol Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

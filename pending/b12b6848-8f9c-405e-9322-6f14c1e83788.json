@@ -1,0 +1,18 @@
+{
+  "id": "b12b6848-8f9c-405e-9322-6f14c1e83788",
+  "date": "2024-12-11",
+  "summary": "Donovan Romero, 32, of Littleton, fell about 50 feet from Keystone's Ruby Express chairlift onto the closed Diamondback trail; airlifted in critical condition to St. Anthony Hospital in Lakewood and died of his injuries on 2025-05-02.",
+  "location": "Ruby Express chairlift / Diamondback trail, Keystone Resort",
+  "county": "Summit",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Keystone Resort",
+  "source_urls": "https://snowbrains.com/snowboarder-dies-months-after-50-foot-fall-from-keystone-co-chairlift/",
+  "notes": "Inserted run 1045 (SnowBrains chunk); row date = fall date 2024-12-11, death 2025-05-02.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "cfbf1f1a-daeb-4979-8ec3-4f822e4cbbc2",
+  "date": "2025-02-14",
+  "summary": "Connor Gill, 26, of the Denver area, went missing after boarding Vail Mountain's Avanti Express chairlift about 9 a.m. on Feb 14; his body was found on the mountain Feb 28 after a two-week multi-agency search hampered by heavy storms.",
+  "location": "Vail Mountain (Avanti Express area)",
+  "county": "Eagle",
+  "incident_type": "lost/stranded",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Vail Ski Patrol; Eagle County Sheriff's Office; Vail Mountain Rescue Group",
+  "source_urls": "https://snowbrains.com/body-of-missing-snowboarder-connor-gill-found-at-vail-mountain-co/",
+  "notes": "Inserted run 1045 (SnowBrains chunk); missing Fri 2025-02-14, body found 2025-02-28.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Vail Mountain",
+  "place_type": "ski_area"
+}

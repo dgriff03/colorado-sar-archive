@@ -1,0 +1,18 @@
+{
+  "id": "5ea6f60a-7dfc-4b84-8634-75277cf93099",
+  "date": "2017-04-08",
+  "summary": "Logan Goodwin, 12, collided with a tree stump near Upper Springmeier on Peak 8 at Breckenridge Ski Resort on Saturday afternoon; flown to Children's Hospital in Aurora, where he died of blunt-force abdominal trauma the next day.",
+  "location": "Upper Springmeier, Peak 8, Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol; Summit County Sheriff's Office",
+  "source_urls": "https://snowbrains.com/12-year-old-boy-dies-hitting-tree-breckenridge-saturday-13th-ski-related-death-colorado-resort-season/",
+  "notes": "Inserted run 1045 (SnowBrains chunk); published 2017-04-11, 'Saturday' pins 2017-04-08.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Upper Springmeier",
+  "place_type": "other"
+}

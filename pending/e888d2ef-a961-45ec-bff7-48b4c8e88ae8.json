@@ -1,0 +1,18 @@
+{
+  "id": "e888d2ef-a961-45ec-bff7-48b4c8e88ae8",
+  "date": "2021-05-22",
+  "summary": "Missing paddleboarder reported under water in Big Soda Lake about 3:03 p.m.; West Metro Fire Rescue divers searched where witnesses last saw the victim, with South Metro Fire Rescue sonar and a West Metro drone assisting. The CPW Marine Evidence Recovery Team took over in the evening and the body was found overnight by towfish sonar and recovered by ROV.",
+  "location": "Big Soda Lake, Bear Creek Lake Park, Lakewood",
+  "county": "Jefferson",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "West Metro Fire Rescue; South Metro Fire Rescue; Colorado Parks and Wildlife Marine Evidence Recovery Team",
+  "source_urls": "https://5280fire.com/2021-incidents/big-soda-lake-water-rescue-recovery/",
+  "notes": "Run 1046 CPW chunk; 5280Fire summarizing West Metro release, CPW MERT role explicit. Date Saturday-verified. Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Big Soda Lake",
+  "place_type": "lake"
+}

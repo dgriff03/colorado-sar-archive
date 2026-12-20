@@ -1,0 +1,18 @@
+{
+  "id": "8d5f1460-6915-4363-8fdc-fe7adb1d37a6",
+  "date": "2018-07-21",
+  "summary": "Man jumped from an approximately 80-ft cliff into Cottonwood Creek Cove with a group that had boated in and never surfaced. A search and rescue operation began at 7:30 p.m. Saturday; the Pueblo County Sheriff SAR dive team made multiple dives and CPW rangers searched with side-scan sonar until 12:44 a.m. Sunday. Divers recovered the body about 9 a.m. Sunday in about 30 ft of water at the base of the cliff.",
+  "location": "Cottonwood Creek Cove, Lake Pueblo State Park",
+  "county": "Pueblo",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife; Pueblo County Sheriff's Search and Rescue dive team",
+  "source_urls": "https://www.fishexplorer.com/CO/news.asp?action=det&nid=17681",
+  "notes": "Run 1046 CPW chunk; CPW news release republished by FishExplorer. Date Saturday-verified. Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Cottonwood Creek Cove",
+  "place_type": "creek"
+}

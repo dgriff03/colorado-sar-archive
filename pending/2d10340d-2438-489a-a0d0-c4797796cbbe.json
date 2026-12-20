@@ -1,0 +1,18 @@
+{
+  "id": "2d10340d-2438-489a-a0d0-c4797796cbbe",
+  "date": "2014-10-18",
+  "summary": "13-year-old Clayton Jones of Avondale went missing Saturday morning during a hunting trip with his father and grandfather, last seen in Huerfano County about 2.5 miles west of the Pole Creek Trailhead near the Custer/Huerfano line. Custer County SAR was activated at 18:30 and searched overnight between Pole Creek and West Cisneros trailheads; a second operational period Sunday added Fremont and Pueblo County SAR, USFS, Wildlife, Custer Sheriff/OEM and Flight for Life. He was found safe and uninjured just before noon Sunday south of CR 634, more than five miles north of the point last seen.",
+  "location": "Pole Creek Trailhead area, Greenhorn Mountain Road, north of Greenhorn Wilderness",
+  "county": "Huerfano",
+  "incident_type": "lost/stranded",
+  "outcome": "located uninjured",
+  "victims": 1,
+  "responding_agency": "Custer County Search and Rescue; Fremont County SAR; Pueblo County SAR; US Forest Service; Custer County Sheriff's Office; Flight for Life",
+  "source_urls": "https://custersar.org/lost-youth-at-pole-creek/",
+  "notes": "Run 1046 Huerfano chunk (HWJ itself unreachable - DNS/network failure, one attempt, no retry; Custer SAR carrier opened instead). Date Saturday-verified. Parent-opened live; dedupe clean.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Pole Creek Trailhead",
+  "place_type": "trailhead"
+}
