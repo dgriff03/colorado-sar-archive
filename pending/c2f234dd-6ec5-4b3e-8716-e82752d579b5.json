@@ -1,0 +1,18 @@
+{
+  "id": "c2f234dd-6ec5-4b3e-8716-e82752d579b5",
+  "date": "2026-12-19",
+  "summary": "Two hikers on the Devil's Playground trail (Pikes Peak west side, ~12,400 ft) called for help after getting too cold; Teller County Search and Rescue assisted them; injury status unreported",
+  "location": "Devil's Playground trail, Pikes Peak",
+  "county": "Teller",
+  "incident_type": "assist",
+  "outcome": "assist",
+  "victims": 2,
+  "responding_agency": "Teller County Search and Rescue",
+  "source_urls": "https://www.tazzora.com/story/teller-hiker-assist",
+  "notes": "Freshness sweep 2026-12-21: Denver Gazette/OutThere Colorado Dec 20 report (headline 'Hiker rescue highlights the importance of calling for help early', citing a Teller County Search and Rescue Facebook post) via Tazzora summary parent-opened live; Gazette article itself not indexed in search and TCSAR page profile lookup via facebook-cli returned 403 PROFILE_NOT_ACCESSIBLE, so no post permalink obtained — replace/augment source if the Gazette URL or TCSAR permalink surfaces. Hikers unnamed, injury unreported; outcome 'assist' per thin-report precedent. County Teller per Devil's Playground/Crags precedent (trailhead and Devil's Playground in Teller County).",
+  "peak": "Pikes Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

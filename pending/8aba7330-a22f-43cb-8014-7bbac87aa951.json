@@ -1,0 +1,18 @@
+{
+  "id": "8aba7330-a22f-43cb-8014-7bbac87aa951",
+  "date": "2022-06-09",
+  "summary": "Male pilot died when his airplane glider crashed at Rifle Garfield County Airport shortly after 5 p.m.; Garfield County Sheriff's Office and Colorado River Fire Rescue responded, scene secured and cleared by 9 p.m., NTSB investigating cause.",
+  "location": "Rifle Garfield County Airport, Rifle",
+  "county": "Garfield",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Garfield County Sheriff's Office; Colorado River Fire Rescue",
+  "source_urls": "http://www.garfieldcountyco.gov/news/airplane-glider-crashes-at-the-rifle-garfield-county-airport/",
+  "notes": "Run 1047 insert (Garfield County Sheriff activity-reports chunk, via county press-release archive; parent-opened live). Aircraft-crash precedent id 2443 (Telluride airport approach). Frontcountry airport setting.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Rifle Garfield County Airport",
+  "place_type": "other"
+}
