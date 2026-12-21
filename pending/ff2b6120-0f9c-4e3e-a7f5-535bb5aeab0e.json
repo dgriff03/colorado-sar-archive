@@ -1,0 +1,18 @@
+{
+  "id": "ff2b6120-0f9c-4e3e-a7f5-535bb5aeab0e",
+  "date": "2017-08-10",
+  "summary": "41-year-old woman from New York fell from the top of Ouzel Falls in Wild Basin, suffering multiple traumatic injuries; bystanders moved her from the pool at the base and gave aid. RMNP Search and Rescue reached her about 3 p.m. and carried her 2.7 miles by wheeled litter to Wild Basin Trailhead through a severe thunderstorm with lightning and hail (air ambulance impossible), then ambulance to Estes Park Medical Center.",
+  "location": "Ouzel Falls, Wild Basin, Rocky Mountain National Park",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "carried out, hospitalized",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain National Park Search and Rescue Team",
+  "source_urls": "https://www.estesparknews.com/rmnp_news/article_c4b648be-7f92-11e7-a966-6373f2e5e01e.html",
+  "notes": "Run 1047 insert (Estes Park News chunk; NPS release reprint, parent-opened live). Date Thursday 2017-08-10 weekday-verified; 2017 article UUID. County Boulder per same-location precedent ids 2671/2675.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Rocky Mountain National Park",
+  "place_type": "park"
+}
