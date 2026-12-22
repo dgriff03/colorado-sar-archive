@@ -1,0 +1,18 @@
+{
+  "id": "8a955fd4-c95d-4115-99bd-ebef306c92d9",
+  "date": "2015-01-24",
+  "summary": "John \"Jack\" Lindsey, 18, an Air Force Academy cadet, died after a skiing crash about 2 p.m. on Elk Run at Keystone; he was wearing a helmet, ski patrol transported him to Keystone Medical Center, and the Summit County coroner determined blunt-force trauma.",
+  "location": "Elk Run, Keystone Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Keystone Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/jack-lindsey-air-force-cadet-dies-in-keystone-ski-accident-6282339/",
+  "notes": "Run 1048 Denver Westword chunk (mirror host; westword.com policy-blocked run 1028).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Elk Run",
+  "place_type": "other"
+}

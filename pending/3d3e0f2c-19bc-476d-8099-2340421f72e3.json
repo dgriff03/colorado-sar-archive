@@ -1,0 +1,18 @@
+{
+  "id": "3d3e0f2c-19bc-476d-8099-2340421f72e3",
+  "date": "2023-08-28",
+  "summary": "Benjamin Sheehan, 38, a Grand County resident and experienced rafter, fell overboard from a raft at Pyrite Rapids in Gore Canyon outside Kremmling and was in the water an unknown time before being pulled out unconscious; Grand County Sheriff, Grand County Search and Rescue, Grand County EMS and Flight For Life responded (Union Pacific hi-rail assisted access) and he was deceased on scene despite wearing helmet and life jacket.",
+  "location": "Pyrite Rapids, Gore Canyon, Colorado River",
+  "county": "Grand",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Grand County Sheriff's Office; Grand County Search and Rescue; Grand County Emergency Medical Services; Flight For Life",
+  "source_urls": "https://www.americanwhitewater.org/wp-json/wp/v2/accident/68684",
+  "notes": "Run 1048 Grand County Sheriff chunk via American Whitewater record of GCSO release/CBS; Aug 29 in some coverage is report date, GCSO pins Aug 28 2:27 p.m.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Pyrite Rapids",
+  "place_type": "other"
+}

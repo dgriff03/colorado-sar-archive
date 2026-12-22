@@ -1,0 +1,18 @@
+{
+  "id": "bd13fe6c-c607-4818-bb31-81a5d775096e",
+  "date": "2017-02-15",
+  "summary": "Alicyn Mitcham, 17, of Colmesneil, Texas, died after crashing into a tree while skiing at Winter Park Resort.",
+  "location": "Winter Park Resort",
+  "county": "Grand",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Winter Park Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/californias-andrew-garcia-dies-after-aspen-crash-tenth-colorado-ski-resort-death-8873480/",
+  "notes": "Run 1048 Denver Westword chunk (CSCUSA 2016-17 list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Winter Park Resort",
+  "place_type": "ski_area"
+}

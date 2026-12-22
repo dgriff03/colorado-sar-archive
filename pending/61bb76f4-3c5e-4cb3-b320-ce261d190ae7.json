@@ -1,0 +1,18 @@
+{
+  "id": "61bb76f4-3c5e-4cb3-b320-ce261d190ae7",
+  "date": "2023-07-07",
+  "summary": "Cornelis Booysen, 55, of Tennessee, died on a commercial rafting trip with his immediate family when multiple people fell out of the raft in rough, high water (about 4,000 cfs) on the Colorado River in Glenwood Canyon; he was brought to shore and CPR by the group and bystanders failed, and he was pronounced dead at the scene despite wearing a life jacket and helmet; drowning was the cause of death.",
+  "location": "Colorado River between Shoshone and Grizzly Creek, Glenwood Canyon",
+  "county": "Garfield",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Garfield County Coroner's Office",
+  "source_urls": "https://www.americanwhitewater.org/wp-json/wp/v2/accident/68616",
+  "notes": "Run 1048 Glenwood Springs Post Independent chunk via American Whitewater record of Denver Gazette story; same stretch as id 3968 (Courtens, 2023-05-21), different incident.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Colorado River",
+  "place_type": "river"
+}

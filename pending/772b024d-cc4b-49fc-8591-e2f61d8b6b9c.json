@@ -1,0 +1,18 @@
+{
+  "id": "772b024d-cc4b-49fc-8591-e2f61d8b6b9c",
+  "date": "2016-12-19",
+  "summary": "Kevin Pitts, 48, of Longmont, died skiing at Breckenridge, the first skier death of the 2016-17 season at the resort; no mechanism was given in the source.",
+  "location": "Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/eight-ski-deaths-at-breckenridge-resort-in-one-year-most-in-colorado-8864351/",
+  "notes": "Run 1048 Denver Westword chunk (eight Breckenridge deaths list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Breckenridge Ski Resort",
+  "place_type": "ski_area"
+}

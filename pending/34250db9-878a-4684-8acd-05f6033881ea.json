@@ -1,0 +1,18 @@
+{
+  "id": "34250db9-878a-4684-8acd-05f6033881ea",
+  "date": "2017-02-26",
+  "summary": "An unnamed 25-year-old man smashed head-first into the snow off a rail in the Eldora terrain park, sustaining life-threatening head injuries despite wearing a helmet; Boulder County Sheriff, Eldora Ski Patrol and American Medical Response responded and he was helicoptered to a metro Denver hospital and survived (name never released).",
+  "location": "Terrain park, Eldora Mountain Resort",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Eldora Ski Patrol; American Medical Response",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/buckley-airman-who-died-boarding-at-eldora-is-latest-colorado-ski-area-fatality-8859018/",
+  "notes": "Run 1048 Denver Westword chunk; survival inferred in source from name withholding.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Eldora Mountain Resort",
+  "place_type": "ski_area"
+}

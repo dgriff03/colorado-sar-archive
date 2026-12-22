@@ -1,0 +1,18 @@
+{
+  "id": "05054425-6f15-4756-880b-9e4ab91ec2af",
+  "date": "2019-09-14",
+  "summary": "A young woman fell about 15 feet in a rocky ravine near Mary's Wall on the Colorado River between Pumphouse and Radium about 4 p.m. while hiking off-trail with tubes; deputies and a BLM ranger approached from above while five Grand County Search and Rescue volunteers and two EMS paramedics rafted in from Pumphouse, littered her down the ravine on a rope belay to the rafts, and rafted out in the dark to Radium boat ramp by 8:30 p.m.",
+  "location": "Mary's Wall ravine, Colorado River between Pumphouse and Radium",
+  "county": "Grand",
+  "incident_type": "fall",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Grand County Search and Rescue; Grand County Sheriff's Office; Bureau of Land Management",
+  "source_urls": "https://alwaysmountaintime.com/krky/local-news/two-hurt-in-separate-falling-incidents-saturday-in-grand-county/",
+  "notes": "Run 1048 Grand County Sheriff chunk; same date evidence and shared-document URL as previous row.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Colorado River",
+  "place_type": "river"
+}

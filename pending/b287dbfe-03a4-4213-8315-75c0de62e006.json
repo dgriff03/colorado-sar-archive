@@ -1,0 +1,18 @@
+{
+  "id": "b287dbfe-03a4-4213-8315-75c0de62e006",
+  "date": "2016-03-09",
+  "summary": "Nathan \"Kitt\" Rom, 19, of Virginia, died at Copper Mountain after hitting a tree while skiing with his family despite wearing a helmet; ski patrol rushed him to the Copper Mountain Clinic, where he was pronounced dead around 11:30 a.m.",
+  "location": "Copper Mountain Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Copper Mountain Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/remembering-nine-who-died-at-colo-ski-areas-in-2016-including-catie-abeyta-7854333/",
+  "notes": "Run 1048 Denver Westword chunk (Remembering Nine list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Copper Mountain Resort",
+  "place_type": "ski_area"
+}

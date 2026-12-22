@@ -1,0 +1,18 @@
+{
+  "id": "4e65614a-d5a6-4594-a35e-1af88257681a",
+  "date": "2026-12-18",
+  "summary": "Injured snowmobiler who reportedly smashed into a tree on the south side of Rabbit Ears Pass on Friday evening; fellow riders started a small fire and provided insulation to warm the rider while Grand County and Routt County search and rescue teams responded, and rescuers transported the victim to a waiting ambulance.",
+  "location": "South side of Rabbit Ears Pass",
+  "county": "Grand",
+  "incident_type": "vehicle",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Grand County Search and Rescue; Routt County Search and Rescue",
+  "source_urls": "https://dailysketchdenver.blogspot.com/2026/12/teams-rescue-injured-snowmobile-rider.html",
+  "notes": "Freshness sweep 2026-12-22: Daily Sketch Dec 21, 2026 post (parent-opened live) quoting a Routt County Search and Rescue early-season warning; incident dated 'Friday evening' before the Dec 21 post = 2026-12-18. Routt County SAR Facebook page profile lookup via facebook-cli returned 403 PROFILE_NOT_ACCESSIBLE, so no post permalink obtained — augment source if the Routt County SAR post or Steamboat Pilot coverage surfaces. County Grand per south-side/Grand County SAR jurisdiction precedent (cf. id 1692); rider unnamed, injury specifics unreported.",
+  "peak": "Rabbit Ears Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

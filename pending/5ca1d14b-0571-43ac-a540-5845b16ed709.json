@@ -1,0 +1,18 @@
+{
+  "id": "5ca1d14b-0571-43ac-a540-5845b16ed709",
+  "date": "2023-05-28",
+  "summary": "Ari Harms, 35, of Denver, was last seen entering the Colorado River at Pioneer Park in Hot Sulphur Springs in an inflatable kayak above Byers Canyon; his vehicle was found unclaimed at the campground May 29, his kayak was found at the west end of Byers Canyon and his backpack and gear in the river, and Grand County Sheriff and EMS searched Byers Canyon before suspending the search June 6 in fast water with his body not found.",
+  "location": "Colorado River / Byers Canyon below Pioneer Park, Hot Sulphur Springs",
+  "county": "Grand",
+  "incident_type": "other",
+  "outcome": "search ongoing, unlocated",
+  "victims": 1,
+  "responding_agency": "Grand County Sheriff's Office; Grand County Emergency Medical Services",
+  "source_urls": "https://www.americanwhitewater.org/content/Accident/detail/accidentid/117179",
+  "notes": "Run 1048 Grand County Sheriff chunk via American Whitewater record quoting GCSO release.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Colorado River",
+  "place_type": "river"
+}

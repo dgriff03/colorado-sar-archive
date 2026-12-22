@@ -1,0 +1,18 @@
+{
+  "id": "bdcd8b9c-67a4-49e7-9d10-f233efd37663",
+  "date": "2019-09-14",
+  "summary": "A 55-year-old woman slipped about 12 feet into Jim Creek near the waterfall about 10 a.m. and hit her head on a log, suffering a twisted ankle, elbow pain and a head bump; she wrapped her ankle, walked down the trail, met Grand County Search and Rescue members and paramedics on ATVs, and was brought to the trailhead, all off trail by noon.",
+  "location": "Jim Creek near waterfall",
+  "county": "Grand",
+  "incident_type": "fall",
+  "outcome": "assisted",
+  "victims": 1,
+  "responding_agency": "Grand County Search and Rescue",
+  "source_urls": "https://alwaysmountaintime.com/krky/local-news/two-hurt-in-separate-falling-incidents-saturday-in-grand-county/",
+  "notes": "Run 1048 Grand County Sheriff chunk via KRKY/Sky-Hi News GCSAR release; date pinned by Saturday + photo filenames 20190914 in opened page, no explicit calendar date in article text. Shared-document URL with next row.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Jim Creek Near Waterfall",
+  "place_type": "waterfall"
+}

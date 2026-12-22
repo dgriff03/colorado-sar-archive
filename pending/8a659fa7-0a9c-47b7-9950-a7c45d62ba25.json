@@ -1,0 +1,18 @@
+{
+  "id": "8a659fa7-0a9c-47b7-9950-a7c45d62ba25",
+  "date": "2017-03-07",
+  "summary": "Tien Tran, 24, a Buckley Air Force Base Senior Airman from Hawaii, sustained a fatal head injury crashing into a tree while snowboarding the Muleshoe run at Eldora about 10:35 a.m. despite wearing a helmet; Eldora Ski Patrol began CPR, paramedics ceased resuscitation, and he was pronounced dead at 12:18 p.m.",
+  "location": "Muleshoe run, Eldora Mountain Resort",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Eldora Ski Patrol; Boulder County Sheriff's Office; Nederland Fire Department",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/buckley-airman-who-died-boarding-at-eldora-is-latest-colorado-ski-area-fatality-8859018/",
+  "notes": "Run 1048 Denver Westword chunk.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Eldora Mountain Resort",
+  "place_type": "ski_area"
+}

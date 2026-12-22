@@ -1,0 +1,18 @@
+{
+  "id": "02545cf0-afc9-4dbc-9a3b-9981adae8546",
+  "date": "2017-02-10",
+  "summary": "Ricardo Cohen, of Mexico, died skiing Volunteer, an expert run off Peak 9 at Breckenridge; he was wearing a helmet and did not strike trees, and the Summit County coroner determined he slammed his head into the snow.",
+  "location": "Volunteer run, Peak 9, Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/eight-ski-deaths-at-breckenridge-resort-in-one-year-most-in-colorado-8864351/",
+  "notes": "Run 1048 Denver Westword chunk (eight Breckenridge deaths list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Breckenridge Ski Resort",
+  "place_type": "ski_area"
+}

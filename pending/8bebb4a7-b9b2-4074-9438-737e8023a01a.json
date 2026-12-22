@@ -1,0 +1,18 @@
+{
+  "id": "8bebb4a7-b9b2-4074-9438-737e8023a01a",
+  "date": "2016-07-21",
+  "summary": "Patrick \"Mac\" Maccormick Kelsall, 19, of Avon, disappeared around midnight July 20/21 while camping near the entrance to Gore Canyon on a kayaking trip; his friend searched all night and called 911 at 6:44 a.m. July 21, and a multi-agency search (about 1,088 agency work hours) located his body July 23 about 25 feet below the surface in a deep eddy, recovered July 24 by a Summit County dive team; cause and manner were unreleased at publication.",
+  "location": "Entrance to Gore Canyon, Colorado River near Applesauce/Fisherman's Nightmare Rapids",
+  "county": "Grand",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Grand County Sheriff's Office; Grand County Search and Rescue; Summit County Search and Rescue; Summit County Water Rescue; Colorado Parks and Wildlife; Vail Mountain Rescue; Bureau of Land Management",
+  "source_urls": "https://www.americanwhitewater.org/ar/accident/2016-07-24-colorado-02-gore-canyon-does-not-apply/",
+  "notes": "Run 1048 Grand County Sheriff chunk via American Whitewater record of Denver Post/Sky-Hi News; date is reported-missing date, disappearance around midnight July 20/21.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Gore Canyon",
+  "place_type": "canyon"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ed9e24b1-ddf5-43af-bb87-2cdd57d02f47",
+  "date": "2016-04-04",
+  "summary": "John Sherwood, 43, of Randolph, New Jersey, died shortly after noon in a skier-versus-skier collision on Tiger, a double-black-diamond run on Peak 8 at Breckenridge near chairlift tower 25, while skiing with his family; emergency personnel responded but he did not respond to treatment.",
+  "location": "Tiger run, Peak 8, Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/remembering-nine-who-died-at-colo-ski-areas-in-2016-including-catie-abeyta-7854333/",
+  "notes": "Run 1048 Denver Westword chunk (Remembering Nine list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Breckenridge Ski Resort",
+  "place_type": "ski_area"
+}

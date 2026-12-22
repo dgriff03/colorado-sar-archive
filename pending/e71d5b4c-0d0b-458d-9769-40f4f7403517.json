@@ -1,0 +1,18 @@
+{
+  "id": "e71d5b4c-0d0b-458d-9769-40f4f7403517",
+  "date": "2017-02-19",
+  "summary": "Andrew Garcia, 20, a U.S. Army soldier stationed at Fort Sill, crashed snowboarding on an unidentified green run at Buttermilk near Aspen without a helmet, suffering skull and vertebrae fractures after losing control and sliding off the marked course; he died February 23 at a Grand Junction hospital.",
+  "location": "Buttermilk Ski Area, near Aspen",
+  "county": "Pitkin",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Buttermilk Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/californias-andrew-garcia-dies-after-aspen-crash-tenth-colorado-ski-resort-death-8873480/",
+  "notes": "Run 1048 Denver Westword chunk; date is crash date, death Feb 23, 2017.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Buttermilk",
+  "place_type": "other"
+}

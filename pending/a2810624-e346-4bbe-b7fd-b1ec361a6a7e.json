@@ -1,0 +1,18 @@
+{
+  "id": "a2810624-e346-4bbe-b7fd-b1ec361a6a7e",
+  "date": "2017-02-25",
+  "summary": "Kressyda Ming, a New Mexico mother of five, died at Purgatory Resort; the source gives no mechanism.",
+  "location": "Purgatory Resort",
+  "county": "La Plata",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Purgatory Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/californias-andrew-garcia-dies-after-aspen-crash-tenth-colorado-ski-resort-death-8873480/",
+  "notes": "Run 1048 Denver Westword chunk (CSCUSA 2016-17 list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Purgatory Resort",
+  "place_type": "ski_area"
+}
