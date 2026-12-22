@@ -1,0 +1,18 @@
+{
+  "id": "62d646ad-1526-4e0d-b5a5-2b370f63baf1",
+  "date": "2016-03-09",
+  "summary": "Scott Elligott, 49, of Colorado Springs, was killed in a skiing crash about 11 a.m. at Telluride while skiing with his daughter; she saw him lose control in steep, wooded terrain and ski patrol was unable to revive him.",
+  "location": "Telluride Ski Resort",
+  "county": "San Miguel",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Telluride Ski Patrol; San Miguel County Sheriff's Office",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/remembering-nine-who-died-at-colo-ski-areas-in-2016-including-catie-abeyta-7854333/",
+  "notes": "Run 1048 Denver Westword chunk (Remembering Nine list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Telluride Ski Resort",
+  "place_type": "ski_area"
+}

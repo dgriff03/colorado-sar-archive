@@ -1,0 +1,18 @@
+{
+  "id": "f802d1e4-ab4e-48db-90b4-f57ef65f7279",
+  "date": "2016-04-06",
+  "summary": "David Carr, 32, of Frisco, was killed about 11 a.m. snowboarding on Claimjumper, an intermediate run on Peak 8 at Breckenridge, after crashing into a tree.",
+  "location": "Claimjumper run, Peak 8, Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/remembering-nine-who-died-at-colo-ski-areas-in-2016-including-catie-abeyta-7854333/",
+  "notes": "Run 1048 Denver Westword chunk (Remembering Nine list).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Breckenridge Ski Resort",
+  "place_type": "ski_area"
+}

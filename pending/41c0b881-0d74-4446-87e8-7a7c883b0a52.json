@@ -1,0 +1,18 @@
+{
+  "id": "41c0b881-0d74-4446-87e8-7a7c883b0a52",
+  "date": "2017-03-03",
+  "summary": "Tess Smith, 15, of Wichita, Kansas, on her first-ever skiing outing, crashed on an advanced trail at Breckenridge and broke her leg, then became unresponsive for reasons her autopsy could not explain; Breckenridge Ski Patrol transported her to St. Anthony Summit Medical Center and then Children's Hospital Colorado, and she died March 6.",
+  "location": "Breckenridge Ski Resort (advanced trail)",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/eight-ski-deaths-at-breckenridge-resort-in-one-year-most-in-colorado-8864351/",
+  "notes": "Run 1048 Denver Westword chunk; date is crash date, death March 6, 2017.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Breckenridge Ski Resort",
+  "place_type": "ski_area"
+}

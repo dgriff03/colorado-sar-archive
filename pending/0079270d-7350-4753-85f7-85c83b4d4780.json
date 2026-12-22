@@ -1,0 +1,18 @@
+{
+  "id": "0079270d-7350-4753-85f7-85c83b4d4780",
+  "date": "2016-04-24",
+  "summary": "Catie Abeyta, a Colorado State University student from Denver, struck a tree while skiing the Peak 7 Monte Cristo run at Breckenridge and suffered fatal blunt-force-trauma injuries, per the Summit County coroner.",
+  "location": "Monte Cristo run, Peak 7, Breckenridge Ski Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Breckenridge Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/remembering-nine-who-died-at-colo-ski-areas-in-2016-including-catie-abeyta-7854333/",
+  "notes": "Run 1048 Denver Westword chunk; incident Sunday Apr 24 (Apr 27 in some coverage is the report date).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Breckenridge Ski Resort",
+  "place_type": "ski_area"
+}

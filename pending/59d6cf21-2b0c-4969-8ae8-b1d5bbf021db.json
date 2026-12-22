@@ -1,0 +1,18 @@
+{
+  "id": "59d6cf21-2b0c-4969-8ae8-b1d5bbf021db",
+  "date": "2016-01-20",
+  "summary": "Jason \"Jay\" Taylor, a Boulder glass artist, died skiing at Keystone about 9-9:15 a.m.; his body was found by a snowboarder within about two hours just off Elk Run at about 11,500 ft, reportedly tripped by a snow-covered fallen tree near the run edge; Keystone Ski Patrol was guided to the scene.",
+  "location": "Elk Run, Keystone Resort",
+  "county": "Summit",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Keystone Ski Patrol",
+  "source_urls": "https://westword-preprod-wpvip.md-staging.com/news/jayson-taylor-ski-death-at-keystone-and-organ-donation-controversy-9908236/",
+  "notes": "Run 1048 Denver Westword chunk; also recapped in Westword Remembering Nine list merged this run to ids 3282/3840.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Elk Run",
+  "place_type": "other"
+}

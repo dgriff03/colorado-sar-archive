@@ -1,0 +1,18 @@
+{
+  "id": "0e4cddae-0b53-4593-ab01-6d285b0d0eb8",
+  "date": "2023-06-25",
+  "summary": "Diane Graham, 51, of the Rabbit Ears area, died in a rafting accident on the Colorado River by Radium Campground; dispatch received a report about 12:48 p.m. that a raft had overturned, she was found unresponsive, life-saving measures were unsuccessful and she was pronounced dead at the scene.",
+  "location": "Eye of the Needle Rapid below Radium Campground, Colorado River",
+  "county": "Grand",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Grand County Sheriff's Office; Grand County Emergency Medical Services; Bureau of Land Management; Kremmling Police Department; MedEvac",
+  "source_urls": "https://www.americanwhitewater.org/wp-json/wp/v2/accident/68524",
+  "notes": "Run 1048 Grand County Sheriff chunk via American Whitewater record of Sky-Hi News/GCSO; eyewitness PFD detail in record not asserted here.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Eye of the Needle Rapid",
+  "place_type": "other"
+}
