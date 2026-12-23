@@ -1,0 +1,18 @@
+{
+  "id": "ac58a974-56bf-4f4a-a76b-6e5b8bea5571",
+  "date": "2022-06-08",
+  "summary": "Cow moose charged a man and woman hiking with their dog near West Magnolia Trailhead shortly before 8 a.m.; 31-year-old man seriously injured, woman minor injuries, dog injured. Deputy hazed moose twice; it returned a third time during evacuation and was shot and killed; calf transferred to wildlife facility.",
+  "location": "West Magnolia Trailhead, near Nederland",
+  "county": "Boulder",
+  "incident_type": "animal",
+  "outcome": "injury",
+  "victims": 2,
+  "responding_agency": "Boulder County Sheriff's Office; Nederland Fire Protection District; Nederland Police Department; Colorado Parks and Wildlife; American Medical Response",
+  "source_urls": "https://bouldercounty.gov/news/two-people-and-a-dog-charged-by-moose-near-the-west-magnolia-trailhead/|https://nfpd.specialdistrict.org/files/ae2d447e1/6-22-2022-minutes.pdf",
+  "notes": "MERGE/INSERT run1049 NFPD chunk; BCSO case 22-2636; NFPD June 22 2022 minutes corroborate (2 injured, moose put down, calf transferred).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "West Magnolia Trailhead",
+  "place_type": "trailhead"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "486592a5-bb93-42b3-a930-afadcbbdbec6",
+  "date": "2023-06-23",
+  "summary": "Plane rented out of Delta crashed and caught fire near Colorado 92 in Gunnison County; all four aboard survived with mostly second- and third-degree burns and lacerations, three transported for ambulatory care; aircraft burned completely, ignited small brush fire.",
+  "location": "Near Colorado 92, Gunnison County",
+  "county": "Gunnison",
+  "incident_type": "other",
+  "outcome": "injury",
+  "victims": 4,
+  "responding_agency": "Gunnison County Sheriff's Office; U.S. Forest Service",
+  "source_urls": "https://www.kvnf.org/show/kvnf-regional-newscast/2023-06-28/kvnf-regional-newscast-june-28-2023",
+  "notes": "INSERT run1049 KVNF chunk; 'last Friday' in June 28 2023 newscast = 2023-06-23.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Colorado 92",
+  "place_type": "other"
+}
