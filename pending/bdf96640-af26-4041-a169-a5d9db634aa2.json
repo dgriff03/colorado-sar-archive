@@ -1,0 +1,18 @@
+{
+  "id": "bdf96640-af26-4041-a169-a5d9db634aa2",
+  "date": "2012-03-24",
+  "summary": "Garrett Spencer, 19, Kansas State student from Hesston, Kansas, skiing without helmet on green run at Wolf Creek Ski Area hit a tree; passing nurse and ski patrol CPR down slope unsuccessful.",
+  "location": "Wolf Creek Ski Area (green run)",
+  "county": "Mineral",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Wolf Creek Ski Patrol; Mineral County Sheriff's Department",
+  "source_urls": "https://archive.hayspost.com/author/associated-press/page/418/",
+  "notes": "INSERT run1049 Pagosa SUN chunk; AP/KMAN via Hays Post archive listing (image dated 2012-03-24, accident Saturday, autopsy Monday); in-bounds ski fatality precedent ids 118/3397/3914.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Wolf Creek",
+  "place_type": "creek"
+}

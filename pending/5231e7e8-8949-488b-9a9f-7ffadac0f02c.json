@@ -1,0 +1,18 @@
+{
+  "id": "5231e7e8-8949-488b-9a9f-7ffadac0f02c",
+  "date": "2019-06-20",
+  "summary": "Amy Kirsch, 43, of Evansville, Indiana, thrown from guided commercial raft (Pagosa Rafting Outfitters) that flipped below West Fork confluence of San Juan River north of Pagosa Springs ~10:30 a.m.; swept ~3 miles over 15-20 minutes despite PFD/helmet/wetsuit, guide CPR on island, pronounced dead at Pagosa Springs Medical Center.",
+  "location": "San Juan River below West Fork confluence, north of Pagosa Springs",
+  "county": "Archuleta",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Pagosa Fire Protection District; Archuleta County Coroner",
+  "source_urls": "https://www.americanwhitewater.org/content/Accident/detail/accidentid/50065",
+  "notes": "INSERT run1049 Pagosa SUN chunk via American Whitewater (CBS4/Durango Herald/AP).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "San Juan River",
+  "place_type": "river"
+}
