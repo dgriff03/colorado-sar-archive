@@ -1,0 +1,18 @@
+{
+  "id": "db6d6c45-fc76-4971-8633-68cf44497792",
+  "date": "2026-12-17",
+  "summary": "Snowmobiler stuck with an overturned snowmobile on Lincoln Creek Road off Independence Pass; Pitkin County Regional Emergency Dispatch Center received an InReach activation about 4:49 p.m. and Mountain Rescue Aspen deployed by snowmobile, found the rider uninjured, righted the snowmobile, and the rider rode out with the team to the trailhead at the Highway 82 road closure.",
+  "location": "Lincoln Creek Road, off Independence Pass",
+  "county": "Pitkin",
+  "incident_type": "vehicle",
+  "outcome": "escorted out uninjured",
+  "victims": 1,
+  "responding_agency": "Mountain Rescue Aspen",
+  "source_urls": "https://co.thestatepage.com/briefing/2026-12-20/midday",
+  "notes": "Freshness sweep 2026-12-24: Aspen Times Dec 21, 2026 report (via Muck Rack/NewsLibrary snippets) and Denver Gazette Dec 20, 2026 report ('Search and rescue team responds after snowmobile overturns in Colorado', via SledPage citation) — neither primary article URL indexed in search; source_urls cites The StatePageCO Dec 20 midday briefing summary (parent-opened live) corroborating date, location, agency, no injuries, and ride-out to Highway 82 closure. Augment/replace source if the Aspen Times, Denver Gazette, or Mountain Rescue Aspen release URL surfaces. Rider unnamed.",
+  "peak": "Independence Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

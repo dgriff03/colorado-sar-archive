@@ -1,0 +1,18 @@
+{
+  "id": "af7334a2-4cb4-4d2b-b32d-122f079abd39",
+  "date": "2019-03-13",
+  "summary": "During the March 13, 2019 bomb-cyclone blizzard, Colorado 4x4 Rescue & Recovery's SAR-ES team deployed to northeast Colorado, staging at Fort Morgan PD under the Morgan County Sheriff; over ~11 hours teams ran 9 missions, rescuing 14 people from stranded vehicles in Morgan and Washington counties overnight Mar 13-14; 20+ stranded vehicles checked en route.",
+  "location": "Fort Morgan / northeast Colorado (Morgan and Washington counties)",
+  "county": "Morgan",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued",
+  "victims": 14,
+  "responding_agency": "Colorado 4x4 Rescue & Recovery (SAR-ES), under Morgan County Sheriff",
+  "source_urls": "https://5280fire.com/2019-incidents/sar-es-blizzard-deployment/",
+  "notes": "Story/photos provided by CO4x4RnR; analogous to ids 3389/3388 NE blizzard deployments (run 1050).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Fort Morgan",
+  "place_type": "other"
+}
