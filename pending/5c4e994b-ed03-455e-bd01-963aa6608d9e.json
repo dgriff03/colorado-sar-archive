@@ -1,0 +1,18 @@
+{
+  "id": "5c4e994b-ed03-455e-bd01-963aa6608d9e",
+  "date": "2013-08-25",
+  "summary": "Woman in her early 20s seriously injured diving ~45-50 ft into the Guffey Gorge (Paradise Cove) pond, hitting rocks around 7 p.m.; airlifted by Flight for Life, destination/condition not reported.",
+  "location": "Guffey Gorge (Paradise Cove), Park County Road 102 east of Guffey",
+  "county": "Park",
+  "incident_type": "injury",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Southern Park County Fire Protection District; Four Mile Fire Protection District; Park and Teller County Sheriff's Offices; Flight for Life",
+  "source_urls": "https://www.theflume.com/news/first_five/woman-injured-diving-at-guffey-gorge/article_f94f64ae-11b2-11e3-ac63-001a4bcf6878.html",
+  "notes": "BLM land on Park/Teller line; coded Park per id 3564 precedent. Year 2013 per article slug/date and Flume 2013 year-in-review (run 1050).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Guffey Gorge",
+  "place_type": "other"
+}

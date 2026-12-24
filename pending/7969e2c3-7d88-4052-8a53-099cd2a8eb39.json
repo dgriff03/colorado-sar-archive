@@ -1,0 +1,18 @@
+{
+  "id": "7969e2c3-7d88-4052-8a53-099cd2a8eb39",
+  "date": "2026-01-10",
+  "summary": "Duck hunter fell through the ice at Eleven Mile Reservoir during the Jan. 10 ice-fishing tournament; a nearby contestant reached him by sliding on the ice with a sled rope and pulled him out; Hartsel Fire and Rescue, already on site, rushed him to hospital; full recovery reported.",
+  "location": "Eleven Mile Reservoir, Eleven Mile State Park",
+  "county": "Park",
+  "incident_type": "other",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Hartsel Fire and Rescue",
+  "source_urls": "https://www.theflume.com/news/eleven-mile-marina-fishing-contest/article_2c028aa0-4c9a-4e81-a3d8-6f222f2458ab.html",
+  "notes": "Ice breakthrough embedded in tournament coverage (run 1050).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Eleven Mile Reservoir",
+  "place_type": "reservoir"
+}

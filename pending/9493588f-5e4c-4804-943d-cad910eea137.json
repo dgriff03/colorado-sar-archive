@@ -1,0 +1,18 @@
+{
+  "id": "9493588f-5e4c-4804-943d-cad910eea137",
+  "date": "2024-07-10",
+  "summary": "Hiker fainted on the Devil's Kitchen Trail, conscious but possibly suffering heat-related illness; Grand Junction Fire Department crews located the patient and carried them by basket to the road for medical aid.",
+  "location": "Devil's Kitchen Trail, Colorado National Monument",
+  "county": "Mesa",
+  "incident_type": "medical",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Grand Junction Fire Department",
+  "source_urls": "https://gjparksandrec.org/CivicAlerts.aspx?AID=1443",
+  "notes": "GJFD news-flash release posted 2024-07-10 (run 1050 NPS COLM chunk, via GJFD city archive angle).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Devil's Kitchen Trail",
+  "place_type": "trail"
+}

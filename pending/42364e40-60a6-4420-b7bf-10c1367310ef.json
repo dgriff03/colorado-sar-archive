@@ -1,0 +1,18 @@
+{
+  "id": "42364e40-60a6-4420-b7bf-10c1367310ef",
+  "date": "2025-07-07",
+  "summary": "Two 17-year-olds separated while hiking outside Lake George with no food/water/adequate clothing; one called Park County Communications ~6:30 p.m. Multi-agency search with K-9 tracking from their vehicle and a drone team; one located just after 9 p.m., the second found ~4 miles away on a different trail, dehydrated and exhausted; both reunited with families, expected full recovery.",
+  "location": "Trails outside Lake George near County Road 77 and Forest Service Road 210",
+  "county": "Park",
+  "incident_type": "lost/stranded",
+  "outcome": "located",
+  "victims": 2,
+  "responding_agency": "Park County Sheriff's Office; Park County Search and Rescue; Fairplay Police Department; Hartsel Fire Department; Lake George Fire Department; Southern Park County Fire Protection District; Teller County Search and Rescue",
+  "source_urls": "https://www.theflume.com/news/search-rescue-park-county/article_5cd92202-dc0c-44f0-b383-43f22d49ea03.html",
+  "notes": "Monday July 7 = 2025 (weekday-verified, run 1050).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Trails Outside Lake George",
+  "place_type": "lake"
+}
