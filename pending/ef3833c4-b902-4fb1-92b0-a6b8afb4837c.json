@@ -1,0 +1,18 @@
+{
+  "id": "ef3833c4-b902-4fb1-92b0-a6b8afb4837c",
+  "date": "2024-10-03",
+  "summary": "74-year-old man attacked inside his home on the north side of Lake City just after 8:30 p.m. when a black bear sow and three cubs entered through a sliding glass door; bear charged, knocked him into a wall and swiped him, causing claw wounds to head, neck, both arms, lower abdomen, shoulder and calf; EMS treated him on scene and he declined hospital transport; Hinsdale County Sheriff deputy hazed bears out and CPW euthanized all four habituated bears.",
+  "location": "Home on north side of Lake City",
+  "county": "Hinsdale",
+  "incident_type": "animal",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": "Hinsdale County Sheriff's Office; Colorado Parks and Wildlife; EMS",
+  "source_urls": "https://www.alamosacitizen.com/slv-outdoor-report-week-of-oct-14/",
+  "notes": "Alamosa Citizen SLV Outdoor Report week of Oct. 14, 2024 (published 2024-10-17), Lake City bear attack item; in-home attack, indexed per in-home bear-attack precedent ids 3569/3641. Run 1051 insert.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Home On North Side of Lake City",
+  "place_type": "lake"
+}
