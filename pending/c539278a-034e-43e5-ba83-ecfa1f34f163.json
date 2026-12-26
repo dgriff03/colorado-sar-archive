@@ -1,0 +1,18 @@
+{
+  "id": "c539278a-034e-43e5-ba83-ecfa1f34f163",
+  "date": "2017-06-27",
+  "summary": "William McHarg, 64, of Severance, died after falling into the Cache la Poudre River during a rafting trip; Larimer County Coroner determined severe heart disease, death from heart attack and drowning",
+  "location": "Cache la Poudre River",
+  "county": "Larimer",
+  "incident_type": "medical",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "",
+  "source_urls": "https://www.poudre-fire.org/programs-services/poudre-river-safety-initiative",
+  "notes": "Run 1052 insert. Source: Poudre Fire Authority river-safety page ('Tragedy on the River'), parent-opened live; no finer location or responding agency stated in source. Tuesday-verified.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Cache la Poudre River",
+  "place_type": "river"
+}

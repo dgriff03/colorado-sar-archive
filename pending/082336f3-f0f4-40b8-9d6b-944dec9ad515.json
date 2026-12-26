@@ -1,0 +1,18 @@
+{
+  "id": "082336f3-f0f4-40b8-9d6b-944dec9ad515",
+  "date": "2017-05-23",
+  "summary": "14-year-old boy hiking with friends at the top of Horsetooth Falls grabbed for a sliding backpack and fell ~40 ft into a pool, submerged to his neck; multi-agency team rope rescue (firefighter rappelled down, harness-hoisted him to the top by 1:13 p.m.); cold and tired, he walked back to the parking lot with family and his group",
+  "location": "Horsetooth Falls, Horsetooth Mountain Open Space, west of Fort Collins",
+  "county": "Larimer",
+  "incident_type": "fall",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "Poudre Fire Authority (multiple agencies)",
+  "source_urls": "https://records.fcgov.com/CouncilCorr/DocView.aspx?id=3108310&dbid=0&repo=FortCollins",
+  "notes": "Run 1052 insert. Source: Fort Collins City Manager monthly update June 8, 2017 (PFA section, May 23 item), parent-opened live. Tuesday-verified.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Horsetooth Falls",
+  "place_type": "waterfall"
+}
