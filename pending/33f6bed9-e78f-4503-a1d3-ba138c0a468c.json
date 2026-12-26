@@ -1,0 +1,18 @@
+{
+  "id": "33f6bed9-e78f-4503-a1d3-ba138c0a468c",
+  "date": "2018-07-29",
+  "summary": "20-year-old woman slid ~30 ft down rocks at Horsetooth Falls trying to rescue her dog, which had slid down moments before; neither injured but unable to climb back up the slippery slope; 12 PFA firefighters set a rope system (~30 min) and assisted the dog, then the woman, to safe ground before severe weather moved in",
+  "location": "Horsetooth Falls, Horsetooth Mountain Open Space, west of Fort Collins",
+  "county": "Larimer",
+  "incident_type": "fall",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "Poudre Fire Authority; Larimer County Park rangers; UCHealth EMS",
+  "source_urls": "https://records.fcgov.com/WebLink/DocView.aspx?id=3118541&dbid=0&repo=FortCollins",
+  "notes": "Run 1052 insert. Source: Fort Collins City Manager update August 2018 (PFA section, July 29 ~5 p.m. call), parent-opened live. Sunday-verified.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Horsetooth Falls",
+  "place_type": "waterfall"
+}
