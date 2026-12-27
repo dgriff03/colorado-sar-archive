@@ -1,0 +1,18 @@
+{
+  "id": "9a26c65e-278d-454d-b99a-25f46dddf982",
+  "date": "2025-06-23",
+  "summary": "6-year-old girl separated from her fishing father near Gateway Natural Area in Poudre Canyon; a ranger located her safely across the Poudre River; Poudre Fire Authority swiftwater technicians swam across and ferried father and daughter back to the near shore by inflatable rescue boat; both evaluated on scene as a precaution",
+  "location": "Gateway Natural Area, Poudre River, Poudre Canyon",
+  "county": "Larimer",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Poudre Fire Authority; park rangers; UCHealth EMS",
+  "source_urls": "https://northfortynews.com/category/news/poudre-fire-authority-swiftwater-rescue-saves-child-near-gateway-natural-area/",
+  "notes": "Run 1053 insert (North Forty News, published 2025-06-30, parent-opened live; PFA-attributed, dispatch 5:37 p.m.). DATE CONFLICT in source: body text says June 23, 2025 (Monday-verified, used here), photo captions say June 24, 2025; no independent corroboration found parent-side.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Gateway Natural",
+  "place_type": "other"
+}

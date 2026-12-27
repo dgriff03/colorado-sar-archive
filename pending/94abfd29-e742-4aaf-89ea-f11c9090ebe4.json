@@ -1,0 +1,18 @@
+{
+  "id": "94abfd29-e742-4aaf-89ea-f11c9090ebe4",
+  "date": "2020-03-11",
+  "summary": "Rabid mountain lion attacked a man outside a home near Riverview RV Park along the Big Thompson River west of Loveland ~1:55 p.m., then attacked a responding Larimer County deputy; a CPW officer shot and killed it near Black Crow Road; both victims hospitalized; lion later tested positive for rabies",
+  "location": "Near Riverview RV Park, Big Thompson River, west of Loveland",
+  "county": "Larimer",
+  "incident_type": "animal",
+  "outcome": "injury",
+  "victims": 2,
+  "responding_agency": "Colorado Parks and Wildlife; Larimer County Sheriff's Office; Colorado State Patrol; Larimer County Natural Resources rangers",
+  "source_urls": "https://northfortynews.com/category/news/mountain-lion-from-wednesdays-attack-in-loveland-tests-positive-for-rabies/",
+  "notes": "Run 1053 insert (North Forty News / CPW release, published 2020-03-21, parent-opened live). Wednesday, March 11 stated in source; Wednesday-verified. 23rd known mountain-lion attack on a human in Colorado since 1990 per CPW.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Riverview RV Park",
+  "place_type": "park"
+}

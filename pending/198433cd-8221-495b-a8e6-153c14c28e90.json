@@ -1,0 +1,18 @@
+{
+  "id": "198433cd-8221-495b-a8e6-153c14c28e90",
+  "date": "2013-08-18",
+  "summary": "Mary Ellen Myers, 28, of Broomfield, mountain biking with two friends at Heil Valley Ranch Open Space, was bitten on the ankle by a rattlesnake hidden under rocks while walking back to her bike from an overlook on the Ponderosa Loop Trail, ~4 miles up-trail from the Geer Canyon trailhead; Lefthand Fire located the party near an emergency access road, a Medivac helicopter responded but was not needed, and AMR transported her to Boulder Community Hospital; injury not believed life-threatening; first known rattlesnake bite at Heil Valley Ranch",
+  "location": "Ponderosa Loop Trail, Heil Valley Ranch Open Space",
+  "county": "Boulder",
+  "incident_type": "animal",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Lefthand Fire Department; Rocky Mountain Rescue Group; Boulder County Sheriff's Office",
+  "source_urls": "https://c1n.tv/boulderchannel1/rattler-bites-cyclist-at-heil-valley-ranch/",
+  "notes": "Run 1053 insert (Boulder Channel 1 / c1n.tv). Source: c1n.tv article parent-opened live; incident date/time stated in article body (Aug 18, 2013 ~6:05 p.m., BCSO case 13-4496). Sunday-verified.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Ponderosa Loop Trail",
+  "place_type": "trail"
+}
