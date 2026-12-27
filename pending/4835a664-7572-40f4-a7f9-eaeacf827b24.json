@@ -1,0 +1,18 @@
+{
+  "id": "4835a664-7572-40f4-a7f9-eaeacf827b24",
+  "date": "2025-09-11",
+  "summary": "Man reported in distress in the water near a kayak at Carter Lake on the evening of Sep 11, 2025; ~24-hour multi-agency search; a deceased man, presumed to be the missing kayaker, was recovered late afternoon Sep 12; identity and cause of death pending coroner release at publication",
+  "location": "Carter Lake",
+  "county": "Larimer",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Larimer County Sheriff's Office; Larimer County Natural Resources Rangers; Berthoud Fire Protection District dive teams; Colorado Parks and Wildlife Marine Evidence Recovery Team; Larimer County Dive Rescue",
+  "source_urls": "https://northfortynews.com/category/news/body-recovered-at-carter-lake-after-multi-agency-search/",
+  "notes": "Run 1053 insert (North Forty News, published 2025-09-13, parent-opened live; LCSO-attributed). Date = initial distress report Sep 11 (Thursday-verified); recovery Sep 12. Identity/cause not in source.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Carter Lake",
+  "place_type": "lake"
+}

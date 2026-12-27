@@ -1,0 +1,18 @@
+{
+  "id": "ce350739-c945-43fc-9865-4b1bbc3c3697",
+  "date": "2021-05-28",
+  "summary": "Pipistrel Alpha Trainer light-sport airplane lost throttle control during a flight review and made an emergency landing in a field northeast of Cobb Lake, south of Wellington, flipping on touchdown ~10:41 a.m.; pilot William Snodgrass suffered a broken right leg/ankle and fractured left foot and was airlifted by LifeLine to Medical Center of the Rockies; the owner/passenger walked away with minor injuries; Wellington firefighters first on scene",
+  "location": "Field northeast of Cobb Lake, south of Wellington",
+  "county": "Larimer",
+  "incident_type": "vehicle",
+  "outcome": "airlifted",
+  "victims": 2,
+  "responding_agency": "Wellington Fire Protection District; UCHealth LifeLine",
+  "source_urls": "https://northfortynews.com/category/news/life-lessons-from-a-plane-crash/",
+  "notes": "Run 1053 insert (North Forty News retrospective feature published 2022-04-18, parent-opened live). Friday-verified. Plane-crash precedent ids 602/2332/2400 (vehicle).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Field Northeast of Cobb Lake",
+  "place_type": "lake"
+}

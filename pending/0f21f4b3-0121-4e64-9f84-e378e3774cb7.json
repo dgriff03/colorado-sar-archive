@@ -1,0 +1,18 @@
+{
+  "id": "0f21f4b3-0121-4e64-9f84-e378e3774cb7",
+  "date": "2025-02-13",
+  "summary": "Jordan Marsters, 31, of Denver, last known at Black Canyon of the Gunnison National Park ~7:20 a.m. Feb 13, 2025, linked to an abandoned rental vehicle in the park; family reported him missing Feb 15; multi-week search by NPS, Montrose County Sheriff's Office and Posse SAR volunteers, Montrose PD drone team, and Friends of Black Canyon SAR; remains located in a remote, highly technical wilderness area by the Mar 18 NPS update and recovered Apr 13, 2025, then confirmed as his; death unwitnessed, under investigation",
+  "location": "Black Canyon of the Gunnison National Park (wilderness area; exact location withheld by NPS)",
+  "county": "Montrose",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "National Park Service / Black Canyon Search and Rescue Team; Montrose County Sheriff's Office; Montrose County Sheriff's Posse",
+  "source_urls": "https://www.nps.gov/blca/learn/news/national-park-service-and-montrose-county-sheriff-s-office-conducts-search-for-missing-man-at-black-canyon.htm|https://www.nps.gov/blca/learn/news/black-canyon-park-missing-person-update.htm|https://www.nps.gov/blca/learn/news/black-canyon-national-park-missing-person-recovery.htm",
+  "notes": "Run 1053 insert (Montrose County Sheriff blotter chunk; yield via sheriff-adjacent NPS releases, all three parent-opened live). Date = last known at park (Feb 13, Thursday-verified); actual date/cause of death unknown. NPS releases twice typo the surname 'Masters'.",
+  "peak": "Black Canyon of the Gunnison",
+  "setting": "wilderness",
+  "detail_score": "DETAILED_MULTIPLE_SOURCES",
+  "place": null,
+  "place_type": null
+}
