@@ -1,0 +1,18 @@
+{
+  "id": "b248342e-c675-474a-8acf-d9f6551b92a0",
+  "date": "2026-12-27",
+  "summary": "Avalanche on Anvil Mountain just north of Silverton caught, partially buried (non-critical) and injured one person on a west-facing slope at treeline in the Cement Fill path above U.S. Highway 550; CAIC preliminary field report (compiled from first responders) rated the slide R1, with trigger, avalanche type, activity, identity and injury severity unreported; first reported avalanche injury of the 2026-27 Colorado season",
+  "location": "Anvil Mountain, Cement Fill path, north of Silverton",
+  "county": "San Juan",
+  "incident_type": "avalanche",
+  "outcome": "injury",
+  "victims": 1,
+  "responding_agency": null,
+  "source_urls": "https://snowbrains.com/anvil-mountain-avalanche-silverton/",
+  "notes": "Freshness sweep 2026-12-28: SnowBrains article (published 2026-12-28) parent-opened live, reporting CAIC preliminary field report compiled from first-responder details; partial non-critical burial, injured = needed medical care per CAIC, R1, no destructive size yet. Responding agency unnamed in report, left NULL. County San Juan (Silverton/Anvil Mountain). Dedupe: no prior Anvil Mountain row and no 2026-12-20..28 rows in DB at insert.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Anvil Mountain",
+  "place_type": "peak"
+}

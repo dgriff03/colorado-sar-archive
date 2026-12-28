@@ -1,0 +1,18 @@
+{
+  "id": "65513ca5-843c-4d1a-a601-499d3c7fc2bf",
+  "date": "2020-04-29",
+  "summary": "Woman found floating in chest-deep water near the north picnic area at Lake Pueblo State Park about 6:30 p.m.; CPW ranger pulled her to shore and performed CPR about 15 minutes until paramedics arrived; declared dead, name not released",
+  "location": "Lake Pueblo State Park, north picnic area",
+  "county": "Pueblo",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife rangers; Pueblo County Coroner",
+  "source_urls": "https://gazetteedit.wpenginepowered.com/2020/04/woman-found-in-water-at-lake-pueblo-state-park-dies/",
+  "notes": "Run 1054 insert (Pueblo County SO chunk). Date approximate: article says Wednesday evening, URL path /2020/04/, search metadata last-updated computes to Wed 2020-04-29; no coroner ID article found.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Lake Pueblo State Park",
+  "place_type": "lake"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "1af17b5f-a4fc-4aad-a99c-eff2480e1345",
+  "date": "2026-12-27",
+  "summary": "Alpine Rescue Team paged code 3 at 12:01 a.m. for a vehicle in the river in Clear Creek Canyon (mission 2026-182); thin mission-log post, outcome and victim count unreported",
+  "location": "Clear Creek Canyon",
+  "county": null,
+  "incident_type": "vehicle",
+  "outcome": "unknown",
+  "victims": null,
+  "responding_agency": "Alpine Rescue Team",
+  "source_urls": "https://alpinerescueteam.org/2026-182-team-paged-code-3-for-a-vehicle-in-the-river-in-clear-creek-canyon/",
+  "notes": "Freshness sweep 2026-12-28: Alpine Rescue Team mission-log post parent-opened live (thin one-liner, paged 12/27/26 00:01); outcome and victim count unreported, victims NULL per vehicle-row precedent (id 3921). County ambiguous in one-liner (Jefferson/Clear Creek), left blank per id 2095 precedent. No corroborating news report found in sweep searches.",
+  "peak": "Clear Creek Canyon",
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

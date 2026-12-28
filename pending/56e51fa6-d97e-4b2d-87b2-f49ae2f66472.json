@@ -1,0 +1,18 @@
+{
+  "id": "56e51fa6-d97e-4b2d-87b2-f49ae2f66472",
+  "date": "2022-07-11",
+  "summary": "Two women on paddleboards, each carrying a dog, blown about 250 feet offshore by strong winds at Lake Pueblo State Park and rescued by CPW rangers",
+  "location": "Lake Pueblo State Park",
+  "county": "Pueblo",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 2,
+  "responding_agency": "Colorado Parks and Wildlife rangers",
+  "source_urls": "https://cpw.state.co.us/news/08022023/cpw-national-weather-service-team-warn-lake-pueblo-guests-wind-storms",
+  "notes": "Run 1054 insert (Pueblo County SO chunk). Dated explicitly in CPW Aug 2 2023 weather-signs release recounting 2022 incidents; distinct from ids 2616 (2022-07-07) and 2951 (2022-07-09).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Lake Pueblo State Park",
+  "place_type": "lake"
+}

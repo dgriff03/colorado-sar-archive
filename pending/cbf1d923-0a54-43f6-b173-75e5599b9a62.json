@@ -1,0 +1,18 @@
+{
+  "id": "cbf1d923-0a54-43f6-b173-75e5599b9a62",
+  "date": "2024-08-18",
+  "summary": "Kayaker struggling in high winds with no life jacket at Lake Pueblo pulled aboard a CPW patrol boat by Ranger Erin Steinman, averting a near-drowning; swimmer disoriented and intoxicated",
+  "location": "Lake Pueblo State Park",
+  "county": "Pueblo",
+  "incident_type": "assist",
+  "outcome": "rescued-uninjured",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife (Lake Pueblo rangers)",
+  "source_urls": "https://cpw.state.co.us/news/02202025/cpw-recognizes-29-employees-awards-their-leadership-bravery-and-dedication-protecting",
+  "notes": "Run 1054 insert (Pueblo County SO chunk). Dated explicitly in CPW 2024 lifesaving-award citation (release Feb 20 2025). Same release mentions an undated 2024 Seder/Klosheim night missing-boater rescue, parked as undated lead.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Lake Pueblo State Park",
+  "place_type": "lake"
+}
