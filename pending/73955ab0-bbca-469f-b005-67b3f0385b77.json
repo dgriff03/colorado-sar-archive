@@ -1,0 +1,18 @@
+{
+  "id": "73955ab0-bbca-469f-b005-67b3f0385b77",
+  "date": "2021-07-04",
+  "summary": "Elderly hiker slipped on loose scree descending Huron Peak Northwest Slopes about two miles below the summit, suspected head strike, half-conscious and unable to stand; passing hikers activated a PLB and he was life-flighted to a Colorado Springs hospital",
+  "location": "Huron Peak, Northwest Slopes trail above tundra lake basin",
+  "county": "Chaffee",
+  "incident_type": "fall",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Chaffee County Search and Rescue; helicopter (operator not named in source)",
+  "source_urls": "https://www.acrartex.com/survivor-stories/fallen-hiker-on-summit-colorado/",
+  "notes": "Run 1054 insert (Mountain Mail chunk, Huron angle). Source is an ACR Electronics eyewitness survivor story reporting Chaffee County SAR confirmation of the life flight; victim first-name only in source; exact injury/outcome beyond transport not reported. First Huron Peak row in the index. Date explicit in source (Fourth of July 2021, Sunday).",
+  "peak": "Huron Peak",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
