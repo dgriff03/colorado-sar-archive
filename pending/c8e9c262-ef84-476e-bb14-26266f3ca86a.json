@@ -1,0 +1,18 @@
+{
+  "id": "c8e9c262-ef84-476e-bb14-26266f3ca86a",
+  "date": "2026-07-26",
+  "summary": "Jacqueline C. Montez, 34, of Pueblo, had not been seen since Sunday evening; family reported her missing around noon Monday, and CPW officers found her fishing pole and belongings on a cliff on the park's north side near Yucca Flats Campground. A sonar/ROV search in ~30 ft of water below the cliffs, assisted from ~4 p.m. by CPW's Marine Evidence Recovery Team, located her body shortly after 5 p.m. on July 27; apparent drowning, cause/manner pending with the Pueblo County Coroner.",
+  "location": "Waters below cliffs near Yucca Flats Campground, north side, Lake Pueblo State Park",
+  "county": "Pueblo",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Colorado Parks and Wildlife (Marine Evidence Recovery Team)",
+  "source_urls": "https://www.chieftain.com/story/news/local/2026/07/28/body-of-missing-woman-found-at-lake-pueblo-state-park/91072948007/",
+  "notes": "Run 1055 Pueblo Chieftain chunk. DATE APPROXIMATE — last seen Sunday evening 2026-07-26; body recovered 2026-07-27.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

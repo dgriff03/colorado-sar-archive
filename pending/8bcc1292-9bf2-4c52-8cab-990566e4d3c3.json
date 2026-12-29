@@ -1,0 +1,18 @@
+{
+  "id": "8bcc1292-9bf2-4c52-8cab-990566e4d3c3",
+  "date": "2021-09-21",
+  "summary": "58-year-old male paraglider launched west of Wonderland Lake ~12:22 p.m.; gust collapsed canopy corner, spiral crash, serious injuries; RMRG rope-system litter evacuation uphill to road, ambulance to hospital. BCSO case 21-4578.",
+  "location": "Paragliding hill west of Wonderland Lake, Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group",
+  "source_urls": "https://bouldercounty.gov/news/paraglider-crashes-near-wonderland-lake/",
+  "notes": "Run 1055 BCSO chunk.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Paragliding Hill West of Wonderland Lake",
+  "place_type": "lake"
+}

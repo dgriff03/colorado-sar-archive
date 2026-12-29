@@ -1,0 +1,18 @@
+{
+  "id": "3a13d0e0-f900-456e-ace8-ed9e971bc56f",
+  "date": "2022-08-17",
+  "summary": "60-year-old Connecticut woman slipped descending Lion's Lair Trail after summiting Mount Sanitas ~1:00 p.m., twisted ankle; litter to Timber Lane access, refused further treatment, friends drove her to urgent care. BCSO case 22-4051.",
+  "location": "Lion's Lair Trail, Mount Sanitas",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "carried out, declined treatment",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group",
+  "source_urls": "https://bouldercounty.gov/news/hiker-sustains-a-minor-ankle-injury-on-the-lions-lair-trail/",
+  "notes": "Run 1055 BCSO chunk.",
+  "peak": "Mount Sanitas",
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": null,
+  "place_type": null
+}

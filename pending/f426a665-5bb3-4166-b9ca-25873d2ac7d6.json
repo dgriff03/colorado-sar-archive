@@ -1,0 +1,18 @@
+{
+  "id": "f426a665-5bb3-4166-b9ca-25873d2ac7d6",
+  "date": "2020-06-01",
+  "summary": "On day 2 of a 5-day private Green River trip, the fourth boat hung up sideways on a car-sized boulder in Hell's Half Mile rapid and flipped, dumping both occupants; one swimmer reached a rock and the other, a woman, was pulled into the trip leader's boat and assessed downstream by an EMT party member who suspected a pelvic fracture/possible internal bleeding — she could not walk. With the next road takeout 9 river miles away and light fading, the leader triggered an inReach SOS; a helicopter landed on a sandy beach about an hour later and flew her to a hospital, where she was treated and released for non-life-threatening injuries (Garmin's 5,000th inReach SOS; trip leader Mikaelyn Law).",
+  "location": "Hell's Half Mile rapid, Canyon of Lodore, Green River, Dinosaur National Monument",
+  "county": "Moffat",
+  "incident_type": "injury",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Helicopter evacuation coordinated via Garmin GEOS IERCC (responding agency not named in source)",
+  "source_urls": "https://www.garmin.com/en-US/blog/saved-by-garmin/5000th-inreach-sos/",
+  "notes": "Run 1055 NPS DINO chunk. DATE APPROXIMATE — month-only (June 2020) in source; exact day unrecoverable after pinning searches; 2020-06-01 placeholder.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
