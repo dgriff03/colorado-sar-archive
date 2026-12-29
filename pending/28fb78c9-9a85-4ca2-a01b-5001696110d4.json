@@ -1,0 +1,18 @@
+{
+  "id": "28fb78c9-9a85-4ca2-a01b-5001696110d4",
+  "date": "2021-10-10",
+  "summary": "45-year-old woman fell hiking downhill near Switzerland Trail southeast of Bald Mountain ~10:05 a.m., ankle injury, unable to walk out; Sugarloaf Fire UTV/e-motorcycle access, RMRG scree litter evacuation, ambulance to hospital. BCSO case 21-4862.",
+  "location": "Switzerland Trail area southeast of Bald Mountain",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group; Sugarloaf Fire Protection District",
+  "source_urls": "https://bouldercounty.gov/news/injured-hiker-rescued-near-switzerland-trail/",
+  "notes": "Run 1055 BCSO chunk.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Switzerland Trail Area Southeast of Bald Mountain",
+  "place_type": "trail"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "6b446999-94fb-45c6-a400-86e81afdd7d6",
+  "date": "2021-10-17",
+  "summary": "35-year-old woman slipped descending East Ridge Trail just below Mount Sanitas summit ~2:40 p.m., ankle injury; friends' splint insufficient, RMRG technical litter evacuation to trailhead, friends transported her to hospital. BCSO case 21-5011.",
+  "location": "East Ridge Trail, Mount Sanitas",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group; Boulder Mountain Fire Protection District",
+  "source_urls": "https://bouldercounty.gov/news/injured-hiker-rescued-from-east-ridge-trail/",
+  "notes": "Run 1055 BCSO chunk.",
+  "peak": "Mount Sanitas",
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": null,
+  "place_type": null
+}

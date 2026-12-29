@@ -1,0 +1,18 @@
+{
+  "id": "2b31b30e-9534-4177-aafa-975f23d6a46b",
+  "date": "2021-10-30",
+  "summary": "27-year-old Denver man crashed paraglider east of ridge near south launching site, North Cedarbrook/Pine Needle Road area ~12:29 p.m.; litter to ridgeline, lowered to ambulance, life-threatening injuries, ~2 hr rescue. BCSO case 21-5244.",
+  "location": "South paraglider launching site ridge, Pine Needle Road area, north Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group; Boulder Mountain Fire Protection District",
+  "source_urls": "https://bouldercounty.gov/news/denverite-involved-in-paraglider-accident/",
+  "notes": "Run 1055 BCSO chunk. Release body omits day number ('Saturday, October 2021'); publication date 2021-10-30 is the Saturday — date rests on that.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "South Paraglider Launching Site Ridge",
+  "place_type": "other"
+}

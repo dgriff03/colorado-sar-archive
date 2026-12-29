@@ -1,0 +1,18 @@
+{
+  "id": "7b48a50e-0b3b-4cd8-a05c-b05541fa7b98",
+  "date": "2026-03-13",
+  "summary": "Evans C. Downie, 48, of Howard, drowned after his 14-ft flat-bottom fishing boat, swamped by whitecaps near Pedro's Point at Lake Pueblo State Park, capsized around midday; the second boater self-rescued by swimming ~100 yards to shore and was taken to Parkview-Pueblo West for evaluation, while CPW's Maritime Emergency Response Team recovered Downie's body just before 9:30 p.m. in ~40 ft of 44F water after a sonar grid search (~8.5 hrs after the 12:48 p.m. 911 calls; UCHealth Lifeline assisted early). Life jackets were aboard but not worn; a dog was also recovered dead from under the boat.",
+  "location": "Pedro's Point, Lake Pueblo State Park",
+  "county": "Pueblo",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 2,
+  "responding_agency": "Colorado Parks and Wildlife (Maritime Emergency Response Team); Pueblo West Fire Department",
+  "source_urls": "https://www.chieftain.com/story/news/2026/03/14/howard-man-identified-in-lake-pueblo-drowning/89160127007/",
+  "notes": "Run 1055 Pueblo Chieftain chunk. Victims=2 counts both boaters (1 fatality, 1 survivor evaluated at ER). Cause/manner pending at publication.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Pedro's Point",
+  "place_type": "other"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "e8fd8cbc-6414-4347-805a-d9700dcf5030",
+  "date": "2018-03-24",
+  "summary": "Horse got stuck in rocks and collapsed on Walker Ranch Loop Trail at the 'Cliffs' ~5:24 p.m.; rider uninjured; technical extrication underway at release time (Rocky Mountain Fire, BCSO Emergency Services, Boulder Emergency Squad, RMRG, Golden Emergency Veterinary Services). BCSO case 18-1675.",
+  "location": "Walker Ranch Loop Trail, 'Cliffs', Walker Ranch",
+  "county": "Boulder",
+  "incident_type": "animal",
+  "outcome": "unknown",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group",
+  "source_urls": "https://content.govdelivery.com/accounts/COBOULDER/bulletins/1e4ae64",
+  "notes": "Run 1055 BCSO chunk. Outcome unknown — rescue in progress in sole source.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Walker Ranch Loop Trail",
+  "place_type": "trail"
+}

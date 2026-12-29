@@ -1,0 +1,18 @@
+{
+  "id": "ae6c6c27-9092-43c1-8674-59fcc656dc92",
+  "date": "2022-06-12",
+  "summary": "Two 10-year-old children tubing at LaVern Johnson Park, Lyons, swept past their father ~12:40 p.m.; one fell out near shore (bystander rescue, minor injuries, ambulance to hospital), other reached opposite bank, firefighters assisted him back. BCSO case 22-02715.",
+  "location": "LaVern Johnson Park, Lyons (St. Vrain Creek)",
+  "county": "Boulder",
+  "incident_type": "other",
+  "outcome": "transported, hospitalized",
+  "victims": 2,
+  "responding_agency": "Boulder County Sheriff's Office; Lyons Fire Protection District; Boulder Emergency Squad",
+  "source_urls": "https://content.govdelivery.com/accounts/COBOULDER/bulletins/31bdc84",
+  "notes": "Run 1055 BCSO chunk. DATE APPROXIMATE — release says 'Sunday, July 12, 2022' (impossible: 2022-07-12 was Tuesday); case 22-02715 sits between 22-02591 (2022-06-05) and 22-2832 (2022-06-18), pinning to Sunday 2022-06-12. Co-covered with next row.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "LaVern Johnson Park",
+  "place_type": "park"
+}

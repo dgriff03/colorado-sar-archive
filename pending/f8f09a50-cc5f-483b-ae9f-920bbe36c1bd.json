@@ -1,0 +1,18 @@
+{
+  "id": "f8f09a50-cc5f-483b-ae9f-920bbe36c1bd",
+  "date": "2021-08-12",
+  "summary": "26-year-old Boulder man slipped on rocks near Shadow Canyon Trail ~noon, non-life-threatening head injury; hiked out to rescuers at base of Shadow Canyon, ambulance to area hospital. BCSO case 21-3821.",
+  "location": "Shadow Canyon Trail, South Mesa Trailhead area",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group; Mountain View Fire Protection District",
+  "source_urls": "https://bouldercounty.gov/news/two-rescues-from-the-south-mesa-trailhead/",
+  "notes": "Run 1055 BCSO chunk; co-covered with next row.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Shadow Canyon Trail",
+  "place_type": "trail"
+}

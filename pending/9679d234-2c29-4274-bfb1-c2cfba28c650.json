@@ -1,0 +1,18 @@
+{
+  "id": "9679d234-2c29-4274-bfb1-c2cfba28c650",
+  "date": "2021-06-04",
+  "summary": "34-year-old Northglenn woman stumbled on a rock on Green Mountain West Ridge Trail ~1.5 mi from Flagstaff Road, ankle injury, reported ~1:20 p.m.; splinted, carried to trailhead, family transported her to medical care. BCSO case 21-2625.",
+  "location": "Green Mountain West Ridge Trail",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group",
+  "source_urls": "https://bouldercounty.gov/news/two-hikers-assisted-out-after-injuring-ankles/",
+  "notes": "Run 1055 BCSO chunk; co-covered with previous row, separate case/location.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Green Mountain West Ridge Trail",
+  "place_type": "trail"
+}

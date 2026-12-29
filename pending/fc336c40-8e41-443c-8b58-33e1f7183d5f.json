@@ -1,0 +1,18 @@
+{
+  "id": "fc336c40-8e41-443c-8b58-33e1f7183d5f",
+  "date": "2021-08-12",
+  "summary": "67-year-old Boulder man suffered non-life-threatening medical emergency on Mesa Trail, found by rescuers responding to the Shadow Canyon call; courtesy ride to South Mesa Trailhead, declined ambulance. BCSO case 21-3822.",
+  "location": "Mesa Trail, South Mesa Trailhead area",
+  "county": "Boulder",
+  "incident_type": "medical",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group; Mountain View Fire Protection District",
+  "source_urls": "https://bouldercounty.gov/news/two-rescues-from-the-south-mesa-trailhead/",
+  "notes": "Run 1055 BCSO chunk; separate case, distinct incident.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Mesa Trail",
+  "place_type": "trail"
+}

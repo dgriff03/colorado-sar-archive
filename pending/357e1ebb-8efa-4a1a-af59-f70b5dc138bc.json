@@ -1,0 +1,18 @@
+{
+  "id": "357e1ebb-8efa-4a1a-af59-f70b5dc138bc",
+  "date": "2021-06-04",
+  "summary": "35-year-old Brighton woman tripped on a root on the Columbine Gulch section of Walker Loop Trail (reported near Ethel Herald Trail) ~11:11 a.m., ankle injury; splinted, carried to Ethel Herald parking lot, transported to Boulder-area hospital; ~2.5 hr rescue. BCSO case 21-2624.",
+  "location": "Columbine Gulch, Walker Loop Trail",
+  "county": "Boulder",
+  "incident_type": "injury",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Rocky Mountain Rescue Group; Mountain View Fire/Rescue",
+  "source_urls": "https://bouldercounty.gov/news/two-hikers-assisted-out-after-injuring-ankles/",
+  "notes": "Run 1055 BCSO chunk; co-covered with next row.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "HOW_MINIMAL_SOURCING",
+  "place": "Columbine Gulch",
+  "place_type": "gulch"
+}

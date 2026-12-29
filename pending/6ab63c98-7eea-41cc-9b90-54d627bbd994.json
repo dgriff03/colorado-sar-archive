@@ -1,0 +1,18 @@
+{
+  "id": "6ab63c98-7eea-41cc-9b90-54d627bbd994",
+  "date": "2022-06-12",
+  "summary": "~6-7 tubers stuck on far side of creek at LaVern Johnson Park ~3:45 p.m. same day; Lyons Fire accessed all seven, walked them out, no injuries. BCSO case 22-02723.",
+  "location": "LaVern Johnson Park, Lyons",
+  "county": "Boulder",
+  "incident_type": "lost/stranded",
+  "outcome": "rescued-uninjured",
+  "victims": 7,
+  "responding_agency": "Boulder County Sheriff's Office; Lyons Fire Protection District",
+  "source_urls": "https://content.govdelivery.com/accounts/COBOULDER/bulletins/31bdc84",
+  "notes": "Run 1055 BCSO chunk. DATE APPROXIMATE — see previous row date note. Separate case number.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "LaVern Johnson Park",
+  "place_type": "park"
+}
