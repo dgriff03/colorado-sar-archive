@@ -1,0 +1,18 @@
+{
+  "id": "7d57498f-440a-4f40-83a3-eccd601b0f67",
+  "date": "2023-12-06",
+  "summary": "Man injured in a paragliding incident on Wonderland Hill (Sixth St/Locust Ave area) ~2 p.m.; found two-thirds up the hill with injuries to the right side of his body; carried down on foot, transferred to AMR, taken to Boulder Community Hospital in critical condition",
+  "location": "Wonderland Hill, Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Boulder Fire-Rescue; Rocky Mountain Rescue Group; Boulder County Sheriff's Office; Boulder OSMP Rangers; Boulder Police Department",
+  "source_urls": "https://bouldercolorado.gov/news/man-critical-condition-after-paragliding-accident",
+  "notes": "Run 1056 (Boulder Weekly chunk, corroborating City of Boulder release; body says 'today', city news index dates it Dec. 6, 2023 — Wednesday-verified).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Wonderland Hill",
+  "place_type": "other"
+}

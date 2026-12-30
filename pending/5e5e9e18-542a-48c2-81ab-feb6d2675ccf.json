@@ -1,0 +1,18 @@
+{
+  "id": "5e5e9e18-542a-48c2-81ab-feb6d2675ccf",
+  "date": "2015-06-09",
+  "summary": "Unidentified woman from a private raft had a near-drowning / flush drowning in the Dowd Chutes section of the Eagle River (Forest Service Visitor Center to Riverbend bus stop reach) at high water (~2,500 cfs)",
+  "location": "Eagle River, Dowd Chutes",
+  "county": "Eagle",
+  "incident_type": "other",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Eagle River Fire Protection District; Eagle County Paramedic Services; Eagle County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/accident/2015-06-09-eagle-river-03-forest-service-visitor-center-to-riverbend-bus-stop-near-drowning/",
+  "notes": "Run 1056 (Vail Daily chunk). Thin source: American Whitewater accident record stub parent-opened (date, reach, near-drowning, unidentified woman verified); narrative details from search-indexed record text not independently opened, so summary kept to verified facts. Tuesday-verified.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Eagle River",
+  "place_type": "river"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "e6c75cef-19c7-4b51-9f6c-e1f764f7f7fc",
+  "date": "2017-11-25",
+  "summary": "Civilian hiker fell on the Manitou Incline trail and broke an ankle with compromised circulation; a passing Fort Carson physician assistant relocated and stabilized the ankle and foot and treated wounds while awaiting responders, credited with saving the limb",
+  "location": "Manitou Incline trail, Manitou Springs",
+  "county": "El Paso",
+  "incident_type": "fall",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "El Paso County Sheriff's Office; Manitou Springs Rescue",
+  "source_urls": "https://www.fortcarsonmountaineer.com/2018/01/soldier-of-the-week-capt-allen-byrne/",
+  "notes": "Run 1056 (EPSO newsroom chunk). Fort Carson Mountaineer Jan 2018 Soldier of the Week item: fall occurred Nov. 25 (2017, Saturday-verified; year from publication). Carry-out/hospital transport not stated; outcome not upgraded.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Manitou Incline Trail",
+  "place_type": "trail"
+}

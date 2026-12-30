@@ -1,0 +1,18 @@
+{
+  "id": "9061d4c1-b803-4bed-bdb0-c182f7d8bc9a",
+  "date": "2010-06-05",
+  "summary": "William Spang, 48, of Aspen, died after his private raft flipped in a hole at the bottom of a rapid near Dowd Junction on the Eagle River; his two companions self-rescued and called 911 at 11:36 a.m.; body recovered near Dowd Junction; all wore life vests; possible heart attack in the water suggested on scene",
+  "location": "Eagle River, Dowd Junction area, west of Vail",
+  "county": "Eagle",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Eagle County Sheriff's Office",
+  "source_urls": "https://www.americanwhitewater.org/content/Accident/detail/accidentid/3338",
+  "notes": "Run 1056 (Vail Daily chunk). American Whitewater record reproducing Aspen Times + AP copy dated June 5, 2010 (Saturday). Distinct from id 2529 (2010-06-23 Dowd Chute).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Eagle River",
+  "place_type": "river"
+}

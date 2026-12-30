@@ -1,0 +1,18 @@
+{
+  "id": "4a7a4685-5131-452e-a491-0321db81f07c",
+  "date": "2020-02-13",
+  "summary": "Jason Varnish, 46, died of positional asphyxia after his clothing caught on Chair 37 (Skyline Express) in Vail's Blue Sky Basin while loading; a witness said the chair seat was up; ruled accidental",
+  "location": "Chair 37, Blue Sky Basin, Vail Mountain",
+  "county": "Eagle",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Vail Ski Patrol; Eagle County Sheriff's Office; Eagle County Paramedic Services",
+  "source_urls": "https://alwaysmountaintime.com/kske/local-news/eagle-co-coroner-vail-skier-who-died-of-positional-asphyxia-didnt-fall-through-chair/",
+  "notes": "Run 1056 (Vail Daily chunk). KSKE carrying Post Independent/Vail Daily reporting; Feb. 13 date, 2020 image path; Thursday-verified.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Chair 37",
+  "place_type": "other"
+}

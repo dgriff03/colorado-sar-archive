@@ -1,0 +1,18 @@
+{
+  "id": "2ecc264e-2de2-4e62-9592-d32566bff39f",
+  "date": "2015-05-11",
+  "summary": "Chris Danko, 35, of Boulder, reported missing in Boulder Creek after last being seen in an inner tube near 48th Street; kayakers searched the creek; a body believed to be his was later recovered by rescue divers in east Boulder (Valmont Rd/57th St staging) after a hiker spotted it",
+  "location": "Boulder Creek at 48th Street, Boulder",
+  "county": "Boulder",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Boulder Police Department",
+  "source_urls": "https://www.themtnear.com/stories/body-of-missing-fisherman-found,2238",
+  "notes": "Run 1056 (Boulder Weekly chunk). DATE APPROXIMATE / conflict: Mountain-Ear (contemporaneous BCSO info) says reported missing May 11, 8:00 p.m. (Monday-verified); Daily Camera via American Whitewater says he went in the night of May 12 and names him Chris Danko, 35. Source URL already on id 2648 (McKain) — same article, separate incident, documented co-coverage.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Boulder Creek At 48th Street",
+  "place_type": "creek"
+}
