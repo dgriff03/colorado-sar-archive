@@ -1,0 +1,18 @@
+{
+  "id": "68a1d372-0b1e-4cdb-a0da-776e107f85e3",
+  "date": "2023-12-28",
+  "summary": "Roger Kim Porter, 69, a Vail ski instructor, was found unresponsive on the Born Free run before opening (~8:35 a.m. patrol response) after an acute health event on an early run; transported to Vail Health, then Denver Health, where he died Dec. 31, 2023",
+  "location": "Born Free run, Vail Mountain",
+  "county": "Eagle",
+  "incident_type": "medical",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Vail Ski Patrol",
+  "source_urls": "https://www.nation.lk/online/vail-ski-instructor-dies-after-he-was-found-unresponsive-on-intermediate-slope-249161.html",
+  "notes": "Run 1056 (Vail Daily chunk). Source article does not name him; name/date pinned parent-side via obituary (Newcomer Denver: Thursday Dec. 28 health event, death Dec. 31, 2023) and coroner-survey table. Thursday-verified.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

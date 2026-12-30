@@ -1,0 +1,18 @@
+{
+  "id": "d385fe2d-7101-4380-af8b-56a7b21608d1",
+  "date": "2024-03-02",
+  "summary": "Gabriel Klein, 35, of Denver, lost control on an intermediate trail in Vail's Northwoods area, struck a tree, and died March 2 despite ~20 minutes of CPR en route to Vail Health ED; preliminary autopsy showed liver/kidney damage with internal bleeding",
+  "location": "Northwoods area, Vail Mountain",
+  "county": "Eagle",
+  "incident_type": "injury",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Vail Ski Patrol",
+  "source_urls": "https://bostonglobe-prod.cdn.arcpublishing.com/2024/03/07/metro/he-taught-me-what-it-meant-be-good-person-belmont-native-mourned-following-fatal-ski-accident-vail-colo/?p1=Article_Inline_Related_Box",
+  "notes": "Run 1056 (Vail Daily chunk). Boston Globe corroborating outlet, published 2024-03-07; died March 2 (Saturday-verified).",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Northwoods",
+  "place_type": "other"
+}

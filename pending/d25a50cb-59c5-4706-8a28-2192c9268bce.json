@@ -1,0 +1,18 @@
+{
+  "id": "d25a50cb-59c5-4706-8a28-2192c9268bce",
+  "date": "2018-04-12",
+  "summary": "71-year-old man hiking with his wife and son fell roughly a quarter-mile down the slope off the Sanitas Ridge Trail on the Sunshine Canyon side ~7:13 p.m.; suffered a concussion; rescuers lowered him down the mountainside and AMR transported him to Boulder Community Hospital with non-life-threatening injuries; BCSO case 18-2061",
+  "location": "Sanitas Ridge Trail, Sunshine Canyon, Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Boulder County Sheriff's Office; Boulder Fire-Rescue; AMR; Rocky Mountain Rescue Group; City of Boulder OSMP",
+  "source_urls": "https://content.govdelivery.com/accounts/COBOULDER/bulletins/1e95278",
+  "notes": "Run 1056 (Boulder Weekly chunk, corroborating BCSO bulletin dated April 13, 2018: Thursday, April 12 — weekday-verified).",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Sanitas Ridge Trail",
+  "place_type": "trail"
+}

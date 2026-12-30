@@ -1,0 +1,18 @@
+{
+  "id": "b80a07df-ed68-4d46-a7a6-78bd2725c696",
+  "date": "2015-04-16",
+  "summary": "Person injured in a paragliding accident on Wonderland Hill; Rocky Mountain Rescue Group performed a short scree evacuation, lowering the patient in a litter down the open hillside",
+  "location": "Wonderland Hill, Boulder",
+  "county": "Boulder",
+  "incident_type": "fall",
+  "outcome": "carried out",
+  "victims": 1,
+  "responding_agency": "Rocky Mountain Rescue Group",
+  "source_urls": "http://www.rockymountainrescue.org/whats-new/2015/4/16/evacuation-of-a-party-injured-in-wonderland-hill-paragliding-accident",
+  "notes": "Run 1056 (Boulder Weekly chunk, corroborating RMRG post published 2015-04-16 00:36 MDT — DATE APPROXIMATE, incident may be late 2015-04-15). Injury severity beyond evacuation not stated.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Wonderland Hill",
+  "place_type": "other"
+}
