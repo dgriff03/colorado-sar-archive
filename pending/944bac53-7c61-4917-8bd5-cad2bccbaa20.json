@@ -1,0 +1,18 @@
+{
+  "id": "944bac53-7c61-4917-8bd5-cad2bccbaa20",
+  "date": "2025-05-02",
+  "summary": "Two campers near Deadman Lakes in the Sangre de Cristo range triggered a Garmin inReach SOS on the evening of Friday May 2 due to a combination of injury and acute mountain sickness during their ascent; they sheltered overnight with a fire as their condition worsened, ground teams hiked in, and a Colorado Army National Guard Talon36 UH-60 hoisted both out on the morning of May 3 for ground transport to San Luis Valley Regional Medical Center",
+  "location": "Deadman Lakes, Sangre de Cristo range",
+  "county": "Saguache",
+  "incident_type": "medical",
+  "outcome": "hoisted, hospitalized",
+  "victims": 2,
+  "responding_agency": "Saguache County Search and Rescue / Alamosa Volunteer Search and Rescue / Colorado Army National Guard",
+  "source_urls": "https://www.avsar.us/injured-hikers-near-deadman-lake/",
+  "notes": "Run 1057 insert (NPS GRSA chunk via AVSAR carrier; Great Sand Dunes National Park and Preserve credited among supporting agencies). County Saguache per lead agency Saguache County SAR; preserve boundary not spelled out in source. Hoist completed Sat 2025-05-03 ~09:35.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Deadman Lakes",
+  "place_type": "other"
+}

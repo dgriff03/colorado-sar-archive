@@ -1,0 +1,18 @@
+{
+  "id": "e35a92f3-81c7-4e59-b991-cd033b5f483b",
+  "date": "2026-12-28",
+  "summary": "Injured backcountry skier, a 34-year-old woman, rescued off Berthoud Pass in a nearly five-hour operation; Grand County first responders were called at 11:50 a.m. Monday Dec. 28 and three teams made their way in and extricated her in a rescue toboggan, finishing near 5 p.m.",
+  "location": "Berthoud Pass",
+  "county": "Grand",
+  "incident_type": "injury",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Grand County Search and Rescue",
+  "source_urls": "https://spotoncolorado.com/northwest-colorado/2252542/backcountry-skier-saved-in-nearly.html|https://kzyr.com/zephyr-press-news/",
+  "notes": "KDVR (FOX31) report published Tue Dec. 29, 2026 (original KDVR URL not retrieved; Spot On Colorado carries the KDVR headline/lede) plus KZYR Zephyr Press News Wed Dec. 30, 2026 identifying the skier as a 34-year-old female extricated by three teams in a rescue toboggan off Berthoud Pass (spelled \"Berthod\" by KZYR); injury type not reported.",
+  "peak": "Berthoud Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
