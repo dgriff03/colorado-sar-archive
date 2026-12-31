@@ -1,0 +1,18 @@
+{
+  "id": "9e8bba11-6a6d-4312-b4f7-8b05b2269d82",
+  "date": "2026-12-28",
+  "summary": "Snowmobile accident in the Babbish Gulch area near Glenwood Springs on Monday Dec. 28; first responders were called and the injured person was airlifted to a hospital in Grand Junction, reported in stable condition on Dec. 30.",
+  "location": "Babbish Gulch area, near Glenwood Springs",
+  "county": "Garfield",
+  "incident_type": "vehicle",
+  "outcome": "airlifted",
+  "victims": 1,
+  "responding_agency": "Glenwood Springs area first responders (agency not named in source)",
+  "source_urls": "https://kzyr.com/zephyr-press-news/",
+  "notes": "Thin single-source row: KZYR Zephyr Press News Wed Dec. 30, 2026 only; no corroborating Post Independent/KDVR report found in Dec. 31 sweep; victim age/sex and injury type not reported.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Babbish Gulch",
+  "place_type": "gulch"
+}

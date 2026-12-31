@@ -1,0 +1,18 @@
+{
+  "id": "55238853-5556-46d0-8432-d293e4bfb8a5",
+  "date": "2026-12-28",
+  "summary": "Injured solo backcountry skier, a 43-year-old woman from the Front Range, rescued from the Snowstake area off U.S. 50 just below Monarch Pass; isolated knee injury stabilized by SAR medical personnel and she was transported by rescue toboggan to the Snowstake trailhead, then to Salida by personal vehicle; call received about 11:30 a.m., rescuers reached her about 1 p.m., everyone out of the field by 2 p.m.; two nearby backcountry skiers who heard her cries for help assisted until rescuers arrived.",
+  "location": "Snowstake area off U.S. 50, below Monarch Pass",
+  "county": "Chaffee",
+  "incident_type": "injury",
+  "outcome": "rescued",
+  "victims": 1,
+  "responding_agency": "Chaffee County Search and Rescue South",
+  "source_urls": "https://www.themountainmail.com/news/sar-south-responds-to-injured-skier-near-snowstake/article_08fb22a9-bbdb-4aa2-bb4e-3270e494f2d0.html",
+  "notes": "Mountain Mail report of CCSARS press release sent late Dec. 29, 2026; skier was well prepared but skiing alone and called for help by cell phone.",
+  "peak": "Monarch Pass",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}

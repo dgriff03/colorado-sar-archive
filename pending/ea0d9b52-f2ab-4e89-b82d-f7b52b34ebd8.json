@@ -1,0 +1,18 @@
+{
+  "id": "ea0d9b52-f2ab-4e89-b82d-f7b52b34ebd8",
+  "date": "2026-03-23",
+  "summary": "Paul J. Shallcross, 40, of Denver, went over a cliff edge near the Gunnison Point Trail in Black Canyon of the Gunnison National Park late March 23 or early March 24, 2026; visitors observed him deceased below the rim just before 9 a.m. on March 24 and his body was recovered with helicopter support",
+  "location": "Gunnison Point Trail, Black Canyon of the Gunnison National Park",
+  "county": "Montrose",
+  "incident_type": "fall",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "National Park Service",
+  "source_urls": "http://npshistory.com/morningreport/incidents/blca.htm|https://everloved.com/life-of/paul-shallcross/obituary/",
+  "notes": "Run 1057 insert (NPS BLCA chunk). DATE APPROXIMATE: compendium (Apr 1, 2026 entry, source Montrose Press) says late Mar 23 or early Mar 24, found Mar 24; obituary pins death to March 23, 2026 and name/age (born Oct 7, 1985). Weak ski-sports mirror not cited.",
+  "peak": "Black Canyon of the Gunnison",
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": null,
+  "place_type": null
+}
