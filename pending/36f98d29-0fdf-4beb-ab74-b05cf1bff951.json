@@ -1,0 +1,18 @@
+{
+  "id": "36f98d29-0fdf-4beb-ab74-b05cf1bff951",
+  "date": "2011-07-14",
+  "summary": "William Keen, 50, of Dillon, was found face down in the Blue River north of Silverthorne near the Pipeline area / Columbine take-out while kayaking alone (helmet and life vest worn); a 911 call came in at 1:36 p.m., rafters pulled him from the water and began CPR while awaiting emergency responders; the Summit County Coroner ruled accidental drowning, with a heart condition also reported.",
+  "location": "Blue River, Pipeline area / Columbine take-out, north of Silverthorne",
+  "county": "Summit",
+  "incident_type": "other",
+  "outcome": "fatality",
+  "victims": 1,
+  "responding_agency": "Summit County Coroner's Office",
+  "source_urls": "https://www.americanwhitewater.org/accident/2011-07-14-blue-02-blue-river-campground-to-fr-2400-heart-attack-heart-failure/",
+  "notes": "American Whitewater accident record 66758 embedding Summit Daily News account (found Thursday afternoon; 2011-07-14 Thursday-verified) and 7NEWS posted 2011-07-17 (911 call 1:36 p.m. Thursday). Emergency responders unnamed in source; rafters performed CPR. Run 1058 chunk A.",
+  "peak": null,
+  "setting": "wilderness",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Blue River",
+  "place_type": "river"
+}

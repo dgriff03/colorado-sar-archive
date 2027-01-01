@@ -1,0 +1,18 @@
+{
+  "id": "e76fb12e-dfee-44f0-9a1c-76f352e528ea",
+  "date": "2026-12-28",
+  "summary": "Male skier came off the Riva Bahn Express chairlift (Chair 6) near the bottom of Golden Peak at Vail Mountain on Monday Dec. 28 and was taken to Vail Health Hospital; ski patrol responded near Golden Peak. Vail Police Department detective sergeant investigating; police said the lift did not appear to have malfunctioned and most likely did not play a role, with interviews and lift inspections ongoing as of Dec. 31. Age and condition not released (social media posts described the rider as a child, unconfirmed by Vail Resorts, which confirmed only a male skier).",
+  "location": "Riva Bahn Express chairlift (Chair 6), Golden Peak, Vail Mountain",
+  "county": "Eagle",
+  "incident_type": "fall",
+  "outcome": "transported, hospitalized",
+  "victims": 1,
+  "responding_agency": "Vail Ski Patrol; Vail Police Department",
+  "source_urls": "https://snowbrains.com/vail-chairlift-fall-riva-bahn/",
+  "notes": "Freshness sweep 2027-01-01. SnowBrains Dec. 31, 2026 reporting Vail Daily Dec. 31 with emailed statements from Vail Police Chief Ryan Kenney and Vail Mountain (Lee Nielsen); parent-opened live. Vail Daily primary URL not retrieved. Chairlift-fall precedent ids 4073, 4163.",
+  "peak": null,
+  "setting": "frontcountry",
+  "detail_score": "MECHANISM_SINGLE_SOURCE",
+  "place": "Vail Mountain",
+  "place_type": "ski_area"
+}
